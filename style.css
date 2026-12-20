@@ -11,5 +11,3 @@ h3 { margin-top: 24px; font-size: 18px; }
 a { color: var(--accent); }
 nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
 .note { color: var(--muted); font-size: 14px; }
-.draft { background: #fff4d6; color: #6b4e00; padding: 10px 14px; border-radius: 10px; font-size: 14px; }
-@media (prefers-color-scheme: dark) { .draft { background: #3a2e05; color: #ffd76a; } }

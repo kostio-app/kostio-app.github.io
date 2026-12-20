@@ -3,85 +3,206 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kostio · Privacitat / Privacidad / Privacy</title>
+<title>Kostio · Privacitat / Privacidad / Privacy / Confidentialité / Datenschutz / Privacidade</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 <h1>Kostio</h1>
-<p class="note">Política de privacitat · Política de privacidad · Privacy policy — 2026-12-09</p>
-<p class="draft">DRAFT — pending legal review before publishing the app. Replace [[OWNER]].</p>
-<nav><a href="#ca">Català</a><a href="#es">Español</a><a href="#en">English</a><a href="terms.html">Condicions / Términos / Terms</a></nav>
+<p class="note">Política de privacitat · Política de privacidad · Privacy policy · Politique de confidentialité · Datenschutzerklärung · Política de privacidade — 2026-12-13</p>
+<nav><a href="#ca">Català</a><a href="#es">Español</a><a href="#en">English</a><a href="#fr">Français</a><a href="#de">Deutsch</a><a href="#pt">Português</a><a href="terms.html">Condicions / Términos / Terms</a></nav>
 
 <section id="ca" lang="ca">
 <h2>Català</h2>
-<p><strong>En resum: no tens compte, les teves despeses no surten del telèfon i les estadístiques anònimes només s'envien si dius que sí.</strong></p>
+<h3>En resum</h3>
+<p><strong>No tens compte i les teves despeses no surten del telèfon. Les estadístiques d'ús només s'envien si dius que sí, no porten el teu nom i només s'ofereixen a l'Espai Econòmic Europeu.</strong></p>
 <h3>Qui és el responsable</h3>
-<p>[[OWNER]] · Contacte: <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a></p>
+<p>Gemma Serrat Terrón (persona física), Espanya · <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. No tenim delegat de protecció de dades perquè la llei no ho exigeix en el nostre cas.</p>
 <h3>Què guarda l'app i on</h3>
-<p>Les despeses que hi poses (nom, preu, cicle, dates, categoria, notes), les preferències i les respostes de l'assessor es guarden <strong>només al teu telèfon</strong>. No tenim servidors amb les teves dades ni comptes d'usuari. Si esborres l'app, s'esborra tot.</p>
+<p>Les despeses que hi poses (nom, preu, cicle, dates, categoria, notes), les preferències i les respostes de l'assessor es guarden <strong>només al teu telèfon</strong>. No tenim servidors amb les teves dades ni comptes d'usuari. Si esborres l'app sense còpia de seguretat, les dades es perden i no les podem recuperar.</p>
+<h3>Còpies de seguretat</h3>
+<p>Si tens activada la còpia d'iCloud o de Google al telèfon, les teves despeses s'hi inclouen, al teu compte. Els fitxers de còpia, CSV o Excel que exportes van on tu els desis. Nosaltres no hi tenim accés.</p>
 <h3>Avisos</h3>
 <p>Els recordatoris de pagament es programen al mateix telèfon. No passen per cap servidor nostre.</p>
-<h3>Estadístiques anònimes (opcionals, desactivades per defecte)</h3>
-<p>Només si ho acceptes (i ho pots canviar a Configuració), l'app envia esdeveniments d'ús a PostHog, a servidors de la Unió Europea, amb un identificador aleatori que no et relaciona amb tu. Inclouen quins serveis i plans pagues, el preu, la moneda, el cicle i el país, i si el preu coincideix amb el del nostre catàleg. Ens serveix per saber quins serveis afegir i quins preus revisar. <strong>Mai</strong> enviem el teu nom, correu, notes, dates ni res que t'identifiqui.</p>
-<h3>Actualització de preus</h3>
-<p>Un cop al dia com a màxim, l'app descarrega la llista de preus oficials d'aquest web (allotjat a GitHub Pages). És una petició sense cap dada teva; com qualsevol web, GitHub rep l'adreça IP i el tipus de dispositiu. Del mateix lloc, com a màxim un cop per hora, consulta si hi ha una versió nova de l'app. Si fas servir una segona moneda, també descarrega el canvi oficial del Banc Central Europeu (ecb.europa.eu), igualment sense cap dada teva.</p>
-<h3>Compara amb la teva IA</h3>
-<p>L'app prepara un text i tu decideixes si l'envies a la teva IA (ChatGPT, Claude, Gemini...). Aquesta conversa és entre tu i aquell servei, amb les seves pròpies condicions. Nosaltres no la rebem.</p>
-<h3>Còpies de seguretat i compres</h3>
-<p>Les còpies que exportes van on tu les desis. Els pagaments els fan Apple o Google; nosaltres mai veiem la teva targeta.</p>
+<h3>Importar un extracte del banc</h3>
+<p>Si tries un extracte (CSV, Excel, Norma 43, OFX...), l'app el llegeix <strong>al teu telèfon</strong> per trobar pagaments que es repeteixen. L'app no envia el fitxer ni els moviments enlloc i no els desa: només queden les despeses que tu triïs afegir. Si tens les estadístiques activades, només s'envia quantes despeses s'han trobat i afegit.</p>
+<h3>Estadístiques d'ús (opcionals, desactivades per defecte)</h3>
+<div>Només s'ofereixen si el telèfon està configurat en un país de l'Espai Econòmic Europeu, i només s'envien si dius que sí (ho pots canviar quan vulguis a Configuració > Privacitat). Abans que diguis que sí, l'eina d'estadístiques no s'inicia, no desa res al telèfon i no fa cap connexió. Les rep PostHog, que les guarda per encàrrec nostre en servidors de la Unió Europea. No porten el teu nom ni el teu correu, però sí un identificador aleatori creat per l'app; per això, legalment són dades pseudònimes, no anònimes.<br><br><strong>S'envia:</strong><ul><li>quines accions fas servir: obrir l'app, afegir, editar o esborrar una despesa, l'assessor, la comparació amb la IA, importar un extracte (només quantes despeses s'han trobat i afegit), recomanar l'app, la valoració a la botiga;</li><li>de cada despesa que afegeixes o edites: el servei i el pla del nostre catàleg (o la marca coneguda), el preu, la moneda, el cicle i el país del teu telèfon. Si és una despesa que has escrit tu, només s'envia que és pròpia, mai el nom;</li><li>dades tècniques: model i sistema del telèfon, versió de l'app, idioma, zona horària, mida de pantalla i l'hora de cada esdeveniment.</li></ul><strong>No s'envia mai:</strong> els noms que escrius, les notes, les dates de pagament ni els moviments del banc. Hem configurat PostHog perquè no desi la teva adreça IP ni en dedueixi la ubicació, i no creem perfils de persona.<br><br><strong>Per a què:</strong> saber quins serveis afegir al catàleg, quins preus revisar i com millorar l'app. <strong>Base jurídica:</strong> el teu consentiment (art. 6.1.a del RGPD i art. 22.2 de la LSSI). <strong>Conservació:</strong> fins a 12 mesos; després s'esborren. Si les desactives, l'app deixa d'enviar-les i oblida l'identificador del telèfon.</div>
+<h3>Enquesta (opcional)</h3>
+<p>Si l'envies des de Configuració, les teves respostes i el text que hi escriguis arriben a PostHog una sola vegada, amb la mateixa protecció i sense el teu nom. Enviar-la no activa les estadístiques. No hi escriguis dades personals.</p>
+<h3>Qui més rep dades</h3>
+<p><strong>PostHog</strong> (PostHog Inc., Estats Units, amb servidors a la UE) és l'encarregat de les estadístiques; si algú de PostHog o dels seus subencarregats hi accedís des de fora de l'UE, la protecció ve de les clàusules contractuals tipus de la Comissió Europea del seu contracte d'encàrrec. No venem dades, no fem publicitat i no recollim informes d'error.</p>
+<h3>Connexions sense dades teves</h3>
+<p>L'app baixa la llista de preus de referència i la versió mínima d'aquest web (allotjat a GitHub Pages, de GitHub Inc., Estats Units) i, un cop al dia, el canvi de moneda del Banc Central Europeu. No envien cap dada teva, però, com qualsevol web, GitHub i el BCE reben l'adreça IP i el tipus de dispositiu, i GitHub els pot registrar per seguretat segons la seva política de privacitat.</p>
+<h3>Compara amb la teva IA i Recomana</h3>
+<p>L'app prepara un text i tu decideixes si l'envies a la teva IA (ChatGPT, Claude, Gemini...) o a qui recomanes l'app. Aquesta comunicació és entre tu i aquell servei o persona. Nosaltres no la rebem.</p>
 <h3>Els teus drets</h3>
-<p>Com que no guardem dades personals teves, no tenim res a consultar ni esborrar. Pots desactivar les estadístiques quan vulguis i escriure'ns a <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a> per qualsevol dubte. També pots reclamar a l'Agència Espanyola de Protecció de Dades (aepd.es).</p>
+<p>Pots demanar accedir a les estadístiques vinculades al teu identificador, rectificar-les, esborrar-les, limitar-les, portar-les o oposar-t'hi, i retirar el consentiment quan vulguis sense que afecti el que ja s'ha enviat. Com que no sabem qui ets, envia'ns a <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a> l'identificador que veuràs a Configuració > Privacitat. Si creus que no hem respectat els teus drets, pots reclamar a l'Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es">aepd.es</a>).</p>
 <h3>Menors</h3>
 <p>L'app no està pensada per a menors de 14 anys.</p>
+<h3>Canvis</h3>
+<p>Si aquesta política canvia de manera important, t'ho direm a l'app.</p>
 </section>
 
 <section id="es" lang="es">
 <h2>Español</h2>
-<p><strong>En resumen: no tienes cuenta, tus gastos no salen del teléfono y las estadísticas anónimas solo se envían si dices que sí.</strong></p>
+<h3>En resumen</h3>
+<p><strong>No tienes cuenta y tus gastos no salen del teléfono. Las estadísticas de uso solo se envían si dices que sí, no llevan tu nombre y solo se ofrecen en el Espacio Económico Europeo.</strong></p>
 <h3>Responsable</h3>
-<p>[[OWNER]] · Contacto: <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a></p>
+<p>Gemma Serrat Terrón (persona física), España · <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. No tenemos delegado de protección de datos porque la ley no lo exige en nuestro caso.</p>
 <h3>Qué guarda la app y dónde</h3>
-<p>Los gastos que añades (nombre, precio, ciclo, fechas, categoría, notas), las preferencias y las respuestas del asesor se guardan <strong>solo en tu teléfono</strong>. No tenemos servidores con tus datos ni cuentas de usuario. Si borras la app, se borra todo.</p>
+<p>Los gastos que añades (nombre, precio, ciclo, fechas, categoría, notas), las preferencias y las respuestas del asesor se guardan <strong>solo en tu teléfono</strong>. No tenemos servidores con tus datos ni cuentas de usuario. Si borras la app sin copia de seguridad, los datos se pierden y no podemos recuperarlos.</p>
+<h3>Copias de seguridad</h3>
+<p>Si tienes activada la copia de iCloud o de Google en el teléfono, tus gastos se incluyen en ella, en tu cuenta. Los archivos de copia, CSV o Excel que exportas van donde tú los guardes. Nosotros no tenemos acceso.</p>
 <h3>Avisos</h3>
 <p>Los recordatorios de pago se programan en el propio teléfono. No pasan por ningún servidor nuestro.</p>
-<h3>Estadísticas anónimas (opcionales, desactivadas por defecto)</h3>
-<p>Solo si lo aceptas (y puedes cambiarlo en Ajustes), la app envía eventos de uso a PostHog, en servidores de la Unión Europea, con un identificador aleatorio que no te relaciona contigo. Incluyen qué servicios y planes pagas, el precio, la moneda, el ciclo y el país, y si el precio coincide con el de nuestro catálogo. Nos sirve para saber qué servicios añadir y qué precios revisar. <strong>Nunca</strong> enviamos tu nombre, correo, notas, fechas ni nada que te identifique.</p>
-<h3>Actualización de precios</h3>
-<p>Como mucho una vez al día, la app descarga la lista de precios oficiales de esta web (alojada en GitHub Pages). Es una petición sin ningún dato tuyo; como cualquier web, GitHub recibe la dirección IP y el tipo de dispositivo. Del mismo sitio, como mucho una vez por hora, consulta si hay una versión nueva de la app. Si usas una segunda moneda, también descarga el cambio oficial del Banco Central Europeo (ecb.europa.eu), igualmente sin ningún dato tuyo.</p>
-<h3>Compara con tu IA</h3>
-<p>La app prepara un texto y tú decides si lo envías a tu IA (ChatGPT, Claude, Gemini...). Esa conversación es entre tú y ese servicio, con sus propias condiciones. Nosotros no la recibimos.</p>
-<h3>Copias de seguridad y compras</h3>
-<p>Las copias que exportas van donde tú las guardes. Los pagos los hacen Apple o Google; nunca vemos tu tarjeta.</p>
+<h3>Importar un extracto del banco</h3>
+<p>Si eliges un extracto (CSV, Excel, Norma 43, OFX...), la app lo lee <strong>en tu teléfono</strong> para encontrar pagos que se repiten. La app no envía el archivo ni los movimientos a ningún sitio y no los guarda: solo quedan los gastos que tú elijas añadir. Si tienes las estadísticas activadas, solo se envía cuántos gastos se han encontrado y añadido.</p>
+<h3>Estadísticas de uso (opcionales, desactivadas por defecto)</h3>
+<div>Solo se ofrecen si el teléfono está configurado en un país del Espacio Económico Europeo, y solo se envían si dices que sí (puedes cambiarlo cuando quieras en Ajustes > Privacidad). Antes de que digas que sí, la herramienta de estadísticas no se inicia, no guarda nada en el teléfono y no hace ninguna conexión. Las recibe PostHog, que las guarda por encargo nuestro en servidores de la Unión Europea. No llevan tu nombre ni tu correo, pero sí un identificador aleatorio creado por la app; por eso, legalmente son datos seudónimos, no anónimos.<br><br><strong>Se envía:</strong><ul><li>qué acciones usas: abrir la app, añadir, editar o borrar un gasto, el asesor, la comparación con la IA, importar un extracto (solo cuántos gastos se han encontrado y añadido), recomendar la app, la valoración en la tienda;</li><li>de cada gasto que añades o editas: el servicio y el plan de nuestro catálogo (o la marca conocida), el precio, la moneda, el ciclo y el país de tu teléfono. Si es un gasto que has escrito tú, solo se envía que es propio, nunca el nombre;</li><li>datos técnicos: modelo y sistema del teléfono, versión de la app, idioma, zona horaria, tamaño de pantalla y la hora de cada evento.</li></ul><strong>Nunca se envía:</strong> los nombres que escribes, las notas, las fechas de pago ni los movimientos del banco. Hemos configurado PostHog para que no guarde tu dirección IP ni deduzca tu ubicación, y no creamos perfiles de persona.<br><br><strong>Para qué:</strong> saber qué servicios añadir al catálogo, qué precios revisar y cómo mejorar la app. <strong>Base jurídica:</strong> tu consentimiento (art. 6.1.a del RGPD y art. 22.2 de la LSSI). <strong>Conservación:</strong> hasta 12 meses; después se borran. Si las desactivas, la app deja de enviarlas y olvida el identificador del teléfono.</div>
+<h3>Encuesta (opcional)</h3>
+<p>Si la envías desde Ajustes, tus respuestas y el texto que escribas llegan a PostHog una sola vez, con la misma protección y sin tu nombre. Enviarla no activa las estadísticas. No escribas datos personales.</p>
+<h3>Quién más recibe datos</h3>
+<p><strong>PostHog</strong> (PostHog Inc., Estados Unidos, con servidores en la UE) es el encargado de las estadísticas; si alguien de PostHog o de sus subencargados accediera desde fuera de la UE, la protección viene de las cláusulas contractuales tipo de la Comisión Europea de su contrato de encargo. No vendemos datos, no hacemos publicidad y no recogemos informes de error.</p>
+<h3>Conexiones sin datos tuyos</h3>
+<p>La app descarga la lista de precios de referencia y la versión mínima de esta web (alojada en GitHub Pages, de GitHub Inc., Estados Unidos) y, una vez al día, el tipo de cambio del Banco Central Europeo. No envían ningún dato tuyo, pero, como cualquier web, GitHub y el BCE reciben la dirección IP y el tipo de dispositivo, y GitHub puede registrarlos por seguridad según su política de privacidad.</p>
+<h3>Compara con tu IA y Recomendar</h3>
+<p>La app prepara un texto y tú decides si lo envías a tu IA (ChatGPT, Claude, Gemini...) o a quien recomiendas la app. Esa comunicación es entre tú y ese servicio o persona. Nosotros no la recibimos.</p>
 <h3>Tus derechos</h3>
-<p>Como no guardamos datos personales tuyos, no hay nada que consultar ni borrar. Puedes desactivar las estadísticas cuando quieras y escribirnos a <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+<p>Puedes pedir acceder a las estadísticas vinculadas a tu identificador, rectificarlas, suprimirlas, limitarlas, portarlas u oponerte, y retirar el consentimiento cuando quieras sin que afecte a lo ya enviado. Como no sabemos quién eres, envíanos a <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a> el identificador que verás en Ajustes > Privacidad. Si crees que no hemos respetado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
 <h3>Menores</h3>
 <p>La app no está pensada para menores de 14 años.</p>
+<h3>Cambios</h3>
+<p>Si esta política cambia de forma importante, te lo diremos en la app.</p>
 </section>
 
 <section id="en" lang="en">
 <h2>English</h2>
-<p><strong>In short: no account, your costs never leave your phone, and anonymous stats are only sent if you say yes.</strong></p>
-<h3>Who is responsible</h3>
-<p>[[OWNER]] · Contact: <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a></p>
+<h3>In short</h3>
+<p><strong>You have no account and your costs never leave the phone. Usage statistics are only sent if you say yes, carry no name and are only offered in the European Economic Area.</strong></p>
+<h3>Controller</h3>
+<p>Gemma Serrat Terrón (individual), Spain · <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. We have no Data Protection Officer because the law does not require one in our case.</p>
 <h3>What the app stores and where</h3>
-<p>The costs you add (name, price, cycle, dates, category, notes), your preferences and the advisor answers are stored <strong>only on your phone</strong>. We have no servers with your data and no user accounts. Deleting the app deletes everything.</p>
+<p>The costs you add (name, price, cycle, dates, category, notes), your preferences and advisor answers are stored <strong>only on your phone</strong>. We have no servers with your data and no user accounts. If you delete the app without a backup, the data is lost and we cannot recover it.</p>
+<h3>Backups</h3>
+<p>If your phone's iCloud or Google backup is on, your costs are included in it, in your account. Backup, CSV or Excel files you export go wherever you save them. We have no access to them.</p>
 <h3>Reminders</h3>
-<p>Payment reminders are scheduled on the phone itself. They never go through a server of ours.</p>
-<h3>Anonymous stats (optional, off by default)</h3>
-<p>Only if you agree (you can change it in Settings), the app sends usage events to PostHog, on servers in the European Union, under a random id that is not linked to you. They include which services and plans you pay for, the price, currency, cycle and country, and whether the price matches our catalog. We use them to know which services to add and which prices to re-check. We <strong>never</strong> send your name, email, notes, dates or anything that identifies you.</p>
-<h3>Price updates</h3>
-<p>At most once a day, the app downloads the list of official prices from this site (hosted on GitHub Pages). The request carries none of your data; like any website, GitHub receives the IP address and device type. From the same site, at most once an hour, it checks whether a new version of the app exists. If you use a second currency, it also downloads the official European Central Bank rates (ecb.europa.eu), again with none of your data.</p>
-<h3>Compare with your AI</h3>
-<p>The app prepares a text and you decide whether to send it to your AI (ChatGPT, Claude, Gemini...). That conversation is between you and that service, under its own terms. We do not receive it.</p>
-<h3>Backups and purchases</h3>
-<p>Backups you export go wherever you save them. Payments are handled by Apple or Google; we never see your card.</p>
+<p>Payment reminders are scheduled on the phone itself. They do not go through any server of ours.</p>
+<h3>Importing a bank statement</h3>
+<p>If you pick a statement (CSV, Excel, Norma 43, OFX...), the app reads it <strong>on your phone</strong> to find payments that repeat. The app does not send the file or its movements anywhere and does not keep them: only the costs you choose to add stay. If statistics are on, only how many costs were found and added is sent.</p>
+<h3>Usage statistics (optional, off by default)</h3>
+<div>They are only offered if the phone is set to a country in the European Economic Area, and only sent if you say yes (you can change it at any time in Settings > Privacy). Before you say yes, the statistics tool does not start, stores nothing on the phone and makes no connection. PostHog receives them and stores them on our behalf on servers in the European Union. They carry no name or email, but they do carry a random identifier created by the app, so legally they are pseudonymous data, not anonymous.<br><br><strong>What is sent:</strong><ul><li>which actions you use: opening the app, adding, editing or deleting a cost, the advisor, the AI comparison, importing a statement (only how many costs were found and added), recommending the app, the store rating;</li><li>for each cost you add or edit: the service and plan from our catalog (or the known brand), price, currency, cycle and your phone's country. For a cost you typed yourself, only that it is your own is sent, never its name;</li><li>technical data: phone model and OS, app version, language, time zone, screen size and the time of each event.</li></ul><strong>Never sent:</strong> names you type, notes, payment dates or bank movements. PostHog is set up not to store your IP address or derive your location, and we create no person profiles.<br><br><strong>Why:</strong> to know which services to add to the catalog, which prices to re-check and how to improve the app. <strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR and Art. 22.2 of the Spanish LSSI). <strong>Retention:</strong> up to 12 months, then deleted. If you turn them off, the app stops sending them and forgets the identifier on the phone.</div>
+<h3>Survey (optional)</h3>
+<p>If you send it from Settings, your answers and any text you write reach PostHog once, under the same protection and without your name. Sending it does not turn statistics on. Do not write personal data.</p>
+<h3>Who else receives data</h3>
+<p><strong>PostHog</strong> (PostHog Inc., USA, with servers in the EU) processes the statistics for us; if staff of PostHog or its sub-processors access them from outside the EU, they are protected by the European Commission's Standard Contractual Clauses in its data processing agreement. We do not sell data, show ads or collect crash reports.</p>
+<h3>Connections without your data</h3>
+<p>The app downloads the reference price list and the minimum version from this site (hosted on GitHub Pages, by GitHub Inc., USA) and, once a day, exchange rates from the European Central Bank. They carry none of your data, but like any website, GitHub and the ECB receive your IP address and device type, and GitHub may log them for security under its own privacy statement.</p>
+<h3>Compare with your AI and Recommend</h3>
+<p>The app prepares a text and you decide whether to send it to your AI (ChatGPT, Claude, Gemini...) or to whoever you recommend the app to. That exchange is between you and that service or person. We do not receive it.</p>
 <h3>Your rights</h3>
-<p>As we keep no personal data about you, there is nothing to access or delete. You can turn stats off at any time and write to <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. You can also complain to the Spanish Data Protection Agency (aepd.es).</p>
+<p>You can ask to access, rectify, erase, restrict or port the statistics linked to your identifier, or object to them, and withdraw consent at any time without affecting what was already sent. As we don't know who you are, email <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a> with the identifier shown in Settings > Privacy. If you think we have not respected your rights, you can complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es">aepd.es</a>) or the authority of your country.</p>
 <h3>Children</h3>
 <p>The app is not meant for children under 14.</p>
+<h3>Changes</h3>
+<p>If this policy changes in an important way, we will tell you in the app.</p>
 </section>
-<p class="note">Français, Deutsch, Português: coming soon.</p>
+
+<section id="fr" lang="fr">
+<h2>Français</h2>
+<h3>En bref</h3>
+<p><strong>Vous n'avez pas de compte et vos dépenses ne quittent pas le téléphone. Les statistiques d'utilisation ne sont envoyées que si vous dites oui, ne portent pas votre nom et ne sont proposées que dans l'Espace économique européen.</strong></p>
+<h3>Responsable du traitement</h3>
+<p>Gemma Serrat Terrón (personne physique), Espagne · <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. Nous n'avons pas de délégué à la protection des données, la loi ne l'exigeant pas dans notre cas.</p>
+<h3>Ce que l'app enregistre et où</h3>
+<p>Les dépenses que vous ajoutez (nom, prix, cycle, dates, catégorie, notes), vos préférences et les réponses du conseiller sont enregistrées <strong>uniquement sur votre téléphone</strong>. Nous n'avons ni serveurs avec vos données ni comptes utilisateur. Si vous supprimez l'app sans sauvegarde, les données sont perdues et nous ne pouvons pas les récupérer.</p>
+<h3>Sauvegardes</h3>
+<p>Si la sauvegarde iCloud ou Google du téléphone est activée, vos dépenses y sont incluses, dans votre compte. Les fichiers de sauvegarde, CSV ou Excel que vous exportez vont là où vous les enregistrez. Nous n'y avons pas accès.</p>
+<h3>Rappels</h3>
+<p>Les rappels de paiement sont programmés sur le téléphone lui-même. Ils ne passent par aucun de nos serveurs.</p>
+<h3>Importer un relevé bancaire</h3>
+<p>Si vous choisissez un relevé (CSV, Excel, Norma 43, OFX...), l'app le lit <strong>sur votre téléphone</strong> pour trouver les paiements qui se répètent. L'app n'envoie ni le fichier ni les opérations nulle part et ne les conserve pas : seules restent les dépenses que vous choisissez d'ajouter. Si les statistiques sont activées, seul le nombre de dépenses trouvées et ajoutées est envoyé.</p>
+<h3>Statistiques d'utilisation (facultatives, désactivées par défaut)</h3>
+<div>Elles ne sont proposées que si le téléphone est réglé sur un pays de l'Espace économique européen, et ne sont envoyées que si vous dites oui (modifiable à tout moment dans Réglages > Confidentialité). Avant votre accord, l'outil de statistiques ne démarre pas, n'enregistre rien sur le téléphone et n'établit aucune connexion. PostHog les reçoit et les conserve pour notre compte sur des serveurs situés dans l'Union européenne. Elles ne portent ni votre nom ni votre e-mail, mais un identifiant aléatoire créé par l'app ; juridiquement, ce sont donc des données pseudonymes, pas anonymes.<br><br><strong>Ce qui est envoyé :</strong><ul><li>les actions utilisées : ouvrir l'app, ajouter, modifier ou supprimer une dépense, le conseiller, la comparaison avec l'IA, l'import d'un relevé (seulement le nombre de dépenses trouvées et ajoutées), recommander l'app, l'évaluation dans la boutique ;</li><li>pour chaque dépense ajoutée ou modifiée : le service et l'offre de notre catalogue (ou la marque connue), le prix, la devise, le cycle et le pays du téléphone. Pour une dépense saisie par vous, seul le fait qu'elle est personnelle est envoyé, jamais son nom ;</li><li>des données techniques : modèle et système du téléphone, version de l'app, langue, fuseau horaire, taille d'écran et heure de chaque événement.</li></ul><strong>Jamais envoyé :</strong> les noms que vous saisissez, les notes, les dates de paiement ni les opérations bancaires. PostHog est configuré pour ne pas conserver votre adresse IP ni en déduire votre localisation, et nous ne créons pas de profils de personne.<br><br><strong>Finalité :</strong> savoir quels services ajouter au catalogue, quels prix revérifier et comment améliorer l'app. <strong>Base légale :</strong> votre consentement (art. 6.1.a du RGPD et art. 22.2 de la loi espagnole LSSI). <strong>Conservation :</strong> 12 mois au maximum, puis suppression. Si vous les désactivez, l'app cesse de les envoyer et oublie l'identifiant du téléphone.</div>
+<h3>Sondage (facultatif)</h3>
+<p>Si vous l'envoyez depuis Réglages, vos réponses et le texte saisi parviennent une seule fois à PostHog, avec la même protection et sans votre nom. L'envoyer n'active pas les statistiques. N'y écrivez pas de données personnelles.</p>
+<h3>Qui d'autre reçoit des données</h3>
+<p><strong>PostHog</strong> (PostHog Inc., États-Unis, serveurs dans l'UE) traite les statistiques pour notre compte ; si du personnel de PostHog ou de ses sous-traitants y accède depuis l'extérieur de l'UE, la protection repose sur les clauses contractuelles types de la Commission européenne prévues dans son contrat de sous-traitance. Nous ne vendons pas de données, ne faisons pas de publicité et ne collectons pas de rapports de plantage.</p>
+<h3>Connexions sans vos données</h3>
+<p>L'app télécharge la liste des prix de référence et la version minimale depuis ce site (hébergé sur GitHub Pages, de GitHub Inc., États-Unis) et, une fois par jour, les taux de change de la Banque centrale européenne. Elles n'envoient aucune donnée vous concernant, mais, comme tout site web, GitHub et la BCE reçoivent l'adresse IP et le type d'appareil, et GitHub peut les enregistrer pour des raisons de sécurité selon sa politique de confidentialité.</p>
+<h3>Comparer avec votre IA et Recommander</h3>
+<p>L'app prépare un texte et vous décidez de l'envoyer à votre IA (ChatGPT, Claude, Gemini...) ou à la personne à qui vous recommandez l'app. Cet échange a lieu entre vous et ce service ou cette personne. Nous ne le recevons pas.</p>
+<h3>Vos droits</h3>
+<p>Vous pouvez demander l'accès aux statistiques liées à votre identifiant, leur rectification, leur effacement, leur limitation, leur portabilité ou vous y opposer, et retirer votre consentement à tout moment sans effet sur ce qui a déjà été envoyé. Comme nous ne savons pas qui vous êtes, envoyez à <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a> l'identifiant affiché dans Réglages > Confidentialité. Vous pouvez introduire une réclamation auprès de l'Agence espagnole de protection des données (<a href="https://www.aepd.es">aepd.es</a>) ou de l'autorité de votre pays (en France, la <a href="https://www.cnil.fr">CNIL</a>).</p>
+<h3>Mineurs</h3>
+<p>L'app n'est pas destinée aux moins de 14 ans.</p>
+<h3>Modifications</h3>
+<p>Si cette politique change de façon importante, nous vous le dirons dans l'app.</p>
+</section>
+
+<section id="de" lang="de">
+<h2>Deutsch</h2>
+<h3>Kurz gesagt</h3>
+<p><strong>Du hast kein Konto, und deine Kosten verlassen das Handy nicht. Nutzungsstatistiken werden nur gesendet, wenn du zustimmst, enthalten keinen Namen und werden nur im Europäischen Wirtschaftsraum angeboten.</strong></p>
+<h3>Verantwortliche</h3>
+<p>Gemma Serrat Terrón (natürliche Person), Spanien · <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. Einen Datenschutzbeauftragten haben wir nicht, da das Gesetz ihn in unserem Fall nicht verlangt.</p>
+<h3>Was die App speichert und wo</h3>
+<p>Die Kosten, die du einträgst (Name, Preis, Zyklus, Daten, Kategorie, Notizen), deine Einstellungen und die Antworten im Sparberater werden <strong>nur auf deinem Handy</strong> gespeichert. Wir haben keine Server mit deinen Daten und keine Benutzerkonten. Löschst du die App ohne Sicherung, sind die Daten verloren und wir können sie nicht wiederherstellen.</p>
+<h3>Sicherungen</h3>
+<p>Ist die iCloud- oder Google-Sicherung des Handys aktiv, sind deine Kosten darin enthalten, in deinem Konto. Sicherungs-, CSV- oder Excel-Dateien, die du exportierst, landen dort, wo du sie speicherst. Wir haben keinen Zugriff darauf.</p>
+<h3>Erinnerungen</h3>
+<p>Zahlungserinnerungen werden auf dem Handy selbst geplant. Sie laufen über keinen Server von uns.</p>
+<h3>Kontoauszug importieren</h3>
+<p>Wählst du einen Kontoauszug (CSV, Excel, CAMT, MT940, OFX...), liest die App ihn <strong>auf deinem Handy</strong>, um wiederkehrende Zahlungen zu finden. Die App sendet weder die Datei noch die Buchungen irgendwohin und speichert sie nicht: Es bleiben nur die Kosten, die du hinzufügst. Ist die Statistik an, wird nur gesendet, wie viele Kosten gefunden und hinzugefügt wurden.</p>
+<h3>Nutzungsstatistiken (freiwillig, standardmäßig aus)</h3>
+<div>Sie werden nur angeboten, wenn das Handy auf ein Land des Europäischen Wirtschaftsraums eingestellt ist, und nur gesendet, wenn du zustimmst (jederzeit änderbar unter Einstellungen > Datenschutz). Vor deiner Zustimmung startet das Statistik-Werkzeug nicht, speichert nichts auf dem Handy und baut keine Verbindung auf. PostHog empfängt sie und speichert sie in unserem Auftrag auf Servern in der Europäischen Union. Sie enthalten weder Namen noch E-Mail, aber eine zufällige ID, die die App erzeugt; rechtlich sind es daher pseudonyme, keine anonymen Daten.<br><br><strong>Gesendet wird:</strong><ul><li>welche Funktionen du nutzt: App öffnen, Kosten hinzufügen, bearbeiten oder löschen, Sparberater, KI-Vergleich, Kontoauszug importieren (nur wie viele Kosten gefunden und hinzugefügt wurden), App empfehlen, Bewertung im Store;</li><li>zu jedem hinzugefügten oder bearbeiteten Eintrag: Dienst und Tarif aus unserem Katalog (oder die bekannte Marke), Preis, Währung, Zyklus und das Land deines Handys. Bei selbst eingegebenen Einträgen wird nur gesendet, dass es ein eigener ist, nie der Name;</li><li>technische Daten: Handymodell und Betriebssystem, App-Version, Sprache, Zeitzone, Bildschirmgröße und Uhrzeit jedes Ereignisses.</li></ul><strong>Nie gesendet:</strong> selbst eingegebene Namen, Notizen, Zahlungsdaten oder Kontobewegungen. PostHog ist so eingestellt, dass deine IP-Adresse nicht gespeichert und kein Standort abgeleitet wird; Personenprofile legen wir nicht an.<br><br><strong>Zweck:</strong> wissen, welche Dienste in den Katalog gehören, welche Preise zu prüfen sind und wie die App besser wird. <strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 TDDDG bzw. Art. 22.2 des spanischen LSSI). <strong>Speicherdauer:</strong> höchstens 12 Monate, danach Löschung. Schaltest du sie aus, sendet die App nichts mehr und vergisst die ID auf dem Handy.</div>
+<h3>Umfrage (freiwillig)</h3>
+<p>Sendest du sie in den Einstellungen ab, gehen deine Antworten und dein Text einmal an PostHog, mit demselben Schutz und ohne deinen Namen. Das schaltet die Statistik nicht ein. Schreib keine persönlichen Daten hinein.</p>
+<h3>Wer sonst Daten erhält</h3>
+<p><strong>PostHog</strong> (PostHog Inc., USA, Server in der EU) verarbeitet die Statistik in unserem Auftrag; greifen Mitarbeitende von PostHog oder seinen Unterauftragsverarbeitern von außerhalb der EU darauf zu, schützen sie die Standardvertragsklauseln der Europäischen Kommission in seinem Auftragsverarbeitungsvertrag. Wir verkaufen keine Daten, zeigen keine Werbung und sammeln keine Absturzberichte.</p>
+<h3>Verbindungen ohne deine Daten</h3>
+<p>Die App lädt die Referenzpreisliste und die Mindestversion von dieser Website (gehostet auf GitHub Pages von GitHub Inc., USA) und einmal täglich die Wechselkurse der Europäischen Zentralbank. Dabei werden keine Daten von dir gesendet, aber wie bei jeder Website erhalten GitHub und die EZB IP-Adresse und Gerätetyp, und GitHub kann sie laut seiner Datenschutzerklärung aus Sicherheitsgründen protokollieren.</p>
+<h3>Mit deiner KI vergleichen und Empfehlen</h3>
+<p>Die App bereitet einen Text vor, und du entscheidest, ob du ihn an deine KI (ChatGPT, Claude, Gemini...) oder an die Person schickst, der du die App empfiehlst. Dieser Austausch findet zwischen dir und diesem Dienst bzw. dieser Person statt. Wir erhalten ihn nicht.</p>
+<h3>Deine Rechte</h3>
+<p>Du kannst Auskunft über die mit deiner ID verknüpften Statistiken verlangen sowie Berichtigung, Löschung, Einschränkung, Übertragung oder Widerspruch, und deine Einwilligung jederzeit widerrufen, ohne dass dies das bereits Gesendete berührt. Da wir nicht wissen, wer du bist, schick die ID aus Einstellungen > Datenschutz an <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. Du kannst dich bei der spanischen Datenschutzbehörde (<a href="https://www.aepd.es">aepd.es</a>) oder der Behörde deines Landes beschweren.</p>
+<h3>Kinder</h3>
+<p>Die App ist nicht für Kinder unter 14 Jahren gedacht.</p>
+<h3>Änderungen</h3>
+<p>Ändert sich diese Erklärung wesentlich, sagen wir es dir in der App.</p>
+</section>
+
+<section id="pt" lang="pt">
+<h2>Português</h2>
+<h3>Em resumo</h3>
+<p><strong>Não tem conta e as suas despesas não saem do telemóvel. As estatísticas de utilização só são enviadas se disser que sim, não levam o seu nome e só são oferecidas no Espaço Económico Europeu.</strong></p>
+<h3>Responsável pelo tratamento</h3>
+<p>Gemma Serrat Terrón (pessoa singular), Espanha · <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a>. Não temos encarregado de proteção de dados porque a lei não o exige no nosso caso.</p>
+<h3>O que a app guarda e onde</h3>
+<p>As despesas que adiciona (nome, preço, ciclo, datas, categoria, notas), as preferências e as respostas do assistente de poupança são guardadas <strong>apenas no seu telemóvel</strong>. Não temos servidores com os seus dados nem contas de utilizador. Se apagar a app sem cópia de segurança, os dados perdem-se e não os podemos recuperar.</p>
+<h3>Cópias de segurança</h3>
+<p>Se a cópia do iCloud ou da Google estiver ativa no telemóvel, as suas despesas estão incluídas, na sua conta. Os ficheiros de cópia, CSV ou Excel que exporta vão para onde os guardar. Não temos acesso a eles.</p>
+<h3>Lembretes</h3>
+<p>Os lembretes de pagamento são agendados no próprio telemóvel. Não passam por nenhum servidor nosso.</p>
+<h3>Importar um extrato bancário</h3>
+<p>Se escolher um extrato (CSV, Excel, OFX...), a app lê-o <strong>no seu telemóvel</strong> para encontrar pagamentos que se repetem. A app não envia o ficheiro nem os movimentos para lado nenhum e não os guarda: só ficam as despesas que escolher adicionar. Se as estatísticas estiverem ativas, só é enviado quantas despesas foram encontradas e adicionadas.</p>
+<h3>Estatísticas de utilização (opcionais, desativadas por defeito)</h3>
+<div>Só são oferecidas se o telemóvel estiver configurado num país do Espaço Económico Europeu, e só são enviadas se disser que sim (pode mudar a qualquer momento em Definições > Privacidade). Antes de aceitar, a ferramenta de estatísticas não arranca, não guarda nada no telemóvel e não faz nenhuma ligação. A PostHog recebe-as e guarda-as por nossa conta em servidores da União Europeia. Não levam o seu nome nem o seu email, mas sim um identificador aleatório criado pela app; por isso, legalmente são dados pseudonimizados, não anónimos.<br><br><strong>É enviado:</strong><ul><li>que ações usa: abrir a app, adicionar, editar ou apagar uma despesa, o assistente, a comparação com a IA, importar um extrato (apenas quantas despesas foram encontradas e adicionadas), recomendar a app, a avaliação na loja;</li><li>de cada despesa que adiciona ou edita: o serviço e o plano do nosso catálogo (ou a marca conhecida), o preço, a moeda, o ciclo e o país do telemóvel. Numa despesa escrita por si, só é enviado que é própria, nunca o nome;</li><li>dados técnicos: modelo e sistema do telemóvel, versão da app, idioma, fuso horário, tamanho do ecrã e a hora de cada evento.</li></ul><strong>Nunca é enviado:</strong> os nomes que escreve, as notas, as datas de pagamento nem os movimentos bancários. Configurámos a PostHog para não guardar o seu endereço IP nem deduzir a sua localização, e não criamos perfis de pessoa.<br><br><strong>Para quê:</strong> saber que serviços acrescentar ao catálogo, que preços rever e como melhorar a app. <strong>Fundamento jurídico:</strong> o seu consentimento (art. 6.º, n.º 1, alínea a), do RGPD e art. 22.2 da LSSI espanhola). <strong>Conservação:</strong> até 12 meses; depois são apagadas. Se as desativar, a app deixa de as enviar e esquece o identificador do telemóvel.</div>
+<h3>Inquérito (opcional)</h3>
+<p>Se o enviar a partir das Definições, as suas respostas e o texto que escrever chegam à PostHog uma única vez, com a mesma proteção e sem o seu nome. Enviá-lo não ativa as estatísticas. Não escreva dados pessoais.</p>
+<h3>Quem mais recebe dados</h3>
+<p>A <strong>PostHog</strong> (PostHog Inc., Estados Unidos, com servidores na UE) trata as estatísticas por nossa conta; se alguém da PostHog ou dos seus subcontratantes lhes aceder de fora da UE, a proteção vem das cláusulas contratuais-tipo da Comissão Europeia do seu contrato de subcontratação. Não vendemos dados, não fazemos publicidade e não recolhemos relatórios de erros.</p>
+<h3>Ligações sem dados seus</h3>
+<p>A app descarrega a lista de preços de referência e a versão mínima deste site (alojado no GitHub Pages, da GitHub Inc., Estados Unidos) e, uma vez por dia, as taxas de câmbio do Banco Central Europeu. Não enviam nenhum dado seu, mas, como qualquer site, a GitHub e o BCE recebem o endereço IP e o tipo de dispositivo, e a GitHub pode registá-los por segurança segundo a sua política de privacidade.</p>
+<h3>Comparar com a sua IA e Recomendar</h3>
+<p>A app prepara um texto e decide se o envia à sua IA (ChatGPT, Claude, Gemini...) ou a quem recomenda a app. Essa comunicação é entre si e esse serviço ou pessoa. Nós não a recebemos.</p>
+<h3>Os seus direitos</h3>
+<p>Pode pedir acesso às estatísticas ligadas ao seu identificador, a retificação, o apagamento, a limitação, a portabilidade ou opor-se, e retirar o consentimento quando quiser sem afetar o que já foi enviado. Como não sabemos quem é, envie para <a href="mailto:kostio.app@gmail.com">kostio.app@gmail.com</a> o identificador que verá em Definições > Privacidade. Pode apresentar reclamação à Agência Espanhola de Proteção de Dados (<a href="https://www.aepd.es">aepd.es</a>) ou à autoridade do seu país (em Portugal, a <a href="https://www.cnpd.pt">CNPD</a>).</p>
+<h3>Menores</h3>
+<p>A app não se destina a menores de 14 anos.</p>
+<h3>Alterações</h3>
+<p>Se esta política mudar de forma importante, diremos na app.</p>
+</section>
 </main>
 </body>
 </html>
