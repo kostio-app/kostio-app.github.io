@@ -1,1 +1,4316 @@
-{"schema":1,"categories":[{"id":"insurance","match":["insurance","seguro","seguros","assegurances","insurance_car","insurance_home","insurance_health","insurance_pets","insurance_life"],"questions":[{"id":"age","type":"choice","text":{"ca":"Franja d'edat","es":"Franja de edad","en":"Age band","fr":"Tranche d'âge","de":"Altersgruppe","pt":"Faixa etária","it":"Fascia d'età"},"options":["<26","26-45","46-65","66-70","70+"]},{"id":"cover","type":"choice","text":{"ca":"Nivell de cobertura","es":"Nivel de cobertura","en":"Cover level","fr":"Niveau de garantie","de":"Deckungsumfang","pt":"Nível de cobertura","it":"Livello di copertura"},"options":["third-party","third-party-plus","all-risk"]},{"id":"excess","type":"number","text":{"ca":"Franquícia (€)","es":"Franquicia (€)","en":"Excess (€)","fr":"Franchise (€)","de":"Selbstbeteiligung (€)","pt":"Franquia (€)","it":"Franchigia (€)"}},{"id":"sub","type":"choice","text":{"ca":"Quin tipus és?","es":"¿De qué tipo es?","en":"What kind is it?","fr":"De quel type s'agit-il ?","de":"Um welche Art handelt es sich?","pt":"De que tipo é?","it":"Di che tipo è?"},"options":["car","moto","health","home","pets","life","legal"],"labels":{"car":{"ca":"Cotxe","es":"Coche","en":"Car","fr":"Voiture","de":"Auto","pt":"Carro","it":"Auto"},"moto":{"ca":"Moto","es":"Moto","en":"Motorbike","fr":"Moto","de":"Motorrad","pt":"Mota","it":"Moto"},"health":{"ca":"Salut","es":"Salud","en":"Health","fr":"Santé","de":"Gesundheit","pt":"Saúde","it":"Salute"},"home":{"ca":"Llar","es":"Hogar","en":"Home","fr":"Habitation","de":"Hausrat/Wohnen","pt":"Casa","it":"Casa"},"pets":{"ca":"Mascotes","es":"Mascotas","en":"Pets","fr":"Animaux","de":"Haustiere","pt":"Animais","it":"Animali"},"life":{"ca":"Vida","es":"Vida","en":"Life","fr":"Vie","de":"Leben","pt":"Vida","it":"Vita"},"legal":{"ca":"Defensa legal / responsabilitat","es":"Defensa jurídica / responsabilidad civil","en":"Legal protection / liability","fr":"Protection juridique / responsabilité civile","de":"Rechtsschutz / Haftpflicht","pt":"Proteção jurídica / responsabilidade civil","it":"Tutela legale / responsabilità civile"}}}],"reference":{"ES":[{"sub":"car","brand":"Mapfre","url":null,"monthlyMin":13.33,"monthlyMax":27.92,"currency":"EUR","note":"Terceros 160/yr to todo riesgo franquicia 335/yr"},{"sub":"moto","brand":"Mapfre","url":null,"monthlyMin":5.5,"monthlyMax":10.5,"currency":"EUR","note":"Terceros 66/yr to todo riesgo franq. 126/yr"},{"sub":"health","brand":"Mapfre","url":null,"monthlyMin":18,"monthlyMax":42,"currency":"EUR","note":"Tu eliges to Supra, from prices"},{"sub":"home","brand":"Mapfre","url":null,"monthlyMin":10,"monthlyMax":10,"currency":"EUR","note":"Hogar from 120/yr"},{"sub":"pets","brand":"Mapfre","url":null,"monthlyMin":2.5,"monthlyMax":5.33,"currency":"EUR","note":"RC 30/yr; accident vet 64/yr"},{"sub":"car","brand":"Mutua Madrileña","url":null,"monthlyMin":20.67,"monthlyMax":31.17,"currency":"EUR","note":"Terceros 248/yr to todo riesgo franq. 374/yr"},{"sub":"moto","brand":"Mutua Madrileña","url":null,"monthlyMin":6.25,"monthlyMax":6.58,"currency":"EUR","note":"Entry from 75-79/yr"},{"sub":"health","brand":"Mutua Madrileña","url":null,"monthlyMin":17.22,"monthlyMax":38,"currency":"EUR","note":"Adeslas-based Basico to Plena"},{"sub":"home","brand":"Mutua Madrileña","url":null,"monthlyMin":12.5,"monthlyMax":12.5,"currency":"EUR","note":"Hogar from 150/yr"},{"sub":"car","brand":"Línea Directa","url":null,"monthlyMin":12.25,"monthlyMax":24.75,"currency":"EUR","note":"Terceros 147/yr to todo riesgo franq. 297/yr"},{"sub":"moto","brand":"Línea Directa","url":null,"monthlyMin":7.08,"monthlyMax":9.25,"currency":"EUR","note":"Terceros ampliado 85/yr; robo+incendio 111/yr"},{"sub":"health","brand":"Línea Directa","url":null,"monthlyMin":19.9,"monthlyMax":39.9,"currency":"EUR","note":"Promo no copay to Completo"},{"sub":"pets","brand":"Línea Directa","url":null,"monthlyMin":18.9,"monthlyMax":18.9,"currency":"EUR","note":"Vet + third-party, from"},{"sub":"legal","brand":"Línea Directa","url":null,"monthlyMin":2,"monthlyMax":2,"currency":"EUR","note":"Ocupacion ilegal 24/yr"},{"sub":"car","brand":"Allianz Direct","url":null,"monthlyMin":14.08,"monthlyMax":14.08,"currency":"EUR","note":"Online entry from 169/yr"},{"sub":"moto","brand":"Allianz Direct","url":null,"monthlyMin":6.67,"monthlyMax":6.67,"currency":"EUR","note":"Entry from 80/yr"},{"sub":"health","brand":"Allianz","url":null,"monthlyMin":33.95,"monthlyMax":40,"currency":"EUR","note":"Promo 33.95 (3 months free), base 40"},{"sub":"pets","brand":"Allianz","url":null,"monthlyMin":2.08,"monthlyMax":3.92,"currency":"EUR","note":"Completo 24.99/yr; with vets 47/yr"},{"sub":"home","brand":"AXA","url":null,"monthlyMin":5.83,"monthlyMax":5.83,"currency":"EUR","note":"Online quote from 70/yr"},{"sub":"car","brand":"Verti","url":null,"monthlyMin":15,"monthlyMax":15,"currency":"EUR","note":"Cars from 180/yr"},{"sub":"moto","brand":"Verti","url":null,"monthlyMin":6.5,"monthlyMax":6.5,"currency":"EUR","note":"Moto from 78/yr"},{"sub":"home","brand":"Verti","url":null,"monthlyMin":6.83,"monthlyMax":6.83,"currency":"EUR","note":"Hogar from 82/yr"},{"sub":"pets","brand":"Verti","url":null,"monthlyMin":2.5,"monthlyMax":4.98,"currency":"EUR","note":"S (RC) to M (vet)"},{"sub":"car","brand":"Qualitas Auto","url":null,"monthlyMin":12.17,"monthlyMax":17.58,"currency":"EUR","note":"Terceros 146/yr to TR franquicia 211/yr"},{"sub":"moto","brand":"Qualitas Auto","url":null,"monthlyMin":8.25,"monthlyMax":15.5,"currency":"EUR","note":"Terceros 99/yr to todo riesgo 186/yr"},{"sub":"health","brand":"SegurCaixa Adeslas","url":null,"monthlyMin":22.5,"monthlyMax":51,"currency":"EUR","note":"Adeslas GO to Plena"},{"sub":"pets","brand":"SegurCaixa Adeslas","url":null,"monthlyMin":5.85,"monthlyMax":24.74,"currency":"EUR","note":"Basica (RC) to Completa (vet)"},{"sub":"legal","brand":"SegurCaixa Adeslas","url":null,"monthlyMin":7.2,"monthlyMax":7.2,"currency":"EUR","note":"Proteccion Juridica basic"},{"sub":"health","brand":"Santalucía","url":null,"monthlyMin":23.2,"monthlyMax":46.3,"currency":"EUR","note":"Salud Primero to Mas Salud"},{"sub":"health","brand":"BBVA","url":null,"monthlyMin":39.86,"monthlyMax":39.86,"currency":"EUR","note":"Salud Contigo (Sanitas)"},{"sub":"health","brand":"Nationale-Nederlanden","url":null,"monthlyMin":31,"monthlyMax":47,"currency":"EUR","note":"With Sanitas: copago to completo"},{"sub":"health","brand":"Sanitas","url":null,"monthlyMin":22.1,"monthlyMax":40.41,"currency":"EUR","note":"Accede/Avanza to Mas Salud Optima"},{"sub":"pets","brand":"Sanitas","url":null,"monthlyMin":20,"monthlyMax":35,"currency":"EUR","note":"Salud Mascotas range"},{"sub":"health","brand":"ASISA","url":null,"monthlyMin":14.43,"monthlyMax":33,"currency":"EUR","note":"Asisa Ya copago to complete no-copay"},{"sub":"pets","brand":"ASISA","url":null,"monthlyMin":9.9,"monthlyMax":11.75,"currency":"EUR","note":"Vet 9.90; vet+RC 11.75"},{"sub":"health","brand":"DKV","url":null,"monthlyMin":17,"monthlyMax":42,"currency":"EUR","note":"Integral Complet to Seleccion"},{"sub":"home","brand":"DKV","url":null,"monthlyMin":10.7,"monthlyMax":15.7,"currency":"EUR","note":"EcoHogar Basic to Plus"}],"PT":[{"sub":"health","brand":"Multicare","url":null,"monthlyMin":8.2,"monthlyMax":45,"currency":"EUR","note":"Multicare 1-3, promo prices from"},{"sub":"pets","brand":"Fidelidade","url":null,"monthlyMin":2.93,"monthlyMax":18.4,"currency":"EUR","note":"Pet 1-3, RC plus vet network"},{"sub":"health","brand":"Ageas","url":null,"monthlyMin":10.9,"monthlyMax":17.9,"currency":"EUR","note":"Medis Light, 17.90 with dental"},{"sub":"car","brand":"Ageas","url":null,"monthlyMin":10,"monthlyMax":12.92,"currency":"EUR","note":"Seguro Directo from 10/mo; Protec 155/yr"},{"sub":"moto","brand":"Ageas","url":null,"monthlyMin":6.5,"monthlyMax":6.5,"currency":"EUR","note":"Third-party, 125cc example, from"},{"sub":"car","brand":"Generali Tranquilidade","url":null,"monthlyMin":9.38,"monthlyMax":9.38,"currency":"EUR","note":"Auto from price, depends on profile"},{"sub":"moto","brand":"Generali Tranquilidade","url":null,"monthlyMin":10.22,"monthlyMax":10.22,"currency":"EUR","note":"Moto from price"},{"sub":"health","brand":"Generali Tranquilidade","url":null,"monthlyMin":7.24,"monthlyMax":30.9,"currency":"EUR","note":"Base to Mais plans, from"},{"sub":"home","brand":"Generali Tranquilidade","url":null,"monthlyMin":3.75,"monthlyMax":3.75,"currency":"EUR","note":"From 45 EUR/yr"},{"sub":"pets","brand":"Generali Tranquilidade","url":null,"monthlyMin":6.65,"monthlyMax":11.72,"currency":"EUR","note":"Caes e Gatos Base to Mais"},{"sub":"car","brand":"LOGO Seguros","url":null,"monthlyMin":7.07,"monthlyMax":10.26,"currency":"EUR","note":"Light to Topping, from"},{"sub":"moto","brand":"LOGO Seguros","url":null,"monthlyMin":7.66,"monthlyMax":7.66,"currency":"EUR","note":"Moto from price"},{"sub":"health","brand":"LOGO Seguros","url":null,"monthlyMin":4.1,"monthlyMax":23,"currency":"EUR","note":"Simples/Mais plans, from"},{"sub":"home","brand":"LOGO Seguros","url":null,"monthlyMin":3,"monthlyMax":3,"currency":"EUR","note":"Casa from price"},{"sub":"health","brand":"Caravela Seguros","url":null,"monthlyMin":10.9,"monthlyMax":12.65,"currency":"EUR","note":"Light/Dental to Medis Individual, from"},{"sub":"home","brand":"Caravela Seguros","url":null,"monthlyMin":3.75,"monthlyMax":3.75,"currency":"EUR","note":"Multirriscos from 45 EUR/yr"},{"sub":"pets","brand":"Caravela Seguros","url":null,"monthlyMin":2.25,"monthlyMax":2.25,"currency":"EUR","note":"Third-party liability only, 27 EUR/yr"},{"sub":"health","brand":"Ocidental","url":null,"monthlyMin":10.57,"monthlyMax":13.12,"currency":"EUR","note":"Medis Opcao 1 reference, from"},{"sub":"health","brand":"Santander Portugal","url":null,"monthlyMin":16.2,"monthlyMax":32.4,"currency":"EUR","note":"CUF Santander to OneCare, daily x30"},{"sub":"health","brand":"Medis","url":null,"monthlyMin":10.57,"monthlyMax":17.9,"currency":"EUR","note":"Light 10.90; dental 17.90; Opcao 1"},{"sub":"health","brand":"AdvanceCare","url":null,"monthlyMin":12,"monthlyMax":40,"currency":"EUR","note":"Saude +55 Light to Valor Mais"},{"sub":"health","brand":"Saude Prime","url":null,"monthlyMin":6.75,"monthlyMax":13.04,"currency":"EUR","note":"Plano Base to Seguro Saude Prime"}],"FR":[{"sub":"car","brand":"AXA","url":null,"monthlyMin":11.78,"monthlyMax":60,"currency":"EUR","note":"Km-limited from 11.78; third-party 15.21; all-risk from 60"},{"sub":"health","brand":"AXA","url":null,"monthlyMin":9.21,"monthlyMax":24.36,"currency":"EUR","note":"Ma Santé Hospi to Néo from"},{"sub":"home","brand":"AXA","url":null,"monthlyMin":5.1,"monthlyMax":7.75,"currency":"EUR","note":"Student 61.20/yr to owner 93/yr"},{"sub":"pets","brand":"AXA","url":null,"monthlyMin":3.9,"monthlyMax":15.22,"currency":"EUR","note":"Basic accident to Économique 50% vet cover"},{"sub":"home","brand":"MAIF","url":null,"monthlyMin":23.91,"monthlyMax":27.25,"currency":"EUR","note":"2026 examples T3/T4, formula 1-2, 160 EUR deductible"},{"sub":"pets","brand":"MAIF","url":null,"monthlyMin":20.22,"monthlyMax":35.28,"currency":"EUR","note":"Vet via Animaux Santé: Sérénité to Zen"},{"sub":"car","brand":"MACIF","url":null,"monthlyMin":22.92,"monthlyMax":38.19,"currency":"EUR","note":"Économique to Protectrice, from prices"},{"sub":"health","brand":"MACIF","url":null,"monthlyMin":22.5,"monthlyMax":60.75,"currency":"EUR","note":"Primo young 22.50 to senior solo 60.75"},{"sub":"home","brand":"MACIF","url":null,"monthlyMin":10.56,"monthlyMax":31.1,"currency":"EUR","note":"Tenant basic to owner 74 m2 Paris"},{"sub":"pets","brand":"MACIF","url":null,"monthlyMin":15,"monthlyMax":21,"currency":"EUR","note":"Économique vet: cat 15, dog 21; members only"},{"sub":"car","brand":"MAAF","url":null,"monthlyMin":13,"monthlyMax":45,"currency":"EUR","note":"Tiers Éco from 13 to Tous Risques Éco 45"},{"sub":"health","brand":"MAAF","url":null,"monthlyMin":7.37,"monthlyMax":35,"currency":"EUR","note":"Vivazen youth from 7.37; adult from 35"},{"sub":"home","brand":"MAAF","url":null,"monthlyMin":15.63,"monthlyMax":30.63,"currency":"EUR","note":"TEMPO tenant studio to owner house"},{"sub":"pets","brand":"MAAF","url":null,"monthlyMin":15.78,"monthlyMax":15.78,"currency":"EUR","note":"Vet mutuelle from 15.78; clients only"},{"sub":"car","brand":"Groupama","url":null,"monthlyMin":15,"monthlyMax":50,"currency":"EUR","note":"Mini third-party from 15 to Essentielle up to 50"},{"sub":"moto","brand":"Groupama","url":null,"monthlyMin":25,"monthlyMax":55,"currency":"EUR","note":"Eco third-party 25-30 to Eco+ options 40-55"},{"sub":"health","brand":"Groupama","url":null,"monthlyMin":23.7,"monthlyMax":45,"currency":"EUR","note":"Solo from 23.70; young basic 24-45"},{"sub":"home","brand":"Groupama","url":null,"monthlyMin":12.4,"monthlyMax":25.38,"currency":"EUR","note":"Indispensable apartment 12.40 to house 25.38"},{"sub":"pets","brand":"Groupama","url":null,"monthlyMin":9.9,"monthlyMax":14.9,"currency":"EUR","note":"Essentielle vet: cat 9.90, dog 14.90"},{"sub":"car","brand":"Matmut","url":null,"monthlyMin":22.12,"monthlyMax":26.77,"currency":"EUR","note":"Tiers 22.12; Tiers-Vol-Incendie 26.77"},{"sub":"moto","brand":"Matmut","url":null,"monthlyMin":9.5,"monthlyMax":18.25,"currency":"EUR","note":"50cc scooters 114-219 EUR/yr"},{"sub":"health","brand":"Matmut","url":null,"monthlyMin":19,"monthlyMax":50,"currency":"EUR","note":"Young mutuelle 19 to ~50"},{"sub":"home","brand":"Matmut","url":null,"monthlyMin":6.29,"monthlyMax":9,"currency":"EUR","note":"Student tenant 6.29; owner from 9"},{"sub":"pets","brand":"Matmut","url":null,"monthlyMin":16,"monthlyMax":16,"currency":"EUR","note":"Assur'4Pattes vet from ~16"},{"sub":"home","brand":"Allianz","url":null,"monthlyMin":11.94,"monthlyMax":11.94,"currency":"EUR","note":"Base home offer from 11.94"},{"sub":"pets","brand":"Allianz","url":null,"monthlyMin":9.11,"monthlyMax":10.87,"currency":"EUR","note":"Vet cover: cat from 9.11, dog 10.87"},{"sub":"car","brand":"Direct Assurance","url":null,"monthlyMin":19.26,"monthlyMax":29.19,"currency":"EUR","note":"Tiers from 19.26; Tiers maxi from 29.19"},{"sub":"home","brand":"Direct Assurance","url":null,"monthlyMin":7.8,"monthlyMax":7.8,"currency":"EUR","note":"Entry home from 7.80"},{"sub":"car","brand":"Crédit Agricole","url":null,"monthlyMin":26.3,"monthlyMax":41.41,"currency":"EUR","note":"Tiers Intégrale to Tous Risques Initiale, bonus profile"},{"sub":"health","brand":"Crédit Agricole","url":null,"monthlyMin":32.14,"monthlyMax":108.4,"currency":"EUR","note":"Young single, basic to max level"},{"sub":"home","brand":"Crédit Agricole","url":null,"monthlyMin":6,"monthlyMax":26.9,"currency":"EUR","note":"Jeune from 6; owner average 26.90"},{"sub":"pets","brand":"Crédit Agricole","url":null,"monthlyMin":14,"monthlyMax":14,"currency":"EUR","note":"Vet cover from ~14 (Initiale)"},{"sub":"car","brand":"GMF","url":null,"monthlyMin":9.23,"monthlyMax":30,"currency":"EUR","note":"Tiers 9.23, Médiane 19.26, Tous Risques from ~30"},{"sub":"moto","brand":"GMF","url":null,"monthlyMin":15,"monthlyMax":21.81,"currency":"EUR","note":"Tiers 15-20 scooters; Tous Risques from 21.81"},{"sub":"health","brand":"GMF","url":null,"monthlyMin":14.75,"monthlyMax":55.39,"currency":"EUR","note":"Santé Pass level 1: age 18 to age 50"},{"sub":"home","brand":"GMF","url":null,"monthlyMin":9.95,"monthlyMax":19.19,"currency":"EUR","note":"Domo Pass Éco: tenant 9.95, owner 19.19"},{"sub":"pets","brand":"GMF","url":null,"monthlyMin":9.27,"monthlyMax":9.27,"currency":"EUR","note":"Fidélio vet from 9.27; limit 763 EUR/yr"},{"sub":"car","brand":"Generali","url":null,"monthlyMin":18.63,"monthlyMax":39,"currency":"EUR","note":"Tiers from ~18.6 to Tous risques from ~39"},{"sub":"home","brand":"Generali","url":null,"monthlyMin":12.64,"monthlyMax":12.64,"currency":"EUR","note":"Official example 2-room flat TTC"},{"sub":"pets","brand":"Swiss Life","url":null,"monthlyMin":11.5,"monthlyMax":25,"currency":"EUR","note":"Économique from 11.50; Confort from 25"},{"sub":"car","brand":"BoursoBank","url":null,"monthlyMin":14.25,"monthlyMax":14.25,"currency":"EUR","note":"Carapass from 14.25"},{"sub":"home","brand":"BoursoBank","url":null,"monthlyMin":5.97,"monthlyMax":5.97,"currency":"EUR","note":"Alabri from 5.97"},{"sub":"health","brand":"Harmonie Mutuelle","url":null,"monthlyMin":38,"monthlyMax":55,"currency":"EUR","note":"Basic from 38; PSI221 ~55"},{"sub":"pets","brand":"Harmonie Mutuelle","url":null,"monthlyMin":6.6,"monthlyMax":6.6,"currency":"EUR","note":"Santé animale from 6.60; members only"},{"sub":"health","brand":"MGEN","url":null,"monthlyMin":16.75,"monthlyMax":24.5,"currency":"EUR","note":"Entry ranges; Efficience Santé from 24.50"},{"sub":"pets","brand":"MGEN","url":null,"monthlyMin":6.7,"monthlyMax":10.1,"currency":"EUR","note":"Vet cover: cat 6.70, dog 10.10"},{"sub":"health","brand":"Malakoff Humanis","url":null,"monthlyMin":10.19,"monthlyMax":31.61,"currency":"EUR","note":"Pack Santé basic 10.19; young 25.80-31.61"},{"sub":"car","brand":"AG2R La Mondiale","url":null,"monthlyMin":29.67,"monthlyMax":58.33,"currency":"EUR","note":"Via MAIF: Initiale 356/yr; Différence 450-700/yr"},{"sub":"health","brand":"AG2R La Mondiale","url":null,"monthlyMin":9.82,"monthlyMax":142,"currency":"EUR","note":"Protecvia from 9.82; ~142 avg full cover"},{"sub":"pets","brand":"AG2R La Mondiale","url":null,"monthlyMin":9.9,"monthlyMax":13,"currency":"EUR","note":"Vet cover 70-80%, 3 levels"},{"sub":"health","brand":"Alan","url":null,"monthlyMin":49,"monthlyMax":91,"currency":"EUR","note":"Self-employed plans Rubis/Émeraude/Saphir"}],"DE":[{"sub":"home","brand":"HUK-COBURG","url":null,"monthlyMin":2.17,"monthlyMax":2.17,"currency":"EUR","note":"Hausrat from 26 EUR/yr"},{"sub":"pets","brand":"HUK-COBURG","url":null,"monthlyMin":5.08,"monthlyMax":5.08,"currency":"EUR","note":"Dog liability from 61 EUR/yr"},{"sub":"car","brand":"Allianz","url":null,"monthlyMin":8.25,"monthlyMax":17.67,"currency":"EUR","note":"Haftpflicht from 99/yr to Vollkasko from 212/yr"},{"sub":"moto","brand":"Allianz","url":null,"monthlyMin":3.83,"monthlyMax":13.67,"currency":"EUR","note":"Haftpflicht 46/yr to Vollkasko 164/yr"},{"sub":"health","brand":"Allianz","url":null,"monthlyMin":295.67,"monthlyMax":1200,"currency":"EUR","note":"PKV from 295.67; full cover up to 1200+"},{"sub":"home","brand":"Allianz","url":null,"monthlyMin":3.01,"monthlyMax":3.01,"currency":"EUR","note":"Hausrat from 3.01/mo"},{"sub":"pets","brand":"Allianz","url":null,"monthlyMin":4.96,"monthlyMax":119.56,"currency":"EUR","note":"Basic vet 4.96 to Premium Vollschutz dog 119.56"},{"sub":"pets","brand":"Allianz","url":null,"monthlyMin":6.15,"monthlyMax":6.15,"currency":"EUR","note":"Tierhalterhaftpflicht from 6.15/mo"},{"sub":"home","brand":"HUK24","url":null,"monthlyMin":1.67,"monthlyMax":1.67,"currency":"EUR","note":"Hausrat from 20 EUR/yr"},{"sub":"legal","brand":"HUK24","url":null,"monthlyMin":2.83,"monthlyMax":4.75,"currency":"EUR","note":"Privathaftpflicht 34/yr single, 57/yr family"},{"sub":"pets","brand":"HUK24","url":null,"monthlyMin":4.7,"monthlyMax":4.7,"currency":"EUR","note":"Dog liability from 56.40/yr"},{"sub":"pets","brand":"HUK24","url":null,"monthlyMin":6.29,"monthlyMax":90,"currency":"EUR","note":"Vet cover from 6.29 to 90+ for dogs"},{"sub":"car","brand":"DEVK","url":null,"monthlyMin":13.65,"monthlyMax":13.65,"currency":"EUR","note":"Kfz-Haftpflicht example, from 13.65/mo"},{"sub":"moto","brand":"DEVK","url":null,"monthlyMin":3.95,"monthlyMax":9.7,"currency":"EUR","note":"Haftpflicht 3.95 to Vollkasko mit SB 9.70"},{"sub":"health","brand":"DEVK","url":null,"monthlyMin":350,"monthlyMax":700,"currency":"EUR","note":"PKV typical range per DEVK"},{"sub":"home","brand":"DEVK","url":null,"monthlyMin":3.9,"monthlyMax":3.9,"currency":"EUR","note":"Hausrat example 46.90/yr"},{"sub":"pets","brand":"DEVK","url":null,"monthlyMin":5.5,"monthlyMax":5.5,"currency":"EUR","note":"Dog liability from 5.50/mo"},{"sub":"legal","brand":"DEVK","url":null,"monthlyMin":5.38,"monthlyMax":26.73,"currency":"EUR","note":"Housing legal module to full Komfort clever pack"},{"sub":"car","brand":"R+V","url":null,"monthlyMin":2.5,"monthlyMax":2.5,"currency":"EUR","note":"Haftpflicht from 30/yr (max bonus)"},{"sub":"home","brand":"R+V","url":null,"monthlyMin":2.08,"monthlyMax":2.08,"currency":"EUR","note":"Hausrat classic 55 m2 from 2.08/mo"},{"sub":"pets","brand":"R+V","url":null,"monthlyMin":4.61,"monthlyMax":4.61,"currency":"EUR","note":"Dog liability from 4.61/mo"},{"sub":"pets","brand":"R+V","url":null,"monthlyMin":7.15,"monthlyMax":28.03,"currency":"EUR","note":"Dog OP cover Basis to Exzellent"},{"sub":"health","brand":"ADAC","url":null,"monthlyMin":1.96,"monthlyMax":4.48,"currency":"EUR","note":"Travel health only, 23.50-53.80/yr"},{"sub":"home","brand":"ADAC","url":null,"monthlyMin":3.36,"monthlyMax":3.36,"currency":"EUR","note":"Hausrat from 3.36/mo, 40 m2"},{"sub":"car","brand":"CosmosDirekt","url":null,"monthlyMin":5.25,"monthlyMax":5.25,"currency":"EUR","note":"Haftpflicht from 63/yr"},{"sub":"moto","brand":"CosmosDirekt","url":null,"monthlyMin":1.89,"monthlyMax":7.74,"currency":"EUR","note":"Haftpflicht from 22.63/yr to Vollkasko from 92.90/yr"},{"sub":"life","brand":"CosmosDirekt","url":null,"monthlyMin":8.6,"monthlyMax":8.6,"currency":"EUR","note":"Berufsunfahigkeit from 8.60/mo"},{"sub":"home","brand":"CosmosDirekt","url":null,"monthlyMin":1.37,"monthlyMax":2.25,"currency":"EUR","note":"Hausrat from 1.37 (deductible) to ~27/yr small flat"},{"sub":"legal","brand":"CosmosDirekt","url":null,"monthlyMin":17.43,"monthlyMax":17.43,"currency":"EUR","note":"Rechtsschutz with ADVOCARD from 17.43/mo"},{"sub":"car","brand":"VHV","url":null,"monthlyMin":15.83,"monthlyMax":37.5,"currency":"EUR","note":"Haftpflicht 190-250/yr; with Teilkasko 300-450/yr"},{"sub":"moto","brand":"VHV","url":null,"monthlyMin":2.36,"monthlyMax":11.67,"currency":"EUR","note":"Haftpflicht from 2.36/mo; plus Teilkasko 50-140/yr"},{"sub":"home","brand":"VHV","url":null,"monthlyMin":2.33,"monthlyMax":2.33,"currency":"EUR","note":"Hausrat from 2.33/mo"},{"sub":"pets","brand":"VHV","url":null,"monthlyMin":5.04,"monthlyMax":5.49,"currency":"EUR","note":"Dog liability Klassik-Garant from 60.51/yr"},{"sub":"car","brand":"ERGO","url":null,"monthlyMin":15,"monthlyMax":35,"currency":"EUR","note":"Haftpflicht from 15-25, Teilkasko 20-35/mo"},{"sub":"moto","brand":"ERGO","url":null,"monthlyMin":4,"monthlyMax":12,"currency":"EUR","note":"Haftpflicht 50-140/yr"},{"sub":"health","brand":"ERGO","url":null,"monthlyMin":350,"monthlyMax":750,"currency":"EUR","note":"PKV range per ERGO"},{"sub":"home","brand":"ERGO","url":null,"monthlyMin":12.58,"monthlyMax":12.58,"currency":"EUR","note":"Hausrat from 151/yr"},{"sub":"pets","brand":"ERGO","url":null,"monthlyMin":8.18,"monthlyMax":8.18,"currency":"EUR","note":"Dog liability from 98.16/yr"},{"sub":"legal","brand":"ERGO","url":null,"monthlyMin":12.17,"monthlyMax":12.17,"currency":"EUR","note":"Landlord legal from 12.17/mo"},{"sub":"moto","brand":"AXA","url":null,"monthlyMin":5.28,"monthlyMax":5.28,"currency":"EUR","note":"Motorrad from 5.28/mo"},{"sub":"home","brand":"AXA","url":null,"monthlyMin":1.56,"monthlyMax":1.56,"currency":"EUR","note":"Hausrat from 1.56/mo"},{"sub":"pets","brand":"AXA","url":null,"monthlyMin":5.03,"monthlyMax":5.03,"currency":"EUR","note":"Dog liability from 60.34/yr"},{"sub":"pets","brand":"Alte Leipziger","url":null,"monthlyMin":7,"monthlyMax":7,"currency":"EUR","note":"Dog liability from ~7/mo"},{"sub":"car","brand":"Hannoversche","url":null,"monthlyMin":4.8,"monthlyMax":6.55,"currency":"EUR","note":"Haftpflicht promo examples, best profile"},{"sub":"health","brand":"TK","url":null,"monthlyMin":110.38,"monthlyMax":110.38,"currency":"EUR","note":"Student flat rate, excl. care insurance"},{"sub":"health","brand":"AOK","url":null,"monthlyMin":130,"monthlyMax":145,"currency":"EUR","note":"Student flat rate range"},{"sub":"health","brand":"IKK classic","url":null,"monthlyMin":151.08,"monthlyMax":156.21,"currency":"EUR","note":"Student flat rate incl. care insurance"},{"sub":"health","brand":"hkk","url":null,"monthlyMin":140.3,"monthlyMax":145.43,"currency":"EUR","note":"Student flat rate (<23 / 23+)"}],"IT":[{"sub":"car","brand":"Unipol","url":null,"monthlyMin":10.92,"monthlyMax":62.5,"currency":"EUR","note":"RCA 131 EUR/yr to RCA+theft/glass 750 EUR/yr"},{"sub":"moto","brand":"Unipol","url":null,"monthlyMin":9.17,"monthlyMax":40,"currency":"EUR","note":"RCA moto to extended, 110-480 EUR/yr"},{"sub":"health","brand":"UniSalute","url":null,"monthlyMin":4.6,"monthlyMax":23,"currency":"EUR","note":"Essential to Extra plans"},{"sub":"home","brand":"Unipol","url":null,"monthlyMin":12.5,"monthlyMax":25,"currency":"EUR","note":"Unica Unipol Casa 150-300 EUR/yr"},{"sub":"pets","brand":"Unipol","url":null,"monthlyMin":10,"monthlyMax":25,"currency":"EUR","note":"Cane e Gatto, third-party + vet"},{"sub":"pets","brand":"UniSalute","url":null,"monthlyMin":4.58,"monthlyMax":4.58,"currency":"EUR","note":"My Pet basic health policy from 55 EUR/yr"},{"sub":"car","brand":"Allianz Direct","url":null,"monthlyMin":13.42,"monthlyMax":13.42,"currency":"EUR","note":"RC Auto from 161 EUR/yr"},{"sub":"moto","brand":"Allianz Direct","url":null,"monthlyMin":9.42,"monthlyMax":11.92,"currency":"EUR","note":"RC Moto 113-143 EUR/yr"},{"sub":"health","brand":"Allianz","url":null,"monthlyMin":50,"monthlyMax":50,"currency":"EUR","note":"ULTRA Salute, indicative from 50/month"},{"sub":"legal","brand":"Allianz","url":null,"monthlyMin":5.33,"monthlyMax":5.33,"currency":"EUR","note":"Tutela Legale ULTRA from 5.33/month"},{"sub":"moto","brand":"Prima","url":null,"monthlyMin":8,"monthlyMax":8,"currency":"EUR","note":"RC Moto minimum reference from 96 EUR/yr"},{"sub":"car","brand":"Genertel","url":null,"monthlyMin":10.92,"monthlyMax":10.92,"currency":"EUR","note":"RCA from 131 EUR/yr, clean profile"},{"sub":"moto","brand":"Genertel","url":null,"monthlyMin":7.08,"monthlyMax":7.08,"currency":"EUR","note":"RC Moto from 85 EUR/yr"},{"sub":"home","brand":"Genertel","url":null,"monthlyMin":9,"monthlyMax":37.5,"currency":"EUR","note":"Basic from 9/month to complete 450 EUR/yr"},{"sub":"moto","brand":"Verti","url":null,"monthlyMin":11.67,"monthlyMax":11.67,"currency":"EUR","note":"RC Moto example 140 EUR/yr"},{"sub":"home","brand":"Verti","url":null,"monthlyMin":4.92,"monthlyMax":4.92,"currency":"EUR","note":"Casa e Famiglia from 59 EUR/yr"},{"sub":"car","brand":"Poste Italiane","url":null,"monthlyMin":29.17,"monthlyMax":62.5,"currency":"EUR","note":"Poste Guidare Sicuri RC 350-750 EUR/yr"},{"sub":"health","brand":"Poste Italiane","url":null,"monthlyMin":15,"monthlyMax":45,"currency":"EUR","note":"Vivere Protetti, per person per month"},{"sub":"home","brand":"Poste Italiane","url":null,"monthlyMin":10,"monthlyMax":25,"currency":"EUR","note":"Vivere Protetti Patrimonio 120-300 EUR/yr"},{"sub":"pets","brand":"Poste Italiane","url":null,"monthlyMin":12.5,"monthlyMax":20.83,"currency":"EUR","note":"Animali Domestici 150-250 EUR/yr"}],"GB":[{"sub":"health","brand":"Aviva","url":null,"monthlyMin":47.15,"monthlyMax":48,"currency":"GBP","note":"From GBP1.55/day, under GBP48/month"},{"sub":"pets","brand":"Direct Line","url":null,"monthlyMin":5,"monthlyMax":8,"currency":"GBP","note":"Cats from 5, dogs from 8 per month"},{"sub":"moto","brand":"Hastings Direct","url":null,"monthlyMin":11.17,"monthlyMax":11.17,"currency":"GBP","note":"From GBP134/yr (cheapest 10% of customers)"},{"sub":"home","brand":"Hastings Direct","url":null,"monthlyMin":10.58,"monthlyMax":10.58,"currency":"GBP","note":"From GBP127/yr (cheapest 10% of customers)"},{"sub":"car","brand":"LV=","url":null,"monthlyMin":24.92,"monthlyMax":24.92,"currency":"GBP","note":"From GBP299/yr (cheapest 10% of new customers)"},{"sub":"home","brand":"LV=","url":null,"monthlyMin":9.92,"monthlyMax":9.92,"currency":"GBP","note":"From GBP119/yr contents quotes"},{"sub":"life","brand":"LV=","url":null,"monthlyMin":5,"monthlyMax":5,"currency":"GBP","note":"Life cover from GBP5/month"},{"sub":"car","brand":"AXA UK","url":null,"monthlyMin":22.42,"monthlyMax":22.42,"currency":"GBP","note":"From GBP269/yr comprehensive"},{"sub":"home","brand":"AXA UK","url":null,"monthlyMin":16.58,"monthlyMax":16.58,"currency":"GBP","note":"From GBP199/yr"},{"sub":"health","brand":"AXA Health","url":null,"monthlyMin":42.05,"monthlyMax":51.75,"currency":"GBP","note":"Age 30-40 example, GBP250 excess, excl. IPT"},{"sub":"health","brand":"Halifax","url":null,"monthlyMin":18,"monthlyMax":18,"currency":"GBP","note":"Health Plan Essential from GBP18/month"},{"sub":"life","brand":"Legal & General","url":null,"monthlyMin":5,"monthlyMax":26.33,"currency":"GBP","note":"Life from GBP5, reported average GBP26.33"},{"sub":"health","brand":"Vitality","url":null,"monthlyMin":18,"monthlyMax":44.1,"currency":"GBP","note":"Health Lite from 18; base about 1.45/day"},{"sub":"health","brand":"WPA","url":null,"monthlyMin":11,"monthlyMax":46,"currency":"GBP","note":"Core/Essentials health plans"},{"sub":"health","brand":"Simplyhealth","url":null,"monthlyMin":25.1,"monthlyMax":25.1,"currency":"GBP","note":"1-2-3 Health cash plan from"},{"sub":"health","brand":"Simplyhealth","url":null,"monthlyMin":12.3,"monthlyMax":12.3,"currency":"GBP","note":"Dental Plan from"}]}},{"id":"energy","match":["energy","energia","energía","electricity","gas","utilities"],"questions":[{"id":"power","type":"number","text":{"ca":"Potència contractada (kW)","es":"Potencia contratada (kW)","en":"Contracted power (kW)","fr":"Puissance souscrite (kVA)","de":"Vertragsleistung (kW)","pt":"Potência contratada (kVA)","it":"Potenza impegnata (kW)"}},{"id":"kwh","type":"number","text":{"ca":"Consum mensual (kWh)","es":"Consumo mensual (kWh)","en":"Monthly usage (kWh)","fr":"Consommation mensuelle (kWh)","de":"Monatsverbrauch (kWh)","pt":"Consumo mensal (kWh)","it":"Consumo mensile (kWh)"}},{"id":"sub","type":"choice","text":{"ca":"Quin tipus és?","es":"¿De qué tipo es?","en":"What kind is it?","fr":"De quel type s'agit-il ?","de":"Um welche Art handelt es sich?","pt":"De que tipo é?","it":"Di che tipo è?"},"options":["electricity"],"labels":{"electricity":{"ca":"Electricitat","es":"Electricidad","en":"Electricity","fr":"Électricité","de":"Strom","pt":"Eletricidade","it":"Elettricità"}}}],"reference":{"IT":[{"sub":"electricity","brand":"Fastweb","url":null,"monthlyMin":37,"monthlyMax":37,"currency":"EUR","note":"Luce Flat Start, after 10 EUR fibre/mobile discount"}]}},{"id":"telecom","match":["telecom","mobile","fibre","internet","phone","utilities"],"questions":[{"id":"data","type":"number","text":{"ca":"Dades mòbils (GB)","es":"Datos móviles (GB)","en":"Mobile data (GB)","fr":"Data mobile (Go)","de":"Mobile Daten (GB)","pt":"Dados móveis (GB)","it":"Dati mobili (GB)"}},{"id":"speed","type":"number","text":{"ca":"Velocitat fibra (Mb)","es":"Velocidad fibra (Mb)","en":"Fibre speed (Mb)","fr":"Débit fibre (Mb)","de":"Glasfaser-Tempo (Mbit/s)","pt":"Velocidade fibra (Mb)","it":"Velocità fibra (Mb)"}},{"id":"bundle","type":"bool","text":{"ca":"Pack amb TV o mòbil?","es":"¿Pack con TV o móvil?","en":"Bundled with TV or mobile?","fr":"Pack avec TV ou mobile ?","de":"Bündel mit TV oder Mobil?","pt":"Pacote com TV ou móvel?","it":"In pacchetto con TV o cellulare?"}},{"id":"sub","type":"choice","text":{"ca":"Quin tipus és?","es":"¿De qué tipo es?","en":"What kind is it?","fr":"De quel type s'agit-il ?","de":"Um welche Art handelt es sich?","pt":"De que tipo é?","it":"Di che tipo è?"},"options":["mobile","fibre","bundle"],"labels":{"mobile":{"ca":"Mòbil","es":"Móvil","en":"Mobile","fr":"Mobile","de":"Mobilfunk","pt":"Telemóvel","it":"Cellulare"},"fibre":{"ca":"Fibra","es":"Fibra","en":"Fibre","fr":"Fibre","de":"Glasfaser/Internet","pt":"Fibra","it":"Fibra"},"bundle":{"ca":"Pack (fibra + mòbil)","es":"Paquete (fibra + móvil)","en":"Bundle (fibre + mobile)","fr":"Pack (fibre + mobile)","de":"Paket (Internet + Mobil)","pt":"Pacote (fibra + móvel)","it":"Pacchetto (fibra + mobile)"}}}],"reference":{"ES":[{"sub":"mobile","brand":"Movistar","url":null,"monthlyMin":20,"monthlyMax":35,"currency":"EUR","note":"50GB to unlimited"},{"sub":"fibre","brand":"Movistar","url":null,"monthlyMin":19.9,"monthlyMax":20.9,"currency":"EUR","note":"Fibra 300Mb"},{"sub":"bundle","brand":"Movistar","url":null,"monthlyMin":53,"monthlyMax":55,"currency":"EUR","note":"miMovistar base 600Mb + mobile"},{"sub":"mobile","brand":"Orange","url":null,"monthlyMin":16,"monthlyMax":31,"currency":"EUR","note":"Go Flex to Go Ilimitada"},{"sub":"fibre","brand":"Orange","url":null,"monthlyMin":30,"monthlyMax":49,"currency":"EUR","note":"Internet en casa after promo"},{"sub":"bundle","brand":"Orange","url":null,"monthlyMin":50,"monthlyMax":64,"currency":"EUR","note":"Fibre+mobile, with TV from 64"},{"sub":"mobile","brand":"Vodafone","url":null,"monthlyMin":11,"monthlyMax":26,"currency":"EUR","note":"30GB to unlimited 5G"},{"sub":"fibre","brand":"Vodafone","url":null,"monthlyMin":20,"monthlyMax":30,"currency":"EUR","note":"Fibra 600Mb promo then 30"},{"sub":"bundle","brand":"Vodafone","url":null,"monthlyMin":43,"monthlyMax":62.99,"currency":"EUR","note":"Fibre+mobile(+TV)"},{"sub":"mobile","brand":"Digi","url":null,"monthlyMin":3,"monthlyMax":10,"currency":"EUR","note":"5GB to unlimited"},{"sub":"fibre","brand":"Digi","url":null,"monthlyMin":10,"monthlyMax":30,"currency":"EUR","note":"500Mb own network to 1Gb national"},{"sub":"bundle","brand":"Digi","url":null,"monthlyMin":13,"monthlyMax":22,"currency":"EUR","note":"500Mb + mobile"},{"sub":"mobile","brand":"MásMóvil","url":null,"monthlyMin":4.9,"monthlyMax":13.9,"currency":"EUR","note":"15GB to 150GB"},{"sub":"fibre","brand":"MásMóvil","url":null,"monthlyMin":24.9,"monthlyMax":29.9,"currency":"EUR","note":"Fibra 500Mb promo/final"},{"sub":"bundle","brand":"MásMóvil","url":null,"monthlyMin":34.9,"monthlyMax":46.9,"currency":"EUR","note":"Fibre + 2 lines"},{"sub":"mobile","brand":"Yoigo","url":null,"monthlyMin":8,"monthlyMax":24,"currency":"EUR","note":"10GB to unlimited"},{"sub":"fibre","brand":"Yoigo","url":null,"monthlyMin":19.9,"monthlyMax":29.9,"currency":"EUR","note":"Fibra 600Mb promo/final"},{"sub":"bundle","brand":"Yoigo","url":null,"monthlyMin":49,"monthlyMax":61,"currency":"EUR","note":"Fibre + 2 lines promo"},{"sub":"mobile","brand":"O2","url":null,"monthlyMin":5,"monthlyMax":20,"currency":"EUR","note":"15GB to 300GB"},{"sub":"fibre","brand":"O2","url":null,"monthlyMin":23,"monthlyMax":31,"currency":"EUR","note":"Solo fibra range"},{"sub":"bundle","brand":"O2","url":null,"monthlyMin":35,"monthlyMax":50,"currency":"EUR","note":"Fibre+mobile(+TV)"},{"sub":"mobile","brand":"Pepephone","url":null,"monthlyMin":5,"monthlyMax":20,"currency":"EUR","note":"15GB to 300GB"},{"sub":"fibre","brand":"Pepephone","url":null,"monthlyMin":23,"monthlyMax":34.6,"currency":"EUR","note":"300Mb to 1Gb"},{"sub":"bundle","brand":"Pepephone","url":null,"monthlyMin":35,"monthlyMax":50,"currency":"EUR","note":"Fibre+mobile(+TV)"}],"PT":[{"sub":"mobile","brand":"NOS","url":null,"monthlyMin":11.99,"monthlyMax":16.99,"currency":"EUR","note":"Gigas 500GB to 200GB postpaid promo"},{"sub":"mobile","brand":"Vodafone","url":null,"monthlyMin":10.83,"monthlyMax":16.25,"currency":"EUR","note":"Ready 100GB/unlimited, 4-week x13/12"},{"sub":"bundle","brand":"Vodafone","url":null,"monthlyMin":29,"monthlyMax":59,"currency":"EUR","note":"fibra3 Light to fibra4 Light"},{"sub":"mobile","brand":"DIGI","url":null,"monthlyMin":4,"monthlyMax":7,"currency":"EUR","note":"50GB to 200GB, unlimited 6"},{"sub":"fibre","brand":"DIGI","url":null,"monthlyMin":7,"monthlyMax":10,"currency":"EUR","note":"500Mbps to 1Gbps"},{"sub":"bundle","brand":"DIGI","url":null,"monthlyMin":11,"monthlyMax":25,"currency":"EUR","note":"Fibre+mobile to 1Gbps+TV+mobile"},{"sub":"bundle","brand":"NOWO","url":null,"monthlyMin":27,"monthlyMax":27,"currency":"EUR","note":"Fibre+TV+phone+mobile, from"},{"sub":"fibre","brand":"NOWO","url":null,"monthlyMin":15,"monthlyMax":15,"currency":"EUR","note":"Internet only, from"},{"sub":"mobile","brand":"NOWO","url":null,"monthlyMin":4,"monthlyMax":7,"currency":"EUR","note":"DIGI mobile plans 50-200GB"},{"sub":"mobile","brand":"UZO","url":null,"monthlyMin":5,"monthlyMax":7,"currency":"EUR","note":"100GB to unlimited"},{"sub":"bundle","brand":"UZO","url":null,"monthlyMin":20,"monthlyMax":25,"currency":"EUR","note":"Fibre+mobile, with TV"},{"sub":"mobile","brand":"WOO","url":null,"monthlyMin":5,"monthlyMax":7,"currency":"EUR","note":"100GB to unlimited"},{"sub":"fibre","brand":"WOO","url":null,"monthlyMin":15,"monthlyMax":15,"currency":"EUR","note":"Fibre up to 1Gbps"},{"sub":"bundle","brand":"WOO","url":null,"monthlyMin":20,"monthlyMax":22,"currency":"EUR","note":"Fibre+mobile, from with TV"}],"FR":[{"sub":"mobile","brand":"Orange","url":null,"monthlyMin":8.99,"monthlyMax":20.99,"currency":"EUR","note":"2h 100Mo 8.99 to 5G+ 130Go 20.99, no commitment"},{"sub":"fibre","brand":"Orange","url":null,"monthlyMin":24.99,"monthlyMax":42.99,"currency":"EUR","note":"Livebox Lite 24.99; Classic 29.99 then 42.99"},{"sub":"bundle","brand":"Orange","url":null,"monthlyMin":46.98,"monthlyMax":46.98,"currency":"EUR","note":"Livebox Lite Fibre + 130Go 5G+ promo"},{"sub":"mobile","brand":"Sosh","url":null,"monthlyMin":1.99,"monthlyMax":20.99,"currency":"EUR","note":"1 Go to 300 Go 5G, no commitment"},{"sub":"fibre","brand":"Sosh","url":null,"monthlyMin":24.99,"monthlyMax":28.99,"currency":"EUR","note":"La Boîte Sosh 24.99; Boost Fibre 28.99"},{"sub":"bundle","brand":"Sosh","url":null,"monthlyMin":34.98,"monthlyMax":40.98,"currency":"EUR","note":"Duo fibre + mobile packs"},{"sub":"fibre","brand":"SFR","url":null,"monthlyMin":27.99,"monthlyMax":45.99,"currency":"EUR","note":"Fibre Starter 27.99 to Premium 45.99"},{"sub":"mobile","brand":"SFR","url":null,"monthlyMin":17.99,"monthlyMax":19.99,"currency":"EUR","note":"Sans engagement 20-200 Go from ~17.99-19.99"},{"sub":"fibre","brand":"RED by SFR","url":null,"monthlyMin":23.99,"monthlyMax":25.99,"currency":"EUR","note":"Box Fibre 23.99; Box 10 24.99; Box 5G 25.99"},{"sub":"mobile","brand":"RED by SFR","url":null,"monthlyMin":2,"monthlyMax":16,"currency":"EUR","note":"1 Go ~2 to 350 Go 5G ~16"},{"sub":"mobile","brand":"Free Mobile","url":null,"monthlyMin":2,"monthlyMax":19.99,"currency":"EUR","note":"Forfait 2 EUR to Free 5G+ 19.99"},{"sub":"fibre","brand":"Freebox","url":null,"monthlyMin":24.99,"monthlyMax":49.99,"currency":"EUR","note":"First-year price range by Freebox model"},{"sub":"mobile","brand":"Bouygues Telecom","url":null,"monthlyMin":17.99,"monthlyMax":17.99,"currency":"EUR","note":"B&YOU 170 GB 5G from 17.99"}],"DE":[{"sub":"mobile","brand":"Vodafone","url":null,"monthlyMin":5.41,"monthlyMax":29.95,"currency":"EUR","note":"CallYa prepaid 4.99/4wk; GigaMobil list from 29.95"},{"sub":"mobile","brand":"O2","url":null,"monthlyMin":10.82,"monthlyMax":29.99,"currency":"EUR","note":"Prepaid S 9.99/4wk to Mobile M promo"},{"sub":"fibre","brand":"O2","url":null,"monthlyMin":19.99,"monthlyMax":44.99,"currency":"EUR","note":"Home S promo 19.99; regular 34.99-44.99"},{"sub":"fibre","brand":"1&1","url":null,"monthlyMin":37.99,"monthlyMax":49.99,"currency":"EUR","note":"DSL 16 to Glasfaser 300 list prices"},{"sub":"mobile","brand":"congstar","url":null,"monthlyMin":5.42,"monthlyMax":30,"currency":"EUR","note":"Prepaid XS 5/4wk to Allnet L 30"},{"sub":"fibre","brand":"congstar","url":null,"monthlyMin":35,"monthlyMax":38,"currency":"EUR","note":"Glasfaser from 35, DSL 100 from 38"},{"sub":"mobile","brand":"ALDI TALK","url":null,"monthlyMin":3.24,"monthlyMax":21.65,"currency":"EUR","note":"mini 2.99/4wk to Unlimited L 19.99/4wk"},{"sub":"mobile","brand":"freenet","url":null,"monthlyMin":14.99,"monthlyMax":14.99,"currency":"EUR","note":"Family & Friends extra line from 14.99"},{"sub":"fibre","brand":"freenet","url":null,"monthlyMin":29.99,"monthlyMax":39.99,"currency":"EUR","note":"DSL/5G/LTE home internet"},{"sub":"fibre","brand":"PYUR","url":null,"monthlyMin":39.99,"monthlyMax":49.99,"currency":"EUR","note":"250-1000 Mbit/s after promo"},{"sub":"bundle","brand":"PYUR","url":null,"monthlyMin":49.99,"monthlyMax":59.99,"currency":"EUR","note":"Internet+phone+TV after promo"}],"IT":[{"sub":"mobile","brand":"TIM","url":null,"monthlyMin":4.99,"monthlyMax":9.99,"currency":"EUR","note":"5G plans from 4.99 to 9.99"},{"sub":"fibre","brand":"TIM","url":null,"monthlyMin":24.9,"monthlyMax":27.9,"currency":"EUR","note":"Fibre 24.90, 27.90 with TIMVISION"},{"sub":"mobile","brand":"Vodafone","url":null,"monthlyMin":9.95,"monthlyMax":9.95,"currency":"EUR","note":"Unlimited 5G convergent promo from 9.95"},{"sub":"fibre","brand":"Vodafone","url":null,"monthlyMin":21.9,"monthlyMax":29.95,"currency":"EUR","note":"FWA 21.90 to fibre promo 29.95"},{"sub":"mobile","brand":"WindTre","url":null,"monthlyMin":6.99,"monthlyMax":12.99,"currency":"EUR","note":"All Inclusive 200-250 GB plans"},{"sub":"fibre","brand":"WindTre","url":null,"monthlyMin":36.49,"monthlyMax":36.49,"currency":"EUR","note":"Fibre with Prime/Netflix from 36.49"},{"sub":"mobile","brand":"Iliad","url":null,"monthlyMin":7.99,"monthlyMax":12.99,"currency":"EUR","note":"GIGA 150 to TOP 30 MONDO"},{"sub":"mobile","brand":"Fastweb","url":null,"monthlyMin":9.95,"monthlyMax":19.95,"currency":"EUR","note":"Mobile Start to Ultra"},{"sub":"fibre","brand":"Fastweb","url":null,"monthlyMin":25.95,"monthlyMax":33.95,"currency":"EUR","note":"FWA Light to Casa Ultra"},{"sub":"mobile","brand":"ho. Mobile","url":null,"monthlyMin":6,"monthlyMax":12,"currency":"EUR","note":"100-250 GB 5G, portability prices"},{"sub":"mobile","brand":"Very Mobile","url":null,"monthlyMin":4.99,"monthlyMax":13.99,"currency":"EUR","note":"Prepaid 20-440 GB plans"},{"sub":"mobile","brand":"Kena Mobile","url":null,"monthlyMin":4.99,"monthlyMax":9.99,"currency":"EUR","note":"Prepaid 200-350 GB plans"}],"GB":[{"sub":"fibre","brand":"BT","url":null,"monthlyMin":25.99,"monthlyMax":31.99,"currency":"GBP","note":"Full Fibre 2 to 500, 24m, pre-rise"},{"sub":"bundle","brand":"BT","url":null,"monthlyMin":42.99,"monthlyMax":42.99,"currency":"GBP","note":"Entertainment TV with fibre from"},{"sub":"fibre","brand":"Sky","url":null,"monthlyMin":24,"monthlyMax":26,"currency":"GBP","note":"Superfast to Full Fibre 500, 24m"},{"sub":"mobile","brand":"Sky","url":null,"monthlyMin":8,"monthlyMax":23,"currency":"GBP","note":"SIM only 10GB to unlimited"},{"sub":"bundle","brand":"Sky","url":null,"monthlyMin":35,"monthlyMax":42,"currency":"GBP","note":"Essential/Ultimate TV plus fibre"},{"sub":"fibre","brand":"Virgin Media","url":null,"monthlyMin":23.99,"monthlyMax":29.99,"currency":"GBP","note":"M125 to Gig1, 24m promo"},{"sub":"bundle","brand":"Virgin Media","url":null,"monthlyMin":28.99,"monthlyMax":34.99,"currency":"GBP","note":"Broadband + Flex TV / TV bundle from"},{"sub":"mobile","brand":"EE","url":null,"monthlyMin":13,"monthlyMax":26,"currency":"GBP","note":"SIM only 50GB to Unlimited Essentials Max"},{"sub":"fibre","brand":"EE","url":null,"monthlyMin":25.99,"monthlyMax":30.99,"currency":"GBP","note":"Fibre 67 to Full Fibre 500, 24m"},{"sub":"bundle","brand":"EE","url":null,"monthlyMin":43.99,"monthlyMax":43.99,"currency":"GBP","note":"Entertainment + Full Fibre 100 from"},{"sub":"mobile","brand":"O2","url":null,"monthlyMin":19.99,"monthlyMax":29.99,"currency":"GBP","note":"SIM only Plus 100GB to Ultimate unlimited"},{"sub":"mobile","brand":"Vodafone","url":null,"monthlyMin":7,"monthlyMax":8,"currency":"GBP","note":"SIM only entry plans from"},{"sub":"bundle","brand":"Vodafone","url":null,"monthlyMin":10,"monthlyMax":17,"currency":"GBP","note":"Vodafone TV add-on, 24m"},{"sub":"mobile","brand":"Three","url":null,"monthlyMin":10,"monthlyMax":20,"currency":"GBP","note":"SIM Lite 30GB to Value unlimited"},{"sub":"fibre","brand":"TalkTalk","url":null,"monthlyMin":22,"monthlyMax":31,"currency":"GBP","note":"Full Fibre 65 to 900, 24m"}]}},{"id":"tv","match":["streaming","tv","music"],"questions":[{"id":"screens","type":"number","text":{"ca":"Pantalles simultànies","es":"Pantallas simultáneas","en":"Simultaneous screens","fr":"Écrans simultanés","de":"Gleichzeitige Streams","pt":"Ecrãs em simultâneo","it":"Schermi simultanei"}},{"id":"ads","type":"bool","text":{"ca":"Amb publicitat?","es":"¿Con publicidad?","en":"With ads?","fr":"Avec publicité ?","de":"Mit Werbung?","pt":"Com anúncios?","it":"Con pubblicità?"}},{"id":"sub","type":"choice","text":{"ca":"Quin tipus és?","es":"¿De qué tipo es?","en":"What kind is it?","fr":"De quel type s'agit-il ?","de":"Um welche Art handelt es sich?","pt":"De que tipo é?","it":"Di che tipo è?"},"options":["video","music"],"labels":{"video":{"ca":"Vídeo / TV","es":"Vídeo / TV","en":"Video / TV","fr":"Vidéo / TV","de":"Video / TV","pt":"Vídeo / TV","it":"Video / TV"},"music":{"ca":"Música","es":"Música","en":"Music","fr":"Musique","de":"Musik","pt":"Música","it":"Musica"}}}],"reference":{"ES":[{"sub":"video","brand":"Movistar Plus+","url":null,"monthlyMin":14,"monthlyMax":14,"currency":"EUR","note":"OTT Movistar Plus+"},{"sub":"video","brand":"Digi","url":null,"monthlyMin":7,"monthlyMax":7,"currency":"EUR","note":"TV add-on to fibre"},{"sub":"video","brand":"DAZN","url":null,"monthlyMin":4.99,"monthlyMax":19.99,"currency":"EUR","note":"GO annual-monthly to Futbol/Motor"},{"sub":"video","brand":"SkyShowtime","url":null,"monthlyMin":5.99,"monthlyMax":13.99,"currency":"EUR","note":"Estandar con anuncios to Premium"},{"sub":"video","brand":"atresplayer","url":null,"monthlyMin":5.99,"monthlyMax":9.99,"currency":"EUR","note":"Premium con anuncios to Familiar"},{"sub":"video","brand":"Mediaset Infinity+","url":null,"monthlyMin":5.99,"monthlyMax":5.99,"currency":"EUR","note":"Infinity+ from"},{"sub":"video","brand":"Filmin","url":null,"monthlyMin":8.25,"monthlyMax":9.99,"currency":"EUR","note":"Annual 99 to monthly"},{"sub":"video","brand":"FlixOlé","url":null,"monthlyMin":4.17,"monthlyMax":4.99,"currency":"EUR","note":"Annual 49.99 to monthly"}],"PT":[{"sub":"video","brand":"Sport TV","url":null,"monthlyMin":25.99,"monthlyMax":34.99,"currency":"EUR","note":"Via operators, Base to Total multiscreen"},{"sub":"video","brand":"DAZN","url":null,"monthlyMin":19.99,"monthlyMax":30.99,"currency":"EUR","note":"Base annual-instalment to Total monthly"},{"sub":"video","brand":"SkyShowtime","url":null,"monthlyMin":6.99,"monthlyMax":12.99,"currency":"EUR","note":"Standard with ads to Premium"},{"sub":"video","brand":"OPTO SIC","url":null,"monthlyMin":5.83,"monthlyMax":9.99,"currency":"EUR","note":"Premium annual/12 to monthly"},{"sub":"video","brand":"Filmin","url":null,"monthlyMin":4.58,"monthlyMax":6.95,"currency":"EUR","note":"Annual/12 to monthly"}],"FR":[{"sub":"video","brand":"Canal+","url":null,"monthlyMin":19.99,"monthlyMax":39.99,"currency":"EUR","note":"Base 19.99-34.99; Ciné Séries up to ~39.99"},{"sub":"video","brand":"Ligue 1+","url":null,"monthlyMin":11.99,"monthlyMax":24.99,"currency":"EUR","note":"Under-26 11.99; 12m 19.99; monthly 24.99"},{"sub":"video","brand":"beIN SPORTS","url":null,"monthlyMin":15,"monthlyMax":15,"currency":"EUR","note":"beIN SPORTS CONNECT, no commitment"},{"sub":"video","brand":"DAZN","url":null,"monthlyMin":10.99,"monthlyMax":15.99,"currency":"EUR","note":"Without Ligue 1+: 12m 10.99; flexible 15.99"},{"sub":"video","brand":"Molotov","url":null,"monthlyMin":6.99,"monthlyMax":10.99,"currency":"EUR","note":"Extra 6.99; Extended 10.99"}],"DE":[{"sub":"video","brand":"Sky","url":null,"monthlyMin":10,"monthlyMax":35,"currency":"EUR","note":"Sky TV 10 to Sport 35 (first 12 months)"},{"sub":"video","brand":"WOW","url":null,"monthlyMin":9.98,"monthlyMax":44.99,"currency":"EUR","note":"Filme&Serien 9.98 to Live-Sport 44.99 monthly"},{"sub":"video","brand":"RTL+","url":null,"monthlyMin":5.99,"monthlyMax":14.99,"currency":"EUR","note":"Basic 5.99 to Max 14.99"},{"sub":"video","brand":"Joyn","url":null,"monthlyMin":6.99,"monthlyMax":8.99,"currency":"EUR","note":"Joyn+ 8.99 monthly, 6.99 annual"},{"sub":"video","brand":"DAZN","url":null,"monthlyMin":9.99,"monthlyMax":44.99,"currency":"EUR","note":"Mobile 9.99 to Unlimited 44.99 flexible"},{"sub":"video","brand":"MagentaTV","url":null,"monthlyMin":11,"monthlyMax":30,"currency":"EUR","note":"Flex/Smart 11 to MegaStream 30"},{"sub":"video","brand":"waipu.tv","url":null,"monthlyMin":4.99,"monthlyMax":14.99,"currency":"EUR","note":"Start 4.99 to Perfect Plus 14.99"},{"sub":"video","brand":"Zattoo","url":null,"monthlyMin":6.99,"monthlyMax":13.99,"currency":"EUR","note":"Smart HD to Ultimate monthly"}],"IT":[{"sub":"video","brand":"Sky Italia","url":null,"monthlyMin":16.99,"monthlyMax":31.99,"currency":"EUR","note":"Sky TV+Netflix, promo to list price"},{"sub":"video","brand":"NOW","url":null,"monthlyMin":4.99,"monthlyMax":11.99,"currency":"EUR","note":"Pass Entertainment / Cinema, 12m to monthly"},{"sub":"video","brand":"DAZN","url":null,"monthlyMin":11.99,"monthlyMax":19.99,"currency":"EUR","note":"Sports annual-in-12 to Goal monthly"},{"sub":"video","brand":"TIMVISION","url":null,"monthlyMin":7.99,"monthlyMax":18.99,"currency":"EUR","note":"Basic Play to TIMVISION M standard"},{"sub":"video","brand":"Mediaset Infinity","url":null,"monthlyMin":3.99,"monthlyMax":7.99,"currency":"EUR","note":"GOLD Experience to Infinity+"}],"GB":[{"sub":"video","brand":"TV Licensing","url":null,"monthlyMin":15,"monthlyMax":15,"currency":"GBP","note":"GBP180/yr colour licence"},{"sub":"video","brand":"Sky","url":null,"monthlyMin":15,"monthlyMax":25,"currency":"GBP","note":"Essential TV 15, Ultimate TV 25 (24m)"},{"sub":"video","brand":"NOW","url":null,"monthlyMin":4.99,"monthlyMax":9.99,"currency":"GBP","note":"Entertainment/Cinema, Saver to flexible"},{"sub":"video","brand":"TNT Sports","url":null,"monthlyMin":25.99,"monthlyMax":30.99,"currency":"GBP","note":"Annual to flexible monthly via HBO Max"},{"sub":"video","brand":"DAZN","url":null,"monthlyMin":15.99,"monthlyMax":25.99,"currency":"GBP","note":"Annual contract to Monthly Flex"},{"sub":"video","brand":"ITVX","url":null,"monthlyMin":5,"monthlyMax":5.99,"currency":"GBP","note":"Premium annual to monthly"}]}},{"id":"gym","match":["sport","gym"],"questions":[{"id":"access","type":"choice","text":{"ca":"Accés","es":"Acceso","en":"Access","fr":"Accès","de":"Zugang","pt":"Acesso","it":"Accesso"},"options":["off-peak","full","multi-club"]},{"id":"enrolment","type":"number","text":{"ca":"Matrícula (€)","es":"Matrícula (€)","en":"Enrolment fee (€)","fr":"Frais d'inscription (€)","de":"Aufnahmegebühr (€)","pt":"Inscrição (€)","it":"Quota di iscrizione (€)"}},{"id":"sub","type":"choice","text":{"ca":"Quin tipus és?","es":"¿De qué tipo es?","en":"What kind is it?","fr":"De quel type s'agit-il ?","de":"Um welche Art handelt es sich?","pt":"De que tipo é?","it":"Di che tipo è?"},"options":["gym"],"labels":{"gym":{"ca":"Gimnàs","es":"Gimnasio","en":"Gym","fr":"Salle de sport","de":"Fitnessstudio","pt":"Ginásio","it":"Palestra"}}}],"reference":{"ES":[{"sub":"gym","brand":"Basic-Fit","url":null,"monthlyMin":27.07,"monthlyMax":32.49,"currency":"EUR","note":"Comfort 24.99, Premium 29.99 per 4 wks"},{"sub":"gym","brand":"VivaGym","url":null,"monthlyMin":30.9,"monthlyMax":37.9,"currency":"EUR","note":"ONE/FLEX/PRIME plans"},{"sub":"gym","brand":"Synergym","url":null,"monthlyMin":19.99,"monthlyMax":39.99,"currency":"EUR","note":"Varies by club"},{"sub":"gym","brand":"GOfit","url":null,"monthlyMin":41,"monthlyMax":52,"currency":"EUR","note":"Individual membership"},{"sub":"gym","brand":"Anytime Fitness","url":null,"monthlyMin":34.9,"monthlyMax":54.9,"currency":"EUR","note":"Varies by franchise"},{"sub":"gym","brand":"Altafit","url":null,"monthlyMin":29,"monthlyMax":38,"currency":"EUR","note":"Monthly plan range"},{"sub":"gym","brand":"Clubs DiR","url":null,"monthlyMin":45,"monthlyMax":45,"currency":"EUR","note":"Base single-club fee from"}],"PT":[{"sub":"gym","brand":"VivaGym","url":null,"monthlyMin":19.9,"monthlyMax":28.9,"currency":"EUR","note":"Monthly fee from, varies by club"},{"sub":"gym","brand":"Fitness UP","url":null,"monthlyMin":16.9,"monthlyMax":38.13,"currency":"EUR","note":"Off-Peak to Total, weekly x52/12"},{"sub":"gym","brand":"Element Gyms","url":null,"monthlyMin":12.96,"monthlyMax":25.96,"currency":"EUR","note":"Basic Op to Classic, weekly x52/12"},{"sub":"gym","brand":"Solinca","url":null,"monthlyMin":32.5,"monthlyMax":62.79,"currency":"EUR","note":"Off-peak to peak, weekly x52/12"},{"sub":"gym","brand":"Holmes Place","url":null,"monthlyMin":97,"monthlyMax":116,"currency":"EUR","note":"Base club fee up to Silver add-on"},{"sub":"gym","brand":"Lemonfit","url":null,"monthlyMin":34.9,"monthlyMax":70,"currency":"EUR","note":"Standard to premium clubs"}],"FR":[{"sub":"gym","brand":"Basic-Fit","url":null,"monthlyMin":27.07,"monthlyMax":37.91,"currency":"EUR","note":"Comfort 24.99 to Ultimate 34.99 per 4 weeks"},{"sub":"gym","brand":"Fitness Park","url":null,"monthlyMin":32.5,"monthlyMax":48.75,"currency":"EUR","note":"Classic 30 to Access+ 45 per 4 weeks, with commitment"},{"sub":"gym","brand":"L'Orange bleue","url":null,"monthlyMin":29.9,"monthlyMax":39.9,"currency":"EUR","note":"Enjoy 29.90 (25m); Free 34.90; Flex 39.90"},{"sub":"gym","brand":"Keepcool","url":null,"monthlyMin":32.49,"monthlyMax":37.91,"currency":"EUR","note":"Access 29.99 / Prime 34.99 per 4 weeks"},{"sub":"gym","brand":"ON AIR Fitness","url":null,"monthlyMin":34.62,"monthlyMax":47.62,"currency":"EUR","note":"Essential 31.96 to Ultra 43.96 per 4 weeks"}],"DE":[{"sub":"gym","brand":"McFIT","url":null,"monthlyMin":24.9,"monthlyMax":49.9,"currency":"EUR","note":"24m Standard 24.90 to Flex 49.90"},{"sub":"gym","brand":"clever fit","url":null,"monthlyMin":31,"monthlyMax":55,"currency":"EUR","note":"Standard 31-40 to flex 49-55 (varies by studio)"},{"sub":"gym","brand":"FitX","url":null,"monthlyMin":29,"monthlyMax":29,"currency":"EUR","note":"Single plan, no minimum term; 29 joining fee"},{"sub":"gym","brand":"Urban Sports Club","url":null,"monthlyMin":34,"monthlyMax":75,"currency":"EUR","note":"Essential 34-45, Classic 59-75"},{"sub":"gym","brand":"Fitness First","url":null,"monthlyMin":25.57,"monthlyMax":73.23,"currency":"EUR","note":"RED weekly 5.90-16.90 converted"},{"sub":"gym","brand":"John Reed","url":null,"monthlyMin":30,"monthlyMax":60,"currency":"EUR","note":"Post-promo monthly fee by cluster 1-3"}],"IT":[{"sub":"gym","brand":"McFIT","url":null,"monthlyMin":34.9,"monthlyMax":49.9,"currency":"EUR","note":"Standard 12m to Flex"},{"sub":"gym","brand":"Virgin Active","url":null,"monthlyMin":80,"monthlyMax":180,"currency":"EUR","note":"Life to Collection clubs, market ranges"},{"sub":"gym","brand":"Virgin Active","url":null,"monthlyMin":12.42,"monthlyMax":14.9,"currency":"EUR","note":"Revolution online, 149/yr or monthly"},{"sub":"gym","brand":"Anytime Fitness","url":null,"monthlyMin":45,"monthlyMax":65,"currency":"EUR","note":"Typical franchise monthly range"}],"GB":[{"sub":"gym","brand":"PureGym","url":null,"monthlyMin":17.99,"monthlyMax":24.99,"currency":"GBP","note":"Off-Peak to Core outside London"},{"sub":"gym","brand":"The Gym Group","url":null,"monthlyMin":15.99,"monthlyMax":24.99,"currency":"GBP","note":"Off-Peak, Standard, Ultimate"},{"sub":"gym","brand":"Nuffield Health","url":null,"monthlyMin":50,"monthlyMax":85,"currency":"GBP","note":"Anytime, regional to Greater London"},{"sub":"gym","brand":"Anytime Fitness","url":null,"monthlyMin":37,"monthlyMax":62,"currency":"GBP","note":"Outside London to London, 12m DD"},{"sub":"gym","brand":"Virgin Active","url":null,"monthlyMin":100,"monthlyMax":160,"currency":"GBP","note":"12-month rate, Tier 5 to Tier 3"},{"sub":"gym","brand":"Better","url":null,"monthlyMin":35,"monthlyMax":70,"currency":"GBP","note":"Adult memberships, varies by centre"},{"sub":"gym","brand":"Bannatyne","url":null,"monthlyMin":43,"monthlyMax":80,"currency":"GBP","note":"12-month direct debit, by club tier"}]}},{"id":"news","match":["news","other"],"questions":[{"id":"digital","type":"choice","text":{"ca":"Digital o paper+digital?","es":"¿Digital o papel+digital?","en":"Digital or print+digital?","fr":"Numérique ou papier+numérique ?","de":"Digital oder Print+Digital?","pt":"Digital ou papel+digital?","it":"Digitale o carta+digitale?"},"options":["digital","print+digital"]},{"id":"sub","type":"choice","text":{"ca":"Quin tipus és?","es":"¿De qué tipo es?","en":"What kind is it?","fr":"De quel type s'agit-il ?","de":"Um welche Art handelt es sich?","pt":"De que tipo é?","it":"Di che tipo è?"},"options":["news"],"labels":{"news":{"ca":"Premsa","es":"Prensa","en":"News","fr":"Presse","de":"Nachrichten","pt":"Imprensa","it":"Notizie"}}}],"reference":{"ES":[{"sub":"news","brand":"EL PAÍS","url":null,"monthlyMin":12.9,"monthlyMax":15.9,"currency":"EUR","note":"Basica to Premium"},{"sub":"news","brand":"El Mundo","url":null,"monthlyMin":7.99,"monthlyMax":8.99,"currency":"EUR","note":"Premium/Orbyt monthly"},{"sub":"news","brand":"La Vanguardia","url":null,"monthlyMin":7.99,"monthlyMax":9.9,"currency":"EUR","note":"Digital standard"},{"sub":"news","brand":"El Confidencial","url":null,"monthlyMin":7.42,"monthlyMax":11.99,"currency":"EUR","note":"Annual 89 to monthly"},{"sub":"news","brand":"elDiario.es","url":null,"monthlyMin":8.33,"monthlyMax":10,"currency":"EUR","note":"Annual 100 to monthly 10"},{"sub":"news","brand":"Expansión","url":null,"monthlyMin":10.75,"monthlyMax":14.99,"currency":"EUR","note":"Annual 129 to monthly 14.99"},{"sub":"news","brand":"ARA","url":null,"monthlyMin":5.99,"monthlyMax":9.99,"currency":"EUR","note":"Digital Basica to Completa"}],"PT":[{"sub":"news","brand":"Publico","url":null,"monthlyMin":6,"monthlyMax":9.16,"currency":"EUR","note":"Anual Digital to Digital Plus renewal"},{"sub":"news","brand":"Expresso","url":null,"monthlyMin":6.5,"monthlyMax":8.33,"currency":"EUR","note":"Digital 1 year, 78-99.99 EUR/yr"},{"sub":"news","brand":"Observador","url":null,"monthlyMin":2.99,"monthlyMax":7.99,"currency":"EUR","note":"Low Cost promo to Standard regular"},{"sub":"news","brand":"Correio da Manha","url":null,"monthlyMin":5.83,"monthlyMax":6.99,"currency":"EUR","note":"CM+ annual regular/12 to monthly"},{"sub":"news","brand":"Jornal de Noticias","url":null,"monthlyMin":4.16,"monthlyMax":6.9,"currency":"EUR","note":"Annual/12 to monthly digital"},{"sub":"news","brand":"Diario de Noticias","url":null,"monthlyMin":5,"monthlyMax":5.99,"currency":"EUR","note":"Digital annual/12 to monthly"},{"sub":"news","brand":"Jornal de Negocios","url":null,"monthlyMin":5.83,"monthlyMax":9.99,"currency":"EUR","note":"Premium annual/12 to Plus monthly"}],"FR":[{"sub":"news","brand":"Le Monde","url":null,"monthlyMin":7.99,"monthlyMax":23.99,"currency":"EUR","note":"Student 7.99; Essentiel 13.99; Famille 23.99"},{"sub":"news","brand":"Le Figaro","url":null,"monthlyMin":9.99,"monthlyMax":22.99,"currency":"EUR","note":"Access 9.99 (1yr) to Premium+ 22.99"},{"sub":"news","brand":"Le Parisien","url":null,"monthlyMin":8.99,"monthlyMax":12.99,"currency":"EUR","note":"Solo 8.99; Duo 12.99 after promo"},{"sub":"news","brand":"Libération","url":null,"monthlyMin":5,"monthlyMax":18.9,"currency":"EUR","note":"Numérique Essentiel 5 to Famille 18.90"},{"sub":"news","brand":"Les Echos","url":null,"monthlyMin":9.9,"monthlyMax":39,"currency":"EUR","note":"La Sélection 9.90-14.90; Premium 39"},{"sub":"news","brand":"Mediapart","url":null,"monthlyMin":10,"monthlyMax":12,"currency":"EUR","note":"Annual 120/yr equals 10; monthly 12"},{"sub":"news","brand":"Ouest-France","url":null,"monthlyMin":9.99,"monthlyMax":9.99,"currency":"EUR","note":"Pack Numérique 9.99 after 1 EUR first month"}],"DE":[{"sub":"news","brand":"DER SPIEGEL","url":null,"monthlyMin":4.99,"monthlyMax":28.12,"currency":"EUR","note":"PUR 4.99; Digitalabo 6.49/week"},{"sub":"news","brand":"BILD","url":null,"monthlyMin":6.67,"monthlyMax":12.99,"currency":"EUR","note":"BILDplus annual 79.99 to Premium 12.99"},{"sub":"news","brand":"DIE ZEIT","url":null,"monthlyMin":16.9,"monthlyMax":27.3,"currency":"EUR","note":"E-Paper 3.90 to Digital 6.30 per issue x52/12"},{"sub":"news","brand":"FAZ","url":null,"monthlyMin":14.95,"monthlyMax":25.78,"currency":"EUR","note":"FAZ+ 179.40/yr to 5.95/week"},{"sub":"news","brand":"Suddeutsche Zeitung","url":null,"monthlyMin":11.99,"monthlyMax":34.99,"currency":"EUR","note":"SZ Plus Basis to Komplett"},{"sub":"news","brand":"WELT","url":null,"monthlyMin":10.83,"monthlyMax":12.99,"currency":"EUR","note":"WELTplus annual 129.99 or 12.99/mo"},{"sub":"news","brand":"Handelsblatt","url":null,"monthlyMin":34.99,"monthlyMax":43.99,"currency":"EUR","note":"H+ Standard to Premium regular"},{"sub":"news","brand":"taz","url":null,"monthlyMin":22.4,"monthlyMax":44.8,"currency":"EUR","note":"taz digital from 22.40; digital+print 44.80"}],"IT":[{"sub":"news","brand":"Corriere della Sera","url":null,"monthlyMin":6.58,"monthlyMax":16.67,"currency":"EUR","note":"Digita 79/yr to Tutto digital 199.99/yr"},{"sub":"news","brand":"Il Sole 24 ORE","url":null,"monthlyMin":12.42,"monthlyMax":16.58,"currency":"EUR","note":"Tutto il sito 149/yr to Digital Base 199/yr"},{"sub":"news","brand":"la Repubblica","url":null,"monthlyMin":10,"monthlyMax":19.99,"currency":"EUR","note":"Premium web 120/yr to Quotidiano Digitale"},{"sub":"news","brand":"La Stampa","url":null,"monthlyMin":3,"monthlyMax":19.99,"currency":"EUR","note":"Web renewal 36/yr to site+digital edition"},{"sub":"news","brand":"Il Fatto Quotidiano","url":null,"monthlyMin":5,"monthlyMax":15.83,"currency":"EUR","note":"Sostenitore 60/yr to Partner 189.99/yr"},{"sub":"news","brand":"La Gazzetta dello Sport","url":null,"monthlyMin":5,"monthlyMax":19.99,"currency":"EUR","note":"G+ 59.99/yr to Digital Edition monthly"},{"sub":"news","brand":"Il Post","url":null,"monthlyMin":7.5,"monthlyMax":9,"currency":"EUR","note":"Individual annual to monthly"},{"sub":"news","brand":"Il Messaggero","url":null,"monthlyMin":6.67,"monthlyMax":14.17,"currency":"EUR","note":"Online 79.99/yr to Digital 169.99/yr"}],"GB":[{"sub":"news","brand":"The Times","url":null,"monthlyMin":20,"monthlyMax":30,"currency":"GBP","note":"Basic to Digital standard price"},{"sub":"news","brand":"The Telegraph","url":null,"monthlyMin":8.25,"monthlyMax":29.99,"currency":"GBP","note":"Digital: first-year promo to monthly"},{"sub":"news","brand":"The Guardian","url":null,"monthlyMin":5,"monthlyMax":12,"currency":"GBP","note":"Ad-Lite 5, All-access digital 12"},{"sub":"news","brand":"Financial Times","url":null,"monthlyMin":35,"monthlyMax":35,"currency":"GBP","note":"Standard Digital approx UK price"},{"sub":"news","brand":"The Economist","url":null,"monthlyMin":23.25,"monthlyMax":32.42,"currency":"GBP","note":"Premium GBP279/yr, Premium+Print GBP389/yr"},{"sub":"news","brand":"The Spectator","url":null,"monthlyMin":10.99,"monthlyMax":12.33,"currency":"GBP","note":"Digital standard GBP131.96/yr to GBP37/qtr"},{"sub":"news","brand":"The i Paper","url":null,"monthlyMin":6.67,"monthlyMax":8.99,"currency":"GBP","note":"Digital annual to monthly"}]}}],"common":[{"id":"billing","type":"choice","text":{"ca":"Es paga mensualment o anualment?","es":"¿Se paga mensual o anualmente?","en":"Is it billed monthly or yearly?","fr":"Facturation mensuelle ou annuelle ?","de":"Monatliche oder jährliche Abrechnung?","pt":"O pagamento é mensal ou anual?","it":"Si paga mensilmente o annualmente?"},"options":["monthly","yearly"]},{"id":"renewal","type":"number","text":{"ca":"Quin dia es renova?","es":"¿Qué día se renueva?","en":"What day does it renew?","fr":"Quel jour se renouvelle-t-il ?","de":"An welchem Tag verlängert es sich?","pt":"Em que dia renova?","it":"Che giorno si rinnova?"}},{"id":"lockin","type":"choice","text":{"ca":"Hi ha permanència?","es":"¿Hay permanencia?","en":"Is there a lock-in period?","fr":"Y a-t-il un engagement ?","de":"Gibt es eine Mindestlaufzeit?","pt":"Existe fidelização?","it":"C'è un vincolo di permanenza?"},"options":["none","6m","12m","24m"]},{"id":"plan","type":"choice","text":{"ca":"Pla individual o familiar?","es":"¿Plan individual o familiar?","en":"Individual or family plan?","fr":"Formule individuelle ou familiale ?","de":"Einzel- oder Familientarif?","pt":"Plano individual ou familiar?","it":"Piano individuale o familiare?"},"options":["individual","family"]}],"hint":{"thresholdPct":40,"text":{"ca":"Pagues força més que la referència del teu país. Pots consultar a les webs oficials de les companyies quant et costaria canviar. Preus orientatius: varien segons edat, perfil i regió (p. ex. assegurança de vida a partir dels 70 anys).","es":"Pagas bastante más que la referencia de tu país. Puedes consultar en las webs oficiales de las compañías cuánto te costaría cambiar. Precios orientativos: varían según edad, perfil y región (p. ej. seguro de vida a partir de 70 años).","en":"You pay well above the reference for your country. You can check on companies' official websites what switching could cost. Prices are indicative and vary with age, profile and region (e.g. life insurance at 70+).","fr":"Vous payez nettement plus que la référence de votre pays. Consultez les sites officiels des sociétés pour estimer le coût d'un changement. Prix indicatifs : ils varient selon l'âge, le profil et la région (ex. assurance vie après 70 ans).","de":"Sie zahlen deutlich mehr als der Richtwert Ihres Landes. Auf den offiziellen Webseiten der Anbieter können Sie prüfen, was ein Wechsel kosten würde. Richtpreise: sie variieren je nach Alter, Profil und Region (z. B. Lebensversicherung ab 70).","pt":"Paga bastante mais do que a referência do seu país. Consulte os sites oficiais das empresas para ver quanto custaria mudar. Preços indicativos: variam com a idade, o perfil e a região (ex. seguro de vida a partir dos 70 anos).","it":"Paghi molto più del riferimento del tuo paese. Puoi controllare sui siti ufficiali delle compagnie quanto costerebbe cambiare. Prezzi indicativi: variano in base a età, profilo e regione (ad es. assicurazione sulla vita dai 70 anni)."}}}
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "insurance",
+      "match": [
+        "insurance",
+        "seguro",
+        "seguros",
+        "assegurances",
+        "insurance_car",
+        "insurance_home",
+        "insurance_health",
+        "insurance_pets",
+        "insurance_life",
+        "asseguranca",
+        "asseguradora",
+        "assurance",
+        "assurances",
+        "versicherung",
+        "assicurazione",
+        "assicurazioni",
+        "seguradora",
+        "mutua"
+      ],
+      "questions": [
+        {
+          "id": "age",
+          "type": "choice",
+          "text": {
+            "ca": "Franja d'edat",
+            "es": "Franja de edad",
+            "en": "Age band",
+            "fr": "Tranche d'âge",
+            "de": "Altersgruppe",
+            "pt": "Faixa etária",
+            "it": "Fascia d'età"
+          },
+          "options": [
+            "<26",
+            "26-45",
+            "46-65",
+            "66-70",
+            "70+"
+          ]
+        },
+        {
+          "id": "cover",
+          "type": "choice",
+          "text": {
+            "ca": "Nivell de cobertura",
+            "es": "Nivel de cobertura",
+            "en": "Cover level",
+            "fr": "Niveau de garantie",
+            "de": "Deckungsumfang",
+            "pt": "Nível de cobertura",
+            "it": "Livello di copertura"
+          },
+          "options": [
+            "third-party",
+            "third-party-plus",
+            "all-risk"
+          ]
+        },
+        {
+          "id": "excess",
+          "type": "number",
+          "text": {
+            "ca": "Franquícia (€)",
+            "es": "Franquicia (€)",
+            "en": "Excess (€)",
+            "fr": "Franchise (€)",
+            "de": "Selbstbeteiligung (€)",
+            "pt": "Franquia (€)",
+            "it": "Franchigia (€)"
+          }
+        },
+        {
+          "id": "sub",
+          "type": "choice",
+          "text": {
+            "ca": "Quin tipus és?",
+            "es": "¿De qué tipo es?",
+            "en": "What kind is it?",
+            "fr": "De quel type s'agit-il ?",
+            "de": "Um welche Art handelt es sich?",
+            "pt": "De que tipo é?",
+            "it": "Di che tipo è?"
+          },
+          "options": [
+            "car",
+            "moto",
+            "health",
+            "home",
+            "pets",
+            "life",
+            "legal"
+          ],
+          "labels": {
+            "car": {
+              "ca": "Cotxe",
+              "es": "Coche",
+              "en": "Car",
+              "fr": "Voiture",
+              "de": "Auto",
+              "pt": "Carro",
+              "it": "Auto"
+            },
+            "moto": {
+              "ca": "Moto",
+              "es": "Moto",
+              "en": "Motorbike",
+              "fr": "Moto",
+              "de": "Motorrad",
+              "pt": "Mota",
+              "it": "Moto"
+            },
+            "health": {
+              "ca": "Salut",
+              "es": "Salud",
+              "en": "Health",
+              "fr": "Santé",
+              "de": "Gesundheit",
+              "pt": "Saúde",
+              "it": "Salute"
+            },
+            "home": {
+              "ca": "Llar",
+              "es": "Hogar",
+              "en": "Home",
+              "fr": "Habitation",
+              "de": "Hausrat/Wohnen",
+              "pt": "Casa",
+              "it": "Casa"
+            },
+            "pets": {
+              "ca": "Mascotes",
+              "es": "Mascotas",
+              "en": "Pets",
+              "fr": "Animaux",
+              "de": "Haustiere",
+              "pt": "Animais",
+              "it": "Animali"
+            },
+            "life": {
+              "ca": "Vida",
+              "es": "Vida",
+              "en": "Life",
+              "fr": "Vie",
+              "de": "Leben",
+              "pt": "Vida",
+              "it": "Vita"
+            },
+            "legal": {
+              "ca": "Defensa legal / responsabilitat",
+              "es": "Defensa jurídica / responsabilidad civil",
+              "en": "Legal protection / liability",
+              "fr": "Protection juridique / responsabilité civile",
+              "de": "Rechtsschutz / Haftpflicht",
+              "pt": "Proteção jurídica / responsabilidade civil",
+              "it": "Tutela legale / responsabilità civile"
+            }
+          }
+        }
+      ],
+      "reference": {
+        "ES": [
+          {
+            "sub": "car",
+            "brand": "Mapfre",
+            "url": null,
+            "monthlyMin": 13.33,
+            "monthlyMax": 27.92,
+            "currency": "EUR",
+            "note": "Terceros 160/yr to todo riesgo franquicia 335/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Mapfre",
+            "url": null,
+            "monthlyMin": 5.5,
+            "monthlyMax": 10.5,
+            "currency": "EUR",
+            "note": "Terceros 66/yr to todo riesgo franq. 126/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Mapfre",
+            "url": null,
+            "monthlyMin": 18,
+            "monthlyMax": 42,
+            "currency": "EUR",
+            "note": "Tu eliges to Supra, from prices"
+          },
+          {
+            "sub": "home",
+            "brand": "Mapfre",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 10,
+            "currency": "EUR",
+            "note": "Hogar from 120/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "Mapfre",
+            "url": null,
+            "monthlyMin": 2.5,
+            "monthlyMax": 5.33,
+            "currency": "EUR",
+            "note": "RC 30/yr; accident vet 64/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Mutua Madrileña",
+            "url": null,
+            "monthlyMin": 20.67,
+            "monthlyMax": 31.17,
+            "currency": "EUR",
+            "note": "Terceros 248/yr to todo riesgo franq. 374/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Mutua Madrileña",
+            "url": null,
+            "monthlyMin": 6.25,
+            "monthlyMax": 6.58,
+            "currency": "EUR",
+            "note": "Entry from 75-79/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Mutua Madrileña",
+            "url": null,
+            "monthlyMin": 17.22,
+            "monthlyMax": 38,
+            "currency": "EUR",
+            "note": "Adeslas-based Basico to Plena"
+          },
+          {
+            "sub": "home",
+            "brand": "Mutua Madrileña",
+            "url": null,
+            "monthlyMin": 12.5,
+            "monthlyMax": 12.5,
+            "currency": "EUR",
+            "note": "Hogar from 150/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Línea Directa",
+            "url": null,
+            "monthlyMin": 12.25,
+            "monthlyMax": 24.75,
+            "currency": "EUR",
+            "note": "Terceros 147/yr to todo riesgo franq. 297/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Línea Directa",
+            "url": null,
+            "monthlyMin": 7.08,
+            "monthlyMax": 9.25,
+            "currency": "EUR",
+            "note": "Terceros ampliado 85/yr; robo+incendio 111/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Línea Directa",
+            "url": null,
+            "monthlyMin": 19.9,
+            "monthlyMax": 39.9,
+            "currency": "EUR",
+            "note": "Promo no copay to Completo"
+          },
+          {
+            "sub": "pets",
+            "brand": "Línea Directa",
+            "url": null,
+            "monthlyMin": 18.9,
+            "monthlyMax": 18.9,
+            "currency": "EUR",
+            "note": "Vet + third-party, from"
+          },
+          {
+            "sub": "legal",
+            "brand": "Línea Directa",
+            "url": null,
+            "monthlyMin": 2,
+            "monthlyMax": 2,
+            "currency": "EUR",
+            "note": "Ocupacion ilegal 24/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Allianz Direct",
+            "url": null,
+            "monthlyMin": 14.08,
+            "monthlyMax": 14.08,
+            "currency": "EUR",
+            "note": "Online entry from 169/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Allianz Direct",
+            "url": null,
+            "monthlyMin": 6.67,
+            "monthlyMax": 6.67,
+            "currency": "EUR",
+            "note": "Entry from 80/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 33.95,
+            "monthlyMax": 40,
+            "currency": "EUR",
+            "note": "Promo 33.95 (3 months free), base 40"
+          },
+          {
+            "sub": "pets",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 2.08,
+            "monthlyMax": 3.92,
+            "currency": "EUR",
+            "note": "Completo 24.99/yr; with vets 47/yr"
+          },
+          {
+            "sub": "home",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 5.83,
+            "monthlyMax": 5.83,
+            "currency": "EUR",
+            "note": "Online quote from 70/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Verti",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 15,
+            "currency": "EUR",
+            "note": "Cars from 180/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Verti",
+            "url": null,
+            "monthlyMin": 6.5,
+            "monthlyMax": 6.5,
+            "currency": "EUR",
+            "note": "Moto from 78/yr"
+          },
+          {
+            "sub": "home",
+            "brand": "Verti",
+            "url": null,
+            "monthlyMin": 6.83,
+            "monthlyMax": 6.83,
+            "currency": "EUR",
+            "note": "Hogar from 82/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "Verti",
+            "url": null,
+            "monthlyMin": 2.5,
+            "monthlyMax": 4.98,
+            "currency": "EUR",
+            "note": "S (RC) to M (vet)"
+          },
+          {
+            "sub": "car",
+            "brand": "Qualitas Auto",
+            "url": null,
+            "monthlyMin": 12.17,
+            "monthlyMax": 17.58,
+            "currency": "EUR",
+            "note": "Terceros 146/yr to TR franquicia 211/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Qualitas Auto",
+            "url": null,
+            "monthlyMin": 8.25,
+            "monthlyMax": 15.5,
+            "currency": "EUR",
+            "note": "Terceros 99/yr to todo riesgo 186/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "SegurCaixa Adeslas",
+            "url": null,
+            "monthlyMin": 22.5,
+            "monthlyMax": 51,
+            "currency": "EUR",
+            "note": "Adeslas GO to Plena"
+          },
+          {
+            "sub": "pets",
+            "brand": "SegurCaixa Adeslas",
+            "url": null,
+            "monthlyMin": 5.85,
+            "monthlyMax": 24.74,
+            "currency": "EUR",
+            "note": "Basica (RC) to Completa (vet)"
+          },
+          {
+            "sub": "legal",
+            "brand": "SegurCaixa Adeslas",
+            "url": null,
+            "monthlyMin": 7.2,
+            "monthlyMax": 7.2,
+            "currency": "EUR",
+            "note": "Proteccion Juridica basic"
+          },
+          {
+            "sub": "health",
+            "brand": "Santalucía",
+            "url": null,
+            "monthlyMin": 23.2,
+            "monthlyMax": 46.3,
+            "currency": "EUR",
+            "note": "Salud Primero to Mas Salud"
+          },
+          {
+            "sub": "health",
+            "brand": "BBVA",
+            "url": null,
+            "monthlyMin": 39.86,
+            "monthlyMax": 39.86,
+            "currency": "EUR",
+            "note": "Salud Contigo (Sanitas)"
+          },
+          {
+            "sub": "health",
+            "brand": "Nationale-Nederlanden",
+            "url": null,
+            "monthlyMin": 31,
+            "monthlyMax": 47,
+            "currency": "EUR",
+            "note": "With Sanitas: copago to completo"
+          },
+          {
+            "sub": "health",
+            "brand": "Sanitas",
+            "url": null,
+            "monthlyMin": 22.1,
+            "monthlyMax": 40.41,
+            "currency": "EUR",
+            "note": "Accede/Avanza to Mas Salud Optima"
+          },
+          {
+            "sub": "pets",
+            "brand": "Sanitas",
+            "url": null,
+            "monthlyMin": 20,
+            "monthlyMax": 35,
+            "currency": "EUR",
+            "note": "Salud Mascotas range"
+          },
+          {
+            "sub": "health",
+            "brand": "ASISA",
+            "url": null,
+            "monthlyMin": 14.43,
+            "monthlyMax": 33,
+            "currency": "EUR",
+            "note": "Asisa Ya copago to complete no-copay"
+          },
+          {
+            "sub": "pets",
+            "brand": "ASISA",
+            "url": null,
+            "monthlyMin": 9.9,
+            "monthlyMax": 11.75,
+            "currency": "EUR",
+            "note": "Vet 9.90; vet+RC 11.75"
+          },
+          {
+            "sub": "health",
+            "brand": "DKV",
+            "url": null,
+            "monthlyMin": 17,
+            "monthlyMax": 42,
+            "currency": "EUR",
+            "note": "Integral Complet to Seleccion"
+          },
+          {
+            "sub": "home",
+            "brand": "DKV",
+            "url": null,
+            "monthlyMin": 10.7,
+            "monthlyMax": 15.7,
+            "currency": "EUR",
+            "note": "EcoHogar Basic to Plus"
+          }
+        ],
+        "PT": [
+          {
+            "sub": "health",
+            "brand": "Multicare",
+            "url": null,
+            "monthlyMin": 8.2,
+            "monthlyMax": 45,
+            "currency": "EUR",
+            "note": "Multicare 1-3, promo prices from"
+          },
+          {
+            "sub": "pets",
+            "brand": "Fidelidade",
+            "url": null,
+            "monthlyMin": 2.93,
+            "monthlyMax": 18.4,
+            "currency": "EUR",
+            "note": "Pet 1-3, RC plus vet network"
+          },
+          {
+            "sub": "health",
+            "brand": "Ageas",
+            "url": null,
+            "monthlyMin": 10.9,
+            "monthlyMax": 17.9,
+            "currency": "EUR",
+            "note": "Medis Light, 17.90 with dental"
+          },
+          {
+            "sub": "car",
+            "brand": "Ageas",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 12.92,
+            "currency": "EUR",
+            "note": "Seguro Directo from 10/mo; Protec 155/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Ageas",
+            "url": null,
+            "monthlyMin": 6.5,
+            "monthlyMax": 6.5,
+            "currency": "EUR",
+            "note": "Third-party, 125cc example, from"
+          },
+          {
+            "sub": "car",
+            "brand": "Generali Tranquilidade",
+            "url": null,
+            "monthlyMin": 9.38,
+            "monthlyMax": 9.38,
+            "currency": "EUR",
+            "note": "Auto from price, depends on profile"
+          },
+          {
+            "sub": "moto",
+            "brand": "Generali Tranquilidade",
+            "url": null,
+            "monthlyMin": 10.22,
+            "monthlyMax": 10.22,
+            "currency": "EUR",
+            "note": "Moto from price"
+          },
+          {
+            "sub": "health",
+            "brand": "Generali Tranquilidade",
+            "url": null,
+            "monthlyMin": 7.24,
+            "monthlyMax": 30.9,
+            "currency": "EUR",
+            "note": "Base to Mais plans, from"
+          },
+          {
+            "sub": "home",
+            "brand": "Generali Tranquilidade",
+            "url": null,
+            "monthlyMin": 3.75,
+            "monthlyMax": 3.75,
+            "currency": "EUR",
+            "note": "From 45 EUR/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "Generali Tranquilidade",
+            "url": null,
+            "monthlyMin": 6.65,
+            "monthlyMax": 11.72,
+            "currency": "EUR",
+            "note": "Caes e Gatos Base to Mais"
+          },
+          {
+            "sub": "car",
+            "brand": "LOGO Seguros",
+            "url": null,
+            "monthlyMin": 7.07,
+            "monthlyMax": 10.26,
+            "currency": "EUR",
+            "note": "Light to Topping, from"
+          },
+          {
+            "sub": "moto",
+            "brand": "LOGO Seguros",
+            "url": null,
+            "monthlyMin": 7.66,
+            "monthlyMax": 7.66,
+            "currency": "EUR",
+            "note": "Moto from price"
+          },
+          {
+            "sub": "health",
+            "brand": "LOGO Seguros",
+            "url": null,
+            "monthlyMin": 4.1,
+            "monthlyMax": 23,
+            "currency": "EUR",
+            "note": "Simples/Mais plans, from"
+          },
+          {
+            "sub": "home",
+            "brand": "LOGO Seguros",
+            "url": null,
+            "monthlyMin": 3,
+            "monthlyMax": 3,
+            "currency": "EUR",
+            "note": "Casa from price"
+          },
+          {
+            "sub": "health",
+            "brand": "Caravela Seguros",
+            "url": null,
+            "monthlyMin": 10.9,
+            "monthlyMax": 12.65,
+            "currency": "EUR",
+            "note": "Light/Dental to Medis Individual, from"
+          },
+          {
+            "sub": "home",
+            "brand": "Caravela Seguros",
+            "url": null,
+            "monthlyMin": 3.75,
+            "monthlyMax": 3.75,
+            "currency": "EUR",
+            "note": "Multirriscos from 45 EUR/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "Caravela Seguros",
+            "url": null,
+            "monthlyMin": 2.25,
+            "monthlyMax": 2.25,
+            "currency": "EUR",
+            "note": "Third-party liability only, 27 EUR/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Ocidental",
+            "url": null,
+            "monthlyMin": 10.57,
+            "monthlyMax": 13.12,
+            "currency": "EUR",
+            "note": "Medis Opcao 1 reference, from"
+          },
+          {
+            "sub": "health",
+            "brand": "Santander Portugal",
+            "url": null,
+            "monthlyMin": 16.2,
+            "monthlyMax": 32.4,
+            "currency": "EUR",
+            "note": "CUF Santander to OneCare, daily x30"
+          },
+          {
+            "sub": "health",
+            "brand": "Medis",
+            "url": null,
+            "monthlyMin": 10.57,
+            "monthlyMax": 17.9,
+            "currency": "EUR",
+            "note": "Light 10.90; dental 17.90; Opcao 1"
+          },
+          {
+            "sub": "health",
+            "brand": "AdvanceCare",
+            "url": null,
+            "monthlyMin": 12,
+            "monthlyMax": 40,
+            "currency": "EUR",
+            "note": "Saude +55 Light to Valor Mais"
+          },
+          {
+            "sub": "health",
+            "brand": "Saude Prime",
+            "url": null,
+            "monthlyMin": 6.75,
+            "monthlyMax": 13.04,
+            "currency": "EUR",
+            "note": "Plano Base to Seguro Saude Prime"
+          }
+        ],
+        "FR": [
+          {
+            "sub": "car",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 11.78,
+            "monthlyMax": 60,
+            "currency": "EUR",
+            "note": "Km-limited from 11.78; third-party 15.21; all-risk from 60"
+          },
+          {
+            "sub": "health",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 9.21,
+            "monthlyMax": 24.36,
+            "currency": "EUR",
+            "note": "Ma Santé Hospi to Néo from"
+          },
+          {
+            "sub": "home",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 5.1,
+            "monthlyMax": 7.75,
+            "currency": "EUR",
+            "note": "Student 61.20/yr to owner 93/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 3.9,
+            "monthlyMax": 15.22,
+            "currency": "EUR",
+            "note": "Basic accident to Économique 50% vet cover"
+          },
+          {
+            "sub": "home",
+            "brand": "MAIF",
+            "url": null,
+            "monthlyMin": 23.91,
+            "monthlyMax": 27.25,
+            "currency": "EUR",
+            "note": "2026 examples T3/T4, formula 1-2, 160 EUR deductible"
+          },
+          {
+            "sub": "pets",
+            "brand": "MAIF",
+            "url": null,
+            "monthlyMin": 20.22,
+            "monthlyMax": 35.28,
+            "currency": "EUR",
+            "note": "Vet via Animaux Santé: Sérénité to Zen"
+          },
+          {
+            "sub": "car",
+            "brand": "MACIF",
+            "url": null,
+            "monthlyMin": 22.92,
+            "monthlyMax": 38.19,
+            "currency": "EUR",
+            "note": "Économique to Protectrice, from prices"
+          },
+          {
+            "sub": "health",
+            "brand": "MACIF",
+            "url": null,
+            "monthlyMin": 22.5,
+            "monthlyMax": 60.75,
+            "currency": "EUR",
+            "note": "Primo young 22.50 to senior solo 60.75"
+          },
+          {
+            "sub": "home",
+            "brand": "MACIF",
+            "url": null,
+            "monthlyMin": 10.56,
+            "monthlyMax": 31.1,
+            "currency": "EUR",
+            "note": "Tenant basic to owner 74 m2 Paris"
+          },
+          {
+            "sub": "pets",
+            "brand": "MACIF",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 21,
+            "currency": "EUR",
+            "note": "Économique vet: cat 15, dog 21; members only"
+          },
+          {
+            "sub": "car",
+            "brand": "MAAF",
+            "url": null,
+            "monthlyMin": 13,
+            "monthlyMax": 45,
+            "currency": "EUR",
+            "note": "Tiers Éco from 13 to Tous Risques Éco 45"
+          },
+          {
+            "sub": "health",
+            "brand": "MAAF",
+            "url": null,
+            "monthlyMin": 7.37,
+            "monthlyMax": 35,
+            "currency": "EUR",
+            "note": "Vivazen youth from 7.37; adult from 35"
+          },
+          {
+            "sub": "home",
+            "brand": "MAAF",
+            "url": null,
+            "monthlyMin": 15.63,
+            "monthlyMax": 30.63,
+            "currency": "EUR",
+            "note": "TEMPO tenant studio to owner house"
+          },
+          {
+            "sub": "pets",
+            "brand": "MAAF",
+            "url": null,
+            "monthlyMin": 15.78,
+            "monthlyMax": 15.78,
+            "currency": "EUR",
+            "note": "Vet mutuelle from 15.78; clients only"
+          },
+          {
+            "sub": "car",
+            "brand": "Groupama",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 50,
+            "currency": "EUR",
+            "note": "Mini third-party from 15 to Essentielle up to 50"
+          },
+          {
+            "sub": "moto",
+            "brand": "Groupama",
+            "url": null,
+            "monthlyMin": 25,
+            "monthlyMax": 55,
+            "currency": "EUR",
+            "note": "Eco third-party 25-30 to Eco+ options 40-55"
+          },
+          {
+            "sub": "health",
+            "brand": "Groupama",
+            "url": null,
+            "monthlyMin": 23.7,
+            "monthlyMax": 45,
+            "currency": "EUR",
+            "note": "Solo from 23.70; young basic 24-45"
+          },
+          {
+            "sub": "home",
+            "brand": "Groupama",
+            "url": null,
+            "monthlyMin": 12.4,
+            "monthlyMax": 25.38,
+            "currency": "EUR",
+            "note": "Indispensable apartment 12.40 to house 25.38"
+          },
+          {
+            "sub": "pets",
+            "brand": "Groupama",
+            "url": null,
+            "monthlyMin": 9.9,
+            "monthlyMax": 14.9,
+            "currency": "EUR",
+            "note": "Essentielle vet: cat 9.90, dog 14.90"
+          },
+          {
+            "sub": "car",
+            "brand": "Matmut",
+            "url": null,
+            "monthlyMin": 22.12,
+            "monthlyMax": 26.77,
+            "currency": "EUR",
+            "note": "Tiers 22.12; Tiers-Vol-Incendie 26.77"
+          },
+          {
+            "sub": "moto",
+            "brand": "Matmut",
+            "url": null,
+            "monthlyMin": 9.5,
+            "monthlyMax": 18.25,
+            "currency": "EUR",
+            "note": "50cc scooters 114-219 EUR/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Matmut",
+            "url": null,
+            "monthlyMin": 19,
+            "monthlyMax": 50,
+            "currency": "EUR",
+            "note": "Young mutuelle 19 to ~50"
+          },
+          {
+            "sub": "home",
+            "brand": "Matmut",
+            "url": null,
+            "monthlyMin": 6.29,
+            "monthlyMax": 9,
+            "currency": "EUR",
+            "note": "Student tenant 6.29; owner from 9"
+          },
+          {
+            "sub": "pets",
+            "brand": "Matmut",
+            "url": null,
+            "monthlyMin": 16,
+            "monthlyMax": 16,
+            "currency": "EUR",
+            "note": "Assur'4Pattes vet from ~16"
+          },
+          {
+            "sub": "home",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 11.94,
+            "monthlyMax": 11.94,
+            "currency": "EUR",
+            "note": "Base home offer from 11.94"
+          },
+          {
+            "sub": "pets",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 9.11,
+            "monthlyMax": 10.87,
+            "currency": "EUR",
+            "note": "Vet cover: cat from 9.11, dog 10.87"
+          },
+          {
+            "sub": "car",
+            "brand": "Direct Assurance",
+            "url": null,
+            "monthlyMin": 19.26,
+            "monthlyMax": 29.19,
+            "currency": "EUR",
+            "note": "Tiers from 19.26; Tiers maxi from 29.19"
+          },
+          {
+            "sub": "home",
+            "brand": "Direct Assurance",
+            "url": null,
+            "monthlyMin": 7.8,
+            "monthlyMax": 7.8,
+            "currency": "EUR",
+            "note": "Entry home from 7.80"
+          },
+          {
+            "sub": "car",
+            "brand": "Crédit Agricole",
+            "url": null,
+            "monthlyMin": 26.3,
+            "monthlyMax": 41.41,
+            "currency": "EUR",
+            "note": "Tiers Intégrale to Tous Risques Initiale, bonus profile"
+          },
+          {
+            "sub": "health",
+            "brand": "Crédit Agricole",
+            "url": null,
+            "monthlyMin": 32.14,
+            "monthlyMax": 108.4,
+            "currency": "EUR",
+            "note": "Young single, basic to max level"
+          },
+          {
+            "sub": "home",
+            "brand": "Crédit Agricole",
+            "url": null,
+            "monthlyMin": 6,
+            "monthlyMax": 26.9,
+            "currency": "EUR",
+            "note": "Jeune from 6; owner average 26.90"
+          },
+          {
+            "sub": "pets",
+            "brand": "Crédit Agricole",
+            "url": null,
+            "monthlyMin": 14,
+            "monthlyMax": 14,
+            "currency": "EUR",
+            "note": "Vet cover from ~14 (Initiale)"
+          },
+          {
+            "sub": "car",
+            "brand": "GMF",
+            "url": null,
+            "monthlyMin": 9.23,
+            "monthlyMax": 30,
+            "currency": "EUR",
+            "note": "Tiers 9.23, Médiane 19.26, Tous Risques from ~30"
+          },
+          {
+            "sub": "moto",
+            "brand": "GMF",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 21.81,
+            "currency": "EUR",
+            "note": "Tiers 15-20 scooters; Tous Risques from 21.81"
+          },
+          {
+            "sub": "health",
+            "brand": "GMF",
+            "url": null,
+            "monthlyMin": 14.75,
+            "monthlyMax": 55.39,
+            "currency": "EUR",
+            "note": "Santé Pass level 1: age 18 to age 50"
+          },
+          {
+            "sub": "home",
+            "brand": "GMF",
+            "url": null,
+            "monthlyMin": 9.95,
+            "monthlyMax": 19.19,
+            "currency": "EUR",
+            "note": "Domo Pass Éco: tenant 9.95, owner 19.19"
+          },
+          {
+            "sub": "pets",
+            "brand": "GMF",
+            "url": null,
+            "monthlyMin": 9.27,
+            "monthlyMax": 9.27,
+            "currency": "EUR",
+            "note": "Fidélio vet from 9.27; limit 763 EUR/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Generali",
+            "url": null,
+            "monthlyMin": 18.63,
+            "monthlyMax": 39,
+            "currency": "EUR",
+            "note": "Tiers from ~18.6 to Tous risques from ~39"
+          },
+          {
+            "sub": "home",
+            "brand": "Generali",
+            "url": null,
+            "monthlyMin": 12.64,
+            "monthlyMax": 12.64,
+            "currency": "EUR",
+            "note": "Official example 2-room flat TTC"
+          },
+          {
+            "sub": "pets",
+            "brand": "Swiss Life",
+            "url": null,
+            "monthlyMin": 11.5,
+            "monthlyMax": 25,
+            "currency": "EUR",
+            "note": "Économique from 11.50; Confort from 25"
+          },
+          {
+            "sub": "car",
+            "brand": "BoursoBank",
+            "url": null,
+            "monthlyMin": 14.25,
+            "monthlyMax": 14.25,
+            "currency": "EUR",
+            "note": "Carapass from 14.25"
+          },
+          {
+            "sub": "home",
+            "brand": "BoursoBank",
+            "url": null,
+            "monthlyMin": 5.97,
+            "monthlyMax": 5.97,
+            "currency": "EUR",
+            "note": "Alabri from 5.97"
+          },
+          {
+            "sub": "health",
+            "brand": "Harmonie Mutuelle",
+            "url": null,
+            "monthlyMin": 38,
+            "monthlyMax": 55,
+            "currency": "EUR",
+            "note": "Basic from 38; PSI221 ~55"
+          },
+          {
+            "sub": "pets",
+            "brand": "Harmonie Mutuelle",
+            "url": null,
+            "monthlyMin": 6.6,
+            "monthlyMax": 6.6,
+            "currency": "EUR",
+            "note": "Santé animale from 6.60; members only"
+          },
+          {
+            "sub": "health",
+            "brand": "MGEN",
+            "url": null,
+            "monthlyMin": 16.75,
+            "monthlyMax": 24.5,
+            "currency": "EUR",
+            "note": "Entry ranges; Efficience Santé from 24.50"
+          },
+          {
+            "sub": "pets",
+            "brand": "MGEN",
+            "url": null,
+            "monthlyMin": 6.7,
+            "monthlyMax": 10.1,
+            "currency": "EUR",
+            "note": "Vet cover: cat 6.70, dog 10.10"
+          },
+          {
+            "sub": "health",
+            "brand": "Malakoff Humanis",
+            "url": null,
+            "monthlyMin": 10.19,
+            "monthlyMax": 31.61,
+            "currency": "EUR",
+            "note": "Pack Santé basic 10.19; young 25.80-31.61"
+          },
+          {
+            "sub": "car",
+            "brand": "AG2R La Mondiale",
+            "url": null,
+            "monthlyMin": 29.67,
+            "monthlyMax": 58.33,
+            "currency": "EUR",
+            "note": "Via MAIF: Initiale 356/yr; Différence 450-700/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "AG2R La Mondiale",
+            "url": null,
+            "monthlyMin": 9.82,
+            "monthlyMax": 142,
+            "currency": "EUR",
+            "note": "Protecvia from 9.82; ~142 avg full cover"
+          },
+          {
+            "sub": "pets",
+            "brand": "AG2R La Mondiale",
+            "url": null,
+            "monthlyMin": 9.9,
+            "monthlyMax": 13,
+            "currency": "EUR",
+            "note": "Vet cover 70-80%, 3 levels"
+          },
+          {
+            "sub": "health",
+            "brand": "Alan",
+            "url": null,
+            "monthlyMin": 49,
+            "monthlyMax": 91,
+            "currency": "EUR",
+            "note": "Self-employed plans Rubis/Émeraude/Saphir"
+          }
+        ],
+        "DE": [
+          {
+            "sub": "home",
+            "brand": "HUK-COBURG",
+            "url": null,
+            "monthlyMin": 2.17,
+            "monthlyMax": 2.17,
+            "currency": "EUR",
+            "note": "Hausrat from 26 EUR/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "HUK-COBURG",
+            "url": null,
+            "monthlyMin": 5.08,
+            "monthlyMax": 5.08,
+            "currency": "EUR",
+            "note": "Dog liability from 61 EUR/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 8.25,
+            "monthlyMax": 17.67,
+            "currency": "EUR",
+            "note": "Haftpflicht from 99/yr to Vollkasko from 212/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 3.83,
+            "monthlyMax": 13.67,
+            "currency": "EUR",
+            "note": "Haftpflicht 46/yr to Vollkasko 164/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 295.67,
+            "monthlyMax": 1200,
+            "currency": "EUR",
+            "note": "PKV from 295.67; full cover up to 1200+"
+          },
+          {
+            "sub": "home",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 3.01,
+            "monthlyMax": 3.01,
+            "currency": "EUR",
+            "note": "Hausrat from 3.01/mo"
+          },
+          {
+            "sub": "pets",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 4.96,
+            "monthlyMax": 119.56,
+            "currency": "EUR",
+            "note": "Basic vet 4.96 to Premium Vollschutz dog 119.56"
+          },
+          {
+            "sub": "pets",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 6.15,
+            "monthlyMax": 6.15,
+            "currency": "EUR",
+            "note": "Tierhalterhaftpflicht from 6.15/mo"
+          },
+          {
+            "sub": "home",
+            "brand": "HUK24",
+            "url": null,
+            "monthlyMin": 1.67,
+            "monthlyMax": 1.67,
+            "currency": "EUR",
+            "note": "Hausrat from 20 EUR/yr"
+          },
+          {
+            "sub": "legal",
+            "brand": "HUK24",
+            "url": null,
+            "monthlyMin": 2.83,
+            "monthlyMax": 4.75,
+            "currency": "EUR",
+            "note": "Privathaftpflicht 34/yr single, 57/yr family"
+          },
+          {
+            "sub": "pets",
+            "brand": "HUK24",
+            "url": null,
+            "monthlyMin": 4.7,
+            "monthlyMax": 4.7,
+            "currency": "EUR",
+            "note": "Dog liability from 56.40/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "HUK24",
+            "url": null,
+            "monthlyMin": 6.29,
+            "monthlyMax": 90,
+            "currency": "EUR",
+            "note": "Vet cover from 6.29 to 90+ for dogs"
+          },
+          {
+            "sub": "car",
+            "brand": "DEVK",
+            "url": null,
+            "monthlyMin": 13.65,
+            "monthlyMax": 13.65,
+            "currency": "EUR",
+            "note": "Kfz-Haftpflicht example, from 13.65/mo"
+          },
+          {
+            "sub": "moto",
+            "brand": "DEVK",
+            "url": null,
+            "monthlyMin": 3.95,
+            "monthlyMax": 9.7,
+            "currency": "EUR",
+            "note": "Haftpflicht 3.95 to Vollkasko mit SB 9.70"
+          },
+          {
+            "sub": "health",
+            "brand": "DEVK",
+            "url": null,
+            "monthlyMin": 350,
+            "monthlyMax": 700,
+            "currency": "EUR",
+            "note": "PKV typical range per DEVK"
+          },
+          {
+            "sub": "home",
+            "brand": "DEVK",
+            "url": null,
+            "monthlyMin": 3.9,
+            "monthlyMax": 3.9,
+            "currency": "EUR",
+            "note": "Hausrat example 46.90/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "DEVK",
+            "url": null,
+            "monthlyMin": 5.5,
+            "monthlyMax": 5.5,
+            "currency": "EUR",
+            "note": "Dog liability from 5.50/mo"
+          },
+          {
+            "sub": "legal",
+            "brand": "DEVK",
+            "url": null,
+            "monthlyMin": 5.38,
+            "monthlyMax": 26.73,
+            "currency": "EUR",
+            "note": "Housing legal module to full Komfort clever pack"
+          },
+          {
+            "sub": "car",
+            "brand": "R+V",
+            "url": null,
+            "monthlyMin": 2.5,
+            "monthlyMax": 2.5,
+            "currency": "EUR",
+            "note": "Haftpflicht from 30/yr (max bonus)"
+          },
+          {
+            "sub": "home",
+            "brand": "R+V",
+            "url": null,
+            "monthlyMin": 2.08,
+            "monthlyMax": 2.08,
+            "currency": "EUR",
+            "note": "Hausrat classic 55 m2 from 2.08/mo"
+          },
+          {
+            "sub": "pets",
+            "brand": "R+V",
+            "url": null,
+            "monthlyMin": 4.61,
+            "monthlyMax": 4.61,
+            "currency": "EUR",
+            "note": "Dog liability from 4.61/mo"
+          },
+          {
+            "sub": "pets",
+            "brand": "R+V",
+            "url": null,
+            "monthlyMin": 7.15,
+            "monthlyMax": 28.03,
+            "currency": "EUR",
+            "note": "Dog OP cover Basis to Exzellent"
+          },
+          {
+            "sub": "health",
+            "brand": "ADAC",
+            "url": null,
+            "monthlyMin": 1.96,
+            "monthlyMax": 4.48,
+            "currency": "EUR",
+            "note": "Travel health only, 23.50-53.80/yr"
+          },
+          {
+            "sub": "home",
+            "brand": "ADAC",
+            "url": null,
+            "monthlyMin": 3.36,
+            "monthlyMax": 3.36,
+            "currency": "EUR",
+            "note": "Hausrat from 3.36/mo, 40 m2"
+          },
+          {
+            "sub": "car",
+            "brand": "CosmosDirekt",
+            "url": null,
+            "monthlyMin": 5.25,
+            "monthlyMax": 5.25,
+            "currency": "EUR",
+            "note": "Haftpflicht from 63/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "CosmosDirekt",
+            "url": null,
+            "monthlyMin": 1.89,
+            "monthlyMax": 7.74,
+            "currency": "EUR",
+            "note": "Haftpflicht from 22.63/yr to Vollkasko from 92.90/yr"
+          },
+          {
+            "sub": "life",
+            "brand": "CosmosDirekt",
+            "url": null,
+            "monthlyMin": 8.6,
+            "monthlyMax": 8.6,
+            "currency": "EUR",
+            "note": "Berufsunfahigkeit from 8.60/mo"
+          },
+          {
+            "sub": "home",
+            "brand": "CosmosDirekt",
+            "url": null,
+            "monthlyMin": 1.37,
+            "monthlyMax": 2.25,
+            "currency": "EUR",
+            "note": "Hausrat from 1.37 (deductible) to ~27/yr small flat"
+          },
+          {
+            "sub": "legal",
+            "brand": "CosmosDirekt",
+            "url": null,
+            "monthlyMin": 17.43,
+            "monthlyMax": 17.43,
+            "currency": "EUR",
+            "note": "Rechtsschutz with ADVOCARD from 17.43/mo"
+          },
+          {
+            "sub": "car",
+            "brand": "VHV",
+            "url": null,
+            "monthlyMin": 15.83,
+            "monthlyMax": 37.5,
+            "currency": "EUR",
+            "note": "Haftpflicht 190-250/yr; with Teilkasko 300-450/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "VHV",
+            "url": null,
+            "monthlyMin": 2.36,
+            "monthlyMax": 11.67,
+            "currency": "EUR",
+            "note": "Haftpflicht from 2.36/mo; plus Teilkasko 50-140/yr"
+          },
+          {
+            "sub": "home",
+            "brand": "VHV",
+            "url": null,
+            "monthlyMin": 2.33,
+            "monthlyMax": 2.33,
+            "currency": "EUR",
+            "note": "Hausrat from 2.33/mo"
+          },
+          {
+            "sub": "pets",
+            "brand": "VHV",
+            "url": null,
+            "monthlyMin": 5.04,
+            "monthlyMax": 5.49,
+            "currency": "EUR",
+            "note": "Dog liability Klassik-Garant from 60.51/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "ERGO",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 35,
+            "currency": "EUR",
+            "note": "Haftpflicht from 15-25, Teilkasko 20-35/mo"
+          },
+          {
+            "sub": "moto",
+            "brand": "ERGO",
+            "url": null,
+            "monthlyMin": 4,
+            "monthlyMax": 12,
+            "currency": "EUR",
+            "note": "Haftpflicht 50-140/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "ERGO",
+            "url": null,
+            "monthlyMin": 350,
+            "monthlyMax": 750,
+            "currency": "EUR",
+            "note": "PKV range per ERGO"
+          },
+          {
+            "sub": "home",
+            "brand": "ERGO",
+            "url": null,
+            "monthlyMin": 12.58,
+            "monthlyMax": 12.58,
+            "currency": "EUR",
+            "note": "Hausrat from 151/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "ERGO",
+            "url": null,
+            "monthlyMin": 8.18,
+            "monthlyMax": 8.18,
+            "currency": "EUR",
+            "note": "Dog liability from 98.16/yr"
+          },
+          {
+            "sub": "legal",
+            "brand": "ERGO",
+            "url": null,
+            "monthlyMin": 12.17,
+            "monthlyMax": 12.17,
+            "currency": "EUR",
+            "note": "Landlord legal from 12.17/mo"
+          },
+          {
+            "sub": "moto",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 5.28,
+            "monthlyMax": 5.28,
+            "currency": "EUR",
+            "note": "Motorrad from 5.28/mo"
+          },
+          {
+            "sub": "home",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 1.56,
+            "monthlyMax": 1.56,
+            "currency": "EUR",
+            "note": "Hausrat from 1.56/mo"
+          },
+          {
+            "sub": "pets",
+            "brand": "AXA",
+            "url": null,
+            "monthlyMin": 5.03,
+            "monthlyMax": 5.03,
+            "currency": "EUR",
+            "note": "Dog liability from 60.34/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "Alte Leipziger",
+            "url": null,
+            "monthlyMin": 7,
+            "monthlyMax": 7,
+            "currency": "EUR",
+            "note": "Dog liability from ~7/mo"
+          },
+          {
+            "sub": "car",
+            "brand": "Hannoversche",
+            "url": null,
+            "monthlyMin": 4.8,
+            "monthlyMax": 6.55,
+            "currency": "EUR",
+            "note": "Haftpflicht promo examples, best profile"
+          },
+          {
+            "sub": "health",
+            "brand": "TK",
+            "url": null,
+            "monthlyMin": 110.38,
+            "monthlyMax": 110.38,
+            "currency": "EUR",
+            "note": "Student flat rate, excl. care insurance"
+          },
+          {
+            "sub": "health",
+            "brand": "AOK",
+            "url": null,
+            "monthlyMin": 130,
+            "monthlyMax": 145,
+            "currency": "EUR",
+            "note": "Student flat rate range"
+          },
+          {
+            "sub": "health",
+            "brand": "IKK classic",
+            "url": null,
+            "monthlyMin": 151.08,
+            "monthlyMax": 156.21,
+            "currency": "EUR",
+            "note": "Student flat rate incl. care insurance"
+          },
+          {
+            "sub": "health",
+            "brand": "hkk",
+            "url": null,
+            "monthlyMin": 140.3,
+            "monthlyMax": 145.43,
+            "currency": "EUR",
+            "note": "Student flat rate (<23 / 23+)"
+          }
+        ],
+        "IT": [
+          {
+            "sub": "car",
+            "brand": "Unipol",
+            "url": null,
+            "monthlyMin": 10.92,
+            "monthlyMax": 62.5,
+            "currency": "EUR",
+            "note": "RCA 131 EUR/yr to RCA+theft/glass 750 EUR/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Unipol",
+            "url": null,
+            "monthlyMin": 9.17,
+            "monthlyMax": 40,
+            "currency": "EUR",
+            "note": "RCA moto to extended, 110-480 EUR/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "UniSalute",
+            "url": null,
+            "monthlyMin": 4.6,
+            "monthlyMax": 23,
+            "currency": "EUR",
+            "note": "Essential to Extra plans"
+          },
+          {
+            "sub": "home",
+            "brand": "Unipol",
+            "url": null,
+            "monthlyMin": 12.5,
+            "monthlyMax": 25,
+            "currency": "EUR",
+            "note": "Unica Unipol Casa 150-300 EUR/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "Unipol",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 25,
+            "currency": "EUR",
+            "note": "Cane e Gatto, third-party + vet"
+          },
+          {
+            "sub": "pets",
+            "brand": "UniSalute",
+            "url": null,
+            "monthlyMin": 4.58,
+            "monthlyMax": 4.58,
+            "currency": "EUR",
+            "note": "My Pet basic health policy from 55 EUR/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Allianz Direct",
+            "url": null,
+            "monthlyMin": 13.42,
+            "monthlyMax": 13.42,
+            "currency": "EUR",
+            "note": "RC Auto from 161 EUR/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Allianz Direct",
+            "url": null,
+            "monthlyMin": 9.42,
+            "monthlyMax": 11.92,
+            "currency": "EUR",
+            "note": "RC Moto 113-143 EUR/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 50,
+            "monthlyMax": 50,
+            "currency": "EUR",
+            "note": "ULTRA Salute, indicative from 50/month"
+          },
+          {
+            "sub": "legal",
+            "brand": "Allianz",
+            "url": null,
+            "monthlyMin": 5.33,
+            "monthlyMax": 5.33,
+            "currency": "EUR",
+            "note": "Tutela Legale ULTRA from 5.33/month"
+          },
+          {
+            "sub": "moto",
+            "brand": "Prima",
+            "url": null,
+            "monthlyMin": 8,
+            "monthlyMax": 8,
+            "currency": "EUR",
+            "note": "RC Moto minimum reference from 96 EUR/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Genertel",
+            "url": null,
+            "monthlyMin": 10.92,
+            "monthlyMax": 10.92,
+            "currency": "EUR",
+            "note": "RCA from 131 EUR/yr, clean profile"
+          },
+          {
+            "sub": "moto",
+            "brand": "Genertel",
+            "url": null,
+            "monthlyMin": 7.08,
+            "monthlyMax": 7.08,
+            "currency": "EUR",
+            "note": "RC Moto from 85 EUR/yr"
+          },
+          {
+            "sub": "home",
+            "brand": "Genertel",
+            "url": null,
+            "monthlyMin": 9,
+            "monthlyMax": 37.5,
+            "currency": "EUR",
+            "note": "Basic from 9/month to complete 450 EUR/yr"
+          },
+          {
+            "sub": "moto",
+            "brand": "Verti",
+            "url": null,
+            "monthlyMin": 11.67,
+            "monthlyMax": 11.67,
+            "currency": "EUR",
+            "note": "RC Moto example 140 EUR/yr"
+          },
+          {
+            "sub": "home",
+            "brand": "Verti",
+            "url": null,
+            "monthlyMin": 4.92,
+            "monthlyMax": 4.92,
+            "currency": "EUR",
+            "note": "Casa e Famiglia from 59 EUR/yr"
+          },
+          {
+            "sub": "car",
+            "brand": "Poste Italiane",
+            "url": null,
+            "monthlyMin": 29.17,
+            "monthlyMax": 62.5,
+            "currency": "EUR",
+            "note": "Poste Guidare Sicuri RC 350-750 EUR/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "Poste Italiane",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 45,
+            "currency": "EUR",
+            "note": "Vivere Protetti, per person per month"
+          },
+          {
+            "sub": "home",
+            "brand": "Poste Italiane",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 25,
+            "currency": "EUR",
+            "note": "Vivere Protetti Patrimonio 120-300 EUR/yr"
+          },
+          {
+            "sub": "pets",
+            "brand": "Poste Italiane",
+            "url": null,
+            "monthlyMin": 12.5,
+            "monthlyMax": 20.83,
+            "currency": "EUR",
+            "note": "Animali Domestici 150-250 EUR/yr"
+          }
+        ],
+        "GB": [
+          {
+            "sub": "health",
+            "brand": "Aviva",
+            "url": null,
+            "monthlyMin": 47.15,
+            "monthlyMax": 48,
+            "currency": "GBP",
+            "note": "From GBP1.55/day, under GBP48/month"
+          },
+          {
+            "sub": "pets",
+            "brand": "Direct Line",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 8,
+            "currency": "GBP",
+            "note": "Cats from 5, dogs from 8 per month"
+          },
+          {
+            "sub": "moto",
+            "brand": "Hastings Direct",
+            "url": null,
+            "monthlyMin": 11.17,
+            "monthlyMax": 11.17,
+            "currency": "GBP",
+            "note": "From GBP134/yr (cheapest 10% of customers)"
+          },
+          {
+            "sub": "home",
+            "brand": "Hastings Direct",
+            "url": null,
+            "monthlyMin": 10.58,
+            "monthlyMax": 10.58,
+            "currency": "GBP",
+            "note": "From GBP127/yr (cheapest 10% of customers)"
+          },
+          {
+            "sub": "car",
+            "brand": "LV=",
+            "url": null,
+            "monthlyMin": 24.92,
+            "monthlyMax": 24.92,
+            "currency": "GBP",
+            "note": "From GBP299/yr (cheapest 10% of new customers)"
+          },
+          {
+            "sub": "home",
+            "brand": "LV=",
+            "url": null,
+            "monthlyMin": 9.92,
+            "monthlyMax": 9.92,
+            "currency": "GBP",
+            "note": "From GBP119/yr contents quotes"
+          },
+          {
+            "sub": "life",
+            "brand": "LV=",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 5,
+            "currency": "GBP",
+            "note": "Life cover from GBP5/month"
+          },
+          {
+            "sub": "car",
+            "brand": "AXA UK",
+            "url": null,
+            "monthlyMin": 22.42,
+            "monthlyMax": 22.42,
+            "currency": "GBP",
+            "note": "From GBP269/yr comprehensive"
+          },
+          {
+            "sub": "home",
+            "brand": "AXA UK",
+            "url": null,
+            "monthlyMin": 16.58,
+            "monthlyMax": 16.58,
+            "currency": "GBP",
+            "note": "From GBP199/yr"
+          },
+          {
+            "sub": "health",
+            "brand": "AXA Health",
+            "url": null,
+            "monthlyMin": 42.05,
+            "monthlyMax": 51.75,
+            "currency": "GBP",
+            "note": "Age 30-40 example, GBP250 excess, excl. IPT"
+          },
+          {
+            "sub": "health",
+            "brand": "Halifax",
+            "url": null,
+            "monthlyMin": 18,
+            "monthlyMax": 18,
+            "currency": "GBP",
+            "note": "Health Plan Essential from GBP18/month"
+          },
+          {
+            "sub": "life",
+            "brand": "Legal & General",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 26.33,
+            "currency": "GBP",
+            "note": "Life from GBP5, reported average GBP26.33"
+          },
+          {
+            "sub": "health",
+            "brand": "Vitality",
+            "url": null,
+            "monthlyMin": 18,
+            "monthlyMax": 44.1,
+            "currency": "GBP",
+            "note": "Health Lite from 18; base about 1.45/day"
+          },
+          {
+            "sub": "health",
+            "brand": "WPA",
+            "url": null,
+            "monthlyMin": 11,
+            "monthlyMax": 46,
+            "currency": "GBP",
+            "note": "Core/Essentials health plans"
+          },
+          {
+            "sub": "health",
+            "brand": "Simplyhealth",
+            "url": null,
+            "monthlyMin": 25.1,
+            "monthlyMax": 25.1,
+            "currency": "GBP",
+            "note": "1-2-3 Health cash plan from"
+          },
+          {
+            "sub": "health",
+            "brand": "Simplyhealth",
+            "url": null,
+            "monthlyMin": 12.3,
+            "monthlyMax": 12.3,
+            "currency": "GBP",
+            "note": "Dental Plan from"
+          }
+        ]
+      }
+    },
+    {
+      "id": "energy",
+      "match": [
+        "energy",
+        "energia",
+        "energía",
+        "electricity",
+        "gas",
+        "utilities",
+        "llum",
+        "luz",
+        "electricitat",
+        "electricidad",
+        "electricite",
+        "strom",
+        "luce",
+        "eletricidade",
+        "electric"
+      ],
+      "questions": [
+        {
+          "id": "power",
+          "type": "number",
+          "text": {
+            "ca": "Potència contractada (kW)",
+            "es": "Potencia contratada (kW)",
+            "en": "Contracted power (kW)",
+            "fr": "Puissance souscrite (kVA)",
+            "de": "Vertragsleistung (kW)",
+            "pt": "Potência contratada (kVA)",
+            "it": "Potenza impegnata (kW)"
+          }
+        },
+        {
+          "id": "kwh",
+          "type": "number",
+          "text": {
+            "ca": "Consum mensual (kWh)",
+            "es": "Consumo mensual (kWh)",
+            "en": "Monthly usage (kWh)",
+            "fr": "Consommation mensuelle (kWh)",
+            "de": "Monatsverbrauch (kWh)",
+            "pt": "Consumo mensal (kWh)",
+            "it": "Consumo mensile (kWh)"
+          }
+        },
+        {
+          "id": "sub",
+          "type": "choice",
+          "text": {
+            "ca": "Quin tipus és?",
+            "es": "¿De qué tipo es?",
+            "en": "What kind is it?",
+            "fr": "De quel type s'agit-il ?",
+            "de": "Um welche Art handelt es sich?",
+            "pt": "De que tipo é?",
+            "it": "Di che tipo è?"
+          },
+          "options": [
+            "electricity"
+          ],
+          "labels": {
+            "electricity": {
+              "ca": "Electricitat",
+              "es": "Electricidad",
+              "en": "Electricity",
+              "fr": "Électricité",
+              "de": "Strom",
+              "pt": "Eletricidade",
+              "it": "Elettricità"
+            }
+          }
+        }
+      ],
+      "reference": {
+        "IT": [
+          {
+            "sub": "electricity",
+            "brand": "Fastweb",
+            "url": null,
+            "monthlyMin": 37,
+            "monthlyMax": 37,
+            "currency": "EUR",
+            "note": "Luce Flat Start, after 10 EUR fibre/mobile discount"
+          }
+        ]
+      }
+    },
+    {
+      "id": "telecom",
+      "match": [
+        "telecom",
+        "mobile",
+        "fibre",
+        "internet",
+        "phone",
+        "utilities",
+        "fibra",
+        "fiber",
+        "movil",
+        "mobil",
+        "adsl",
+        "telefon",
+        "telefono",
+        "telefonia",
+        "handy",
+        "cellulare",
+        "telemovel",
+        "broadband"
+      ],
+      "questions": [
+        {
+          "id": "data",
+          "type": "number",
+          "text": {
+            "ca": "Dades mòbils (GB)",
+            "es": "Datos móviles (GB)",
+            "en": "Mobile data (GB)",
+            "fr": "Data mobile (Go)",
+            "de": "Mobile Daten (GB)",
+            "pt": "Dados móveis (GB)",
+            "it": "Dati mobili (GB)"
+          }
+        },
+        {
+          "id": "speed",
+          "type": "number",
+          "text": {
+            "ca": "Velocitat fibra (Mb)",
+            "es": "Velocidad fibra (Mb)",
+            "en": "Fibre speed (Mb)",
+            "fr": "Débit fibre (Mb)",
+            "de": "Glasfaser-Tempo (Mbit/s)",
+            "pt": "Velocidade fibra (Mb)",
+            "it": "Velocità fibra (Mb)"
+          }
+        },
+        {
+          "id": "bundle",
+          "type": "bool",
+          "text": {
+            "ca": "Pack amb TV o mòbil?",
+            "es": "¿Pack con TV o móvil?",
+            "en": "Bundled with TV or mobile?",
+            "fr": "Pack avec TV ou mobile ?",
+            "de": "Bündel mit TV oder Mobil?",
+            "pt": "Pacote com TV ou móvel?",
+            "it": "In pacchetto con TV o cellulare?"
+          }
+        },
+        {
+          "id": "sub",
+          "type": "choice",
+          "text": {
+            "ca": "Quin tipus és?",
+            "es": "¿De qué tipo es?",
+            "en": "What kind is it?",
+            "fr": "De quel type s'agit-il ?",
+            "de": "Um welche Art handelt es sich?",
+            "pt": "De que tipo é?",
+            "it": "Di che tipo è?"
+          },
+          "options": [
+            "mobile",
+            "fibre",
+            "bundle"
+          ],
+          "labels": {
+            "mobile": {
+              "ca": "Mòbil",
+              "es": "Móvil",
+              "en": "Mobile",
+              "fr": "Mobile",
+              "de": "Mobilfunk",
+              "pt": "Telemóvel",
+              "it": "Cellulare"
+            },
+            "fibre": {
+              "ca": "Fibra",
+              "es": "Fibra",
+              "en": "Fibre",
+              "fr": "Fibre",
+              "de": "Glasfaser/Internet",
+              "pt": "Fibra",
+              "it": "Fibra"
+            },
+            "bundle": {
+              "ca": "Pack (fibra + mòbil)",
+              "es": "Paquete (fibra + móvil)",
+              "en": "Bundle (fibre + mobile)",
+              "fr": "Pack (fibre + mobile)",
+              "de": "Paket (Internet + Mobil)",
+              "pt": "Pacote (fibra + móvel)",
+              "it": "Pacchetto (fibra + mobile)"
+            }
+          }
+        }
+      ],
+      "reference": {
+        "ES": [
+          {
+            "sub": "mobile",
+            "brand": "Movistar",
+            "url": null,
+            "monthlyMin": 20,
+            "monthlyMax": 35,
+            "currency": "EUR",
+            "note": "50GB to unlimited"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Movistar",
+            "url": null,
+            "monthlyMin": 19.9,
+            "monthlyMax": 20.9,
+            "currency": "EUR",
+            "note": "Fibra 300Mb"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Movistar",
+            "url": null,
+            "monthlyMin": 53,
+            "monthlyMax": 55,
+            "currency": "EUR",
+            "note": "miMovistar base 600Mb + mobile"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Orange",
+            "url": null,
+            "monthlyMin": 16,
+            "monthlyMax": 31,
+            "currency": "EUR",
+            "note": "Go Flex to Go Ilimitada"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Orange",
+            "url": null,
+            "monthlyMin": 30,
+            "monthlyMax": 49,
+            "currency": "EUR",
+            "note": "Internet en casa after promo"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Orange",
+            "url": null,
+            "monthlyMin": 50,
+            "monthlyMax": 64,
+            "currency": "EUR",
+            "note": "Fibre+mobile, with TV from 64"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 11,
+            "monthlyMax": 26,
+            "currency": "EUR",
+            "note": "30GB to unlimited 5G"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 20,
+            "monthlyMax": 30,
+            "currency": "EUR",
+            "note": "Fibra 600Mb promo then 30"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 43,
+            "monthlyMax": 62.99,
+            "currency": "EUR",
+            "note": "Fibre+mobile(+TV)"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Digi",
+            "url": null,
+            "monthlyMin": 3,
+            "monthlyMax": 10,
+            "currency": "EUR",
+            "note": "5GB to unlimited"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Digi",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 30,
+            "currency": "EUR",
+            "note": "500Mb own network to 1Gb national"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Digi",
+            "url": null,
+            "monthlyMin": 13,
+            "monthlyMax": 22,
+            "currency": "EUR",
+            "note": "500Mb + mobile"
+          },
+          {
+            "sub": "mobile",
+            "brand": "MásMóvil",
+            "url": null,
+            "monthlyMin": 4.9,
+            "monthlyMax": 13.9,
+            "currency": "EUR",
+            "note": "15GB to 150GB"
+          },
+          {
+            "sub": "fibre",
+            "brand": "MásMóvil",
+            "url": null,
+            "monthlyMin": 24.9,
+            "monthlyMax": 29.9,
+            "currency": "EUR",
+            "note": "Fibra 500Mb promo/final"
+          },
+          {
+            "sub": "bundle",
+            "brand": "MásMóvil",
+            "url": null,
+            "monthlyMin": 34.9,
+            "monthlyMax": 46.9,
+            "currency": "EUR",
+            "note": "Fibre + 2 lines"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Yoigo",
+            "url": null,
+            "monthlyMin": 8,
+            "monthlyMax": 24,
+            "currency": "EUR",
+            "note": "10GB to unlimited"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Yoigo",
+            "url": null,
+            "monthlyMin": 19.9,
+            "monthlyMax": 29.9,
+            "currency": "EUR",
+            "note": "Fibra 600Mb promo/final"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Yoigo",
+            "url": null,
+            "monthlyMin": 49,
+            "monthlyMax": 61,
+            "currency": "EUR",
+            "note": "Fibre + 2 lines promo"
+          },
+          {
+            "sub": "mobile",
+            "brand": "O2",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 20,
+            "currency": "EUR",
+            "note": "15GB to 300GB"
+          },
+          {
+            "sub": "fibre",
+            "brand": "O2",
+            "url": null,
+            "monthlyMin": 23,
+            "monthlyMax": 31,
+            "currency": "EUR",
+            "note": "Solo fibra range"
+          },
+          {
+            "sub": "bundle",
+            "brand": "O2",
+            "url": null,
+            "monthlyMin": 35,
+            "monthlyMax": 50,
+            "currency": "EUR",
+            "note": "Fibre+mobile(+TV)"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Pepephone",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 20,
+            "currency": "EUR",
+            "note": "15GB to 300GB"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Pepephone",
+            "url": null,
+            "monthlyMin": 23,
+            "monthlyMax": 34.6,
+            "currency": "EUR",
+            "note": "300Mb to 1Gb"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Pepephone",
+            "url": null,
+            "monthlyMin": 35,
+            "monthlyMax": 50,
+            "currency": "EUR",
+            "note": "Fibre+mobile(+TV)"
+          }
+        ],
+        "PT": [
+          {
+            "sub": "mobile",
+            "brand": "NOS",
+            "url": null,
+            "monthlyMin": 11.99,
+            "monthlyMax": 16.99,
+            "currency": "EUR",
+            "note": "Gigas 500GB to 200GB postpaid promo"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 10.83,
+            "monthlyMax": 16.25,
+            "currency": "EUR",
+            "note": "Ready 100GB/unlimited, 4-week x13/12"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 29,
+            "monthlyMax": 59,
+            "currency": "EUR",
+            "note": "fibra3 Light to fibra4 Light"
+          },
+          {
+            "sub": "mobile",
+            "brand": "DIGI",
+            "url": null,
+            "monthlyMin": 4,
+            "monthlyMax": 7,
+            "currency": "EUR",
+            "note": "50GB to 200GB, unlimited 6"
+          },
+          {
+            "sub": "fibre",
+            "brand": "DIGI",
+            "url": null,
+            "monthlyMin": 7,
+            "monthlyMax": 10,
+            "currency": "EUR",
+            "note": "500Mbps to 1Gbps"
+          },
+          {
+            "sub": "bundle",
+            "brand": "DIGI",
+            "url": null,
+            "monthlyMin": 11,
+            "monthlyMax": 25,
+            "currency": "EUR",
+            "note": "Fibre+mobile to 1Gbps+TV+mobile"
+          },
+          {
+            "sub": "bundle",
+            "brand": "NOWO",
+            "url": null,
+            "monthlyMin": 27,
+            "monthlyMax": 27,
+            "currency": "EUR",
+            "note": "Fibre+TV+phone+mobile, from"
+          },
+          {
+            "sub": "fibre",
+            "brand": "NOWO",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 15,
+            "currency": "EUR",
+            "note": "Internet only, from"
+          },
+          {
+            "sub": "mobile",
+            "brand": "NOWO",
+            "url": null,
+            "monthlyMin": 4,
+            "monthlyMax": 7,
+            "currency": "EUR",
+            "note": "DIGI mobile plans 50-200GB"
+          },
+          {
+            "sub": "mobile",
+            "brand": "UZO",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 7,
+            "currency": "EUR",
+            "note": "100GB to unlimited"
+          },
+          {
+            "sub": "bundle",
+            "brand": "UZO",
+            "url": null,
+            "monthlyMin": 20,
+            "monthlyMax": 25,
+            "currency": "EUR",
+            "note": "Fibre+mobile, with TV"
+          },
+          {
+            "sub": "mobile",
+            "brand": "WOO",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 7,
+            "currency": "EUR",
+            "note": "100GB to unlimited"
+          },
+          {
+            "sub": "fibre",
+            "brand": "WOO",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 15,
+            "currency": "EUR",
+            "note": "Fibre up to 1Gbps"
+          },
+          {
+            "sub": "bundle",
+            "brand": "WOO",
+            "url": null,
+            "monthlyMin": 20,
+            "monthlyMax": 22,
+            "currency": "EUR",
+            "note": "Fibre+mobile, from with TV"
+          }
+        ],
+        "FR": [
+          {
+            "sub": "mobile",
+            "brand": "Orange",
+            "url": null,
+            "monthlyMin": 8.99,
+            "monthlyMax": 20.99,
+            "currency": "EUR",
+            "note": "2h 100Mo 8.99 to 5G+ 130Go 20.99, no commitment"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Orange",
+            "url": null,
+            "monthlyMin": 24.99,
+            "monthlyMax": 42.99,
+            "currency": "EUR",
+            "note": "Livebox Lite 24.99; Classic 29.99 then 42.99"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Orange",
+            "url": null,
+            "monthlyMin": 46.98,
+            "monthlyMax": 46.98,
+            "currency": "EUR",
+            "note": "Livebox Lite Fibre + 130Go 5G+ promo"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Sosh",
+            "url": null,
+            "monthlyMin": 1.99,
+            "monthlyMax": 20.99,
+            "currency": "EUR",
+            "note": "1 Go to 300 Go 5G, no commitment"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Sosh",
+            "url": null,
+            "monthlyMin": 24.99,
+            "monthlyMax": 28.99,
+            "currency": "EUR",
+            "note": "La Boîte Sosh 24.99; Boost Fibre 28.99"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Sosh",
+            "url": null,
+            "monthlyMin": 34.98,
+            "monthlyMax": 40.98,
+            "currency": "EUR",
+            "note": "Duo fibre + mobile packs"
+          },
+          {
+            "sub": "fibre",
+            "brand": "SFR",
+            "url": null,
+            "monthlyMin": 27.99,
+            "monthlyMax": 45.99,
+            "currency": "EUR",
+            "note": "Fibre Starter 27.99 to Premium 45.99"
+          },
+          {
+            "sub": "mobile",
+            "brand": "SFR",
+            "url": null,
+            "monthlyMin": 17.99,
+            "monthlyMax": 19.99,
+            "currency": "EUR",
+            "note": "Sans engagement 20-200 Go from ~17.99-19.99"
+          },
+          {
+            "sub": "fibre",
+            "brand": "RED by SFR",
+            "url": null,
+            "monthlyMin": 23.99,
+            "monthlyMax": 25.99,
+            "currency": "EUR",
+            "note": "Box Fibre 23.99; Box 10 24.99; Box 5G 25.99"
+          },
+          {
+            "sub": "mobile",
+            "brand": "RED by SFR",
+            "url": null,
+            "monthlyMin": 2,
+            "monthlyMax": 16,
+            "currency": "EUR",
+            "note": "1 Go ~2 to 350 Go 5G ~16"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Free Mobile",
+            "url": null,
+            "monthlyMin": 2,
+            "monthlyMax": 19.99,
+            "currency": "EUR",
+            "note": "Forfait 2 EUR to Free 5G+ 19.99"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Freebox",
+            "url": null,
+            "monthlyMin": 24.99,
+            "monthlyMax": 49.99,
+            "currency": "EUR",
+            "note": "First-year price range by Freebox model"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Bouygues Telecom",
+            "url": null,
+            "monthlyMin": 17.99,
+            "monthlyMax": 17.99,
+            "currency": "EUR",
+            "note": "B&YOU 170 GB 5G from 17.99"
+          }
+        ],
+        "DE": [
+          {
+            "sub": "mobile",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 5.41,
+            "monthlyMax": 29.95,
+            "currency": "EUR",
+            "note": "CallYa prepaid 4.99/4wk; GigaMobil list from 29.95"
+          },
+          {
+            "sub": "mobile",
+            "brand": "O2",
+            "url": null,
+            "monthlyMin": 10.82,
+            "monthlyMax": 29.99,
+            "currency": "EUR",
+            "note": "Prepaid S 9.99/4wk to Mobile M promo"
+          },
+          {
+            "sub": "fibre",
+            "brand": "O2",
+            "url": null,
+            "monthlyMin": 19.99,
+            "monthlyMax": 44.99,
+            "currency": "EUR",
+            "note": "Home S promo 19.99; regular 34.99-44.99"
+          },
+          {
+            "sub": "fibre",
+            "brand": "1&1",
+            "url": null,
+            "monthlyMin": 37.99,
+            "monthlyMax": 49.99,
+            "currency": "EUR",
+            "note": "DSL 16 to Glasfaser 300 list prices"
+          },
+          {
+            "sub": "mobile",
+            "brand": "congstar",
+            "url": null,
+            "monthlyMin": 5.42,
+            "monthlyMax": 30,
+            "currency": "EUR",
+            "note": "Prepaid XS 5/4wk to Allnet L 30"
+          },
+          {
+            "sub": "fibre",
+            "brand": "congstar",
+            "url": null,
+            "monthlyMin": 35,
+            "monthlyMax": 38,
+            "currency": "EUR",
+            "note": "Glasfaser from 35, DSL 100 from 38"
+          },
+          {
+            "sub": "mobile",
+            "brand": "ALDI TALK",
+            "url": null,
+            "monthlyMin": 3.24,
+            "monthlyMax": 21.65,
+            "currency": "EUR",
+            "note": "mini 2.99/4wk to Unlimited L 19.99/4wk"
+          },
+          {
+            "sub": "mobile",
+            "brand": "freenet",
+            "url": null,
+            "monthlyMin": 14.99,
+            "monthlyMax": 14.99,
+            "currency": "EUR",
+            "note": "Family & Friends extra line from 14.99"
+          },
+          {
+            "sub": "fibre",
+            "brand": "freenet",
+            "url": null,
+            "monthlyMin": 29.99,
+            "monthlyMax": 39.99,
+            "currency": "EUR",
+            "note": "DSL/5G/LTE home internet"
+          },
+          {
+            "sub": "fibre",
+            "brand": "PYUR",
+            "url": null,
+            "monthlyMin": 39.99,
+            "monthlyMax": 49.99,
+            "currency": "EUR",
+            "note": "250-1000 Mbit/s after promo"
+          },
+          {
+            "sub": "bundle",
+            "brand": "PYUR",
+            "url": null,
+            "monthlyMin": 49.99,
+            "monthlyMax": 59.99,
+            "currency": "EUR",
+            "note": "Internet+phone+TV after promo"
+          }
+        ],
+        "IT": [
+          {
+            "sub": "mobile",
+            "brand": "TIM",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "5G plans from 4.99 to 9.99"
+          },
+          {
+            "sub": "fibre",
+            "brand": "TIM",
+            "url": null,
+            "monthlyMin": 24.9,
+            "monthlyMax": 27.9,
+            "currency": "EUR",
+            "note": "Fibre 24.90, 27.90 with TIMVISION"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 9.95,
+            "monthlyMax": 9.95,
+            "currency": "EUR",
+            "note": "Unlimited 5G convergent promo from 9.95"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 21.9,
+            "monthlyMax": 29.95,
+            "currency": "EUR",
+            "note": "FWA 21.90 to fibre promo 29.95"
+          },
+          {
+            "sub": "mobile",
+            "brand": "WindTre",
+            "url": null,
+            "monthlyMin": 6.99,
+            "monthlyMax": 12.99,
+            "currency": "EUR",
+            "note": "All Inclusive 200-250 GB plans"
+          },
+          {
+            "sub": "fibre",
+            "brand": "WindTre",
+            "url": null,
+            "monthlyMin": 36.49,
+            "monthlyMax": 36.49,
+            "currency": "EUR",
+            "note": "Fibre with Prime/Netflix from 36.49"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Iliad",
+            "url": null,
+            "monthlyMin": 7.99,
+            "monthlyMax": 12.99,
+            "currency": "EUR",
+            "note": "GIGA 150 to TOP 30 MONDO"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Fastweb",
+            "url": null,
+            "monthlyMin": 9.95,
+            "monthlyMax": 19.95,
+            "currency": "EUR",
+            "note": "Mobile Start to Ultra"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Fastweb",
+            "url": null,
+            "monthlyMin": 25.95,
+            "monthlyMax": 33.95,
+            "currency": "EUR",
+            "note": "FWA Light to Casa Ultra"
+          },
+          {
+            "sub": "mobile",
+            "brand": "ho. Mobile",
+            "url": null,
+            "monthlyMin": 6,
+            "monthlyMax": 12,
+            "currency": "EUR",
+            "note": "100-250 GB 5G, portability prices"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Very Mobile",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 13.99,
+            "currency": "EUR",
+            "note": "Prepaid 20-440 GB plans"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Kena Mobile",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "Prepaid 200-350 GB plans"
+          }
+        ],
+        "GB": [
+          {
+            "sub": "fibre",
+            "brand": "BT",
+            "url": null,
+            "monthlyMin": 25.99,
+            "monthlyMax": 31.99,
+            "currency": "GBP",
+            "note": "Full Fibre 2 to 500, 24m, pre-rise"
+          },
+          {
+            "sub": "bundle",
+            "brand": "BT",
+            "url": null,
+            "monthlyMin": 42.99,
+            "monthlyMax": 42.99,
+            "currency": "GBP",
+            "note": "Entertainment TV with fibre from"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Sky",
+            "url": null,
+            "monthlyMin": 24,
+            "monthlyMax": 26,
+            "currency": "GBP",
+            "note": "Superfast to Full Fibre 500, 24m"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Sky",
+            "url": null,
+            "monthlyMin": 8,
+            "monthlyMax": 23,
+            "currency": "GBP",
+            "note": "SIM only 10GB to unlimited"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Sky",
+            "url": null,
+            "monthlyMin": 35,
+            "monthlyMax": 42,
+            "currency": "GBP",
+            "note": "Essential/Ultimate TV plus fibre"
+          },
+          {
+            "sub": "fibre",
+            "brand": "Virgin Media",
+            "url": null,
+            "monthlyMin": 23.99,
+            "monthlyMax": 29.99,
+            "currency": "GBP",
+            "note": "M125 to Gig1, 24m promo"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Virgin Media",
+            "url": null,
+            "monthlyMin": 28.99,
+            "monthlyMax": 34.99,
+            "currency": "GBP",
+            "note": "Broadband + Flex TV / TV bundle from"
+          },
+          {
+            "sub": "mobile",
+            "brand": "EE",
+            "url": null,
+            "monthlyMin": 13,
+            "monthlyMax": 26,
+            "currency": "GBP",
+            "note": "SIM only 50GB to Unlimited Essentials Max"
+          },
+          {
+            "sub": "fibre",
+            "brand": "EE",
+            "url": null,
+            "monthlyMin": 25.99,
+            "monthlyMax": 30.99,
+            "currency": "GBP",
+            "note": "Fibre 67 to Full Fibre 500, 24m"
+          },
+          {
+            "sub": "bundle",
+            "brand": "EE",
+            "url": null,
+            "monthlyMin": 43.99,
+            "monthlyMax": 43.99,
+            "currency": "GBP",
+            "note": "Entertainment + Full Fibre 100 from"
+          },
+          {
+            "sub": "mobile",
+            "brand": "O2",
+            "url": null,
+            "monthlyMin": 19.99,
+            "monthlyMax": 29.99,
+            "currency": "GBP",
+            "note": "SIM only Plus 100GB to Ultimate unlimited"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 7,
+            "monthlyMax": 8,
+            "currency": "GBP",
+            "note": "SIM only entry plans from"
+          },
+          {
+            "sub": "bundle",
+            "brand": "Vodafone",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 17,
+            "currency": "GBP",
+            "note": "Vodafone TV add-on, 24m"
+          },
+          {
+            "sub": "mobile",
+            "brand": "Three",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 20,
+            "currency": "GBP",
+            "note": "SIM Lite 30GB to Value unlimited"
+          },
+          {
+            "sub": "fibre",
+            "brand": "TalkTalk",
+            "url": null,
+            "monthlyMin": 22,
+            "monthlyMax": 31,
+            "currency": "GBP",
+            "note": "Full Fibre 65 to 900, 24m"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tv",
+      "match": [
+        "streaming",
+        "tv",
+        "music"
+      ],
+      "questions": [
+        {
+          "id": "screens",
+          "type": "number",
+          "text": {
+            "ca": "Pantalles simultànies",
+            "es": "Pantallas simultáneas",
+            "en": "Simultaneous screens",
+            "fr": "Écrans simultanés",
+            "de": "Gleichzeitige Streams",
+            "pt": "Ecrãs em simultâneo",
+            "it": "Schermi simultanei"
+          }
+        },
+        {
+          "id": "ads",
+          "type": "bool",
+          "text": {
+            "ca": "Amb publicitat?",
+            "es": "¿Con publicidad?",
+            "en": "With ads?",
+            "fr": "Avec publicité ?",
+            "de": "Mit Werbung?",
+            "pt": "Com anúncios?",
+            "it": "Con pubblicità?"
+          }
+        },
+        {
+          "id": "sub",
+          "type": "choice",
+          "text": {
+            "ca": "Quin tipus és?",
+            "es": "¿De qué tipo es?",
+            "en": "What kind is it?",
+            "fr": "De quel type s'agit-il ?",
+            "de": "Um welche Art handelt es sich?",
+            "pt": "De que tipo é?",
+            "it": "Di che tipo è?"
+          },
+          "options": [
+            "video",
+            "music"
+          ],
+          "labels": {
+            "video": {
+              "ca": "Vídeo / TV",
+              "es": "Vídeo / TV",
+              "en": "Video / TV",
+              "fr": "Vidéo / TV",
+              "de": "Video / TV",
+              "pt": "Vídeo / TV",
+              "it": "Video / TV"
+            },
+            "music": {
+              "ca": "Música",
+              "es": "Música",
+              "en": "Music",
+              "fr": "Musique",
+              "de": "Musik",
+              "pt": "Música",
+              "it": "Musica"
+            }
+          }
+        }
+      ],
+      "reference": {
+        "ES": [
+          {
+            "sub": "video",
+            "brand": "Movistar Plus+",
+            "url": null,
+            "monthlyMin": 14,
+            "monthlyMax": 14,
+            "currency": "EUR",
+            "note": "OTT Movistar Plus+"
+          },
+          {
+            "sub": "video",
+            "brand": "Digi",
+            "url": null,
+            "monthlyMin": 7,
+            "monthlyMax": 7,
+            "currency": "EUR",
+            "note": "TV add-on to fibre"
+          },
+          {
+            "sub": "video",
+            "brand": "DAZN",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 19.99,
+            "currency": "EUR",
+            "note": "GO annual-monthly to Futbol/Motor"
+          },
+          {
+            "sub": "video",
+            "brand": "SkyShowtime",
+            "url": null,
+            "monthlyMin": 5.99,
+            "monthlyMax": 13.99,
+            "currency": "EUR",
+            "note": "Estandar con anuncios to Premium"
+          },
+          {
+            "sub": "video",
+            "brand": "atresplayer",
+            "url": null,
+            "monthlyMin": 5.99,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "Premium con anuncios to Familiar"
+          },
+          {
+            "sub": "video",
+            "brand": "Mediaset Infinity+",
+            "url": null,
+            "monthlyMin": 5.99,
+            "monthlyMax": 5.99,
+            "currency": "EUR",
+            "note": "Infinity+ from"
+          },
+          {
+            "sub": "video",
+            "brand": "Filmin",
+            "url": null,
+            "monthlyMin": 8.25,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "Annual 99 to monthly"
+          },
+          {
+            "sub": "video",
+            "brand": "FlixOlé",
+            "url": null,
+            "monthlyMin": 4.17,
+            "monthlyMax": 4.99,
+            "currency": "EUR",
+            "note": "Annual 49.99 to monthly"
+          }
+        ],
+        "PT": [
+          {
+            "sub": "video",
+            "brand": "Sport TV",
+            "url": null,
+            "monthlyMin": 25.99,
+            "monthlyMax": 34.99,
+            "currency": "EUR",
+            "note": "Via operators, Base to Total multiscreen"
+          },
+          {
+            "sub": "video",
+            "brand": "DAZN",
+            "url": null,
+            "monthlyMin": 19.99,
+            "monthlyMax": 30.99,
+            "currency": "EUR",
+            "note": "Base annual-instalment to Total monthly"
+          },
+          {
+            "sub": "video",
+            "brand": "SkyShowtime",
+            "url": null,
+            "monthlyMin": 6.99,
+            "monthlyMax": 12.99,
+            "currency": "EUR",
+            "note": "Standard with ads to Premium"
+          },
+          {
+            "sub": "video",
+            "brand": "OPTO SIC",
+            "url": null,
+            "monthlyMin": 5.83,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "Premium annual/12 to monthly"
+          },
+          {
+            "sub": "video",
+            "brand": "Filmin",
+            "url": null,
+            "monthlyMin": 4.58,
+            "monthlyMax": 6.95,
+            "currency": "EUR",
+            "note": "Annual/12 to monthly"
+          }
+        ],
+        "FR": [
+          {
+            "sub": "video",
+            "brand": "Canal+",
+            "url": null,
+            "monthlyMin": 19.99,
+            "monthlyMax": 39.99,
+            "currency": "EUR",
+            "note": "Base 19.99-34.99; Ciné Séries up to ~39.99"
+          },
+          {
+            "sub": "video",
+            "brand": "Ligue 1+",
+            "url": null,
+            "monthlyMin": 11.99,
+            "monthlyMax": 24.99,
+            "currency": "EUR",
+            "note": "Under-26 11.99; 12m 19.99; monthly 24.99"
+          },
+          {
+            "sub": "video",
+            "brand": "beIN SPORTS",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 15,
+            "currency": "EUR",
+            "note": "beIN SPORTS CONNECT, no commitment"
+          },
+          {
+            "sub": "video",
+            "brand": "DAZN",
+            "url": null,
+            "monthlyMin": 10.99,
+            "monthlyMax": 15.99,
+            "currency": "EUR",
+            "note": "Without Ligue 1+: 12m 10.99; flexible 15.99"
+          },
+          {
+            "sub": "video",
+            "brand": "Molotov",
+            "url": null,
+            "monthlyMin": 6.99,
+            "monthlyMax": 10.99,
+            "currency": "EUR",
+            "note": "Extra 6.99; Extended 10.99"
+          }
+        ],
+        "DE": [
+          {
+            "sub": "video",
+            "brand": "Sky",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 35,
+            "currency": "EUR",
+            "note": "Sky TV 10 to Sport 35 (first 12 months)"
+          },
+          {
+            "sub": "video",
+            "brand": "WOW",
+            "url": null,
+            "monthlyMin": 9.98,
+            "monthlyMax": 44.99,
+            "currency": "EUR",
+            "note": "Filme&Serien 9.98 to Live-Sport 44.99 monthly"
+          },
+          {
+            "sub": "video",
+            "brand": "RTL+",
+            "url": null,
+            "monthlyMin": 5.99,
+            "monthlyMax": 14.99,
+            "currency": "EUR",
+            "note": "Basic 5.99 to Max 14.99"
+          },
+          {
+            "sub": "video",
+            "brand": "Joyn",
+            "url": null,
+            "monthlyMin": 6.99,
+            "monthlyMax": 8.99,
+            "currency": "EUR",
+            "note": "Joyn+ 8.99 monthly, 6.99 annual"
+          },
+          {
+            "sub": "video",
+            "brand": "DAZN",
+            "url": null,
+            "monthlyMin": 9.99,
+            "monthlyMax": 44.99,
+            "currency": "EUR",
+            "note": "Mobile 9.99 to Unlimited 44.99 flexible"
+          },
+          {
+            "sub": "video",
+            "brand": "MagentaTV",
+            "url": null,
+            "monthlyMin": 11,
+            "monthlyMax": 30,
+            "currency": "EUR",
+            "note": "Flex/Smart 11 to MegaStream 30"
+          },
+          {
+            "sub": "video",
+            "brand": "waipu.tv",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 14.99,
+            "currency": "EUR",
+            "note": "Start 4.99 to Perfect Plus 14.99"
+          },
+          {
+            "sub": "video",
+            "brand": "Zattoo",
+            "url": null,
+            "monthlyMin": 6.99,
+            "monthlyMax": 13.99,
+            "currency": "EUR",
+            "note": "Smart HD to Ultimate monthly"
+          }
+        ],
+        "IT": [
+          {
+            "sub": "video",
+            "brand": "Sky Italia",
+            "url": null,
+            "monthlyMin": 16.99,
+            "monthlyMax": 31.99,
+            "currency": "EUR",
+            "note": "Sky TV+Netflix, promo to list price"
+          },
+          {
+            "sub": "video",
+            "brand": "NOW",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 11.99,
+            "currency": "EUR",
+            "note": "Pass Entertainment / Cinema, 12m to monthly"
+          },
+          {
+            "sub": "video",
+            "brand": "DAZN",
+            "url": null,
+            "monthlyMin": 11.99,
+            "monthlyMax": 19.99,
+            "currency": "EUR",
+            "note": "Sports annual-in-12 to Goal monthly"
+          },
+          {
+            "sub": "video",
+            "brand": "TIMVISION",
+            "url": null,
+            "monthlyMin": 7.99,
+            "monthlyMax": 18.99,
+            "currency": "EUR",
+            "note": "Basic Play to TIMVISION M standard"
+          },
+          {
+            "sub": "video",
+            "brand": "Mediaset Infinity",
+            "url": null,
+            "monthlyMin": 3.99,
+            "monthlyMax": 7.99,
+            "currency": "EUR",
+            "note": "GOLD Experience to Infinity+"
+          }
+        ],
+        "GB": [
+          {
+            "sub": "video",
+            "brand": "TV Licensing",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 15,
+            "currency": "GBP",
+            "note": "GBP180/yr colour licence"
+          },
+          {
+            "sub": "video",
+            "brand": "Sky",
+            "url": null,
+            "monthlyMin": 15,
+            "monthlyMax": 25,
+            "currency": "GBP",
+            "note": "Essential TV 15, Ultimate TV 25 (24m)"
+          },
+          {
+            "sub": "video",
+            "brand": "NOW",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 9.99,
+            "currency": "GBP",
+            "note": "Entertainment/Cinema, Saver to flexible"
+          },
+          {
+            "sub": "video",
+            "brand": "TNT Sports",
+            "url": null,
+            "monthlyMin": 25.99,
+            "monthlyMax": 30.99,
+            "currency": "GBP",
+            "note": "Annual to flexible monthly via HBO Max"
+          },
+          {
+            "sub": "video",
+            "brand": "DAZN",
+            "url": null,
+            "monthlyMin": 15.99,
+            "monthlyMax": 25.99,
+            "currency": "GBP",
+            "note": "Annual contract to Monthly Flex"
+          },
+          {
+            "sub": "video",
+            "brand": "ITVX",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 5.99,
+            "currency": "GBP",
+            "note": "Premium annual to monthly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym",
+      "match": [
+        "sport",
+        "gym",
+        "gimnas",
+        "gimnasio",
+        "fitness",
+        "palestra",
+        "ginasio",
+        "fitnessstudio"
+      ],
+      "questions": [
+        {
+          "id": "access",
+          "type": "choice",
+          "text": {
+            "ca": "Accés",
+            "es": "Acceso",
+            "en": "Access",
+            "fr": "Accès",
+            "de": "Zugang",
+            "pt": "Acesso",
+            "it": "Accesso"
+          },
+          "options": [
+            "off-peak",
+            "full",
+            "multi-club"
+          ]
+        },
+        {
+          "id": "enrolment",
+          "type": "number",
+          "text": {
+            "ca": "Matrícula (€)",
+            "es": "Matrícula (€)",
+            "en": "Enrolment fee (€)",
+            "fr": "Frais d'inscription (€)",
+            "de": "Aufnahmegebühr (€)",
+            "pt": "Inscrição (€)",
+            "it": "Quota di iscrizione (€)"
+          }
+        },
+        {
+          "id": "sub",
+          "type": "choice",
+          "text": {
+            "ca": "Quin tipus és?",
+            "es": "¿De qué tipo es?",
+            "en": "What kind is it?",
+            "fr": "De quel type s'agit-il ?",
+            "de": "Um welche Art handelt es sich?",
+            "pt": "De que tipo é?",
+            "it": "Di che tipo è?"
+          },
+          "options": [
+            "gym"
+          ],
+          "labels": {
+            "gym": {
+              "ca": "Gimnàs",
+              "es": "Gimnasio",
+              "en": "Gym",
+              "fr": "Salle de sport",
+              "de": "Fitnessstudio",
+              "pt": "Ginásio",
+              "it": "Palestra"
+            }
+          }
+        }
+      ],
+      "reference": {
+        "ES": [
+          {
+            "sub": "gym",
+            "brand": "Basic-Fit",
+            "url": null,
+            "monthlyMin": 27.07,
+            "monthlyMax": 32.49,
+            "currency": "EUR",
+            "note": "Comfort 24.99, Premium 29.99 per 4 wks"
+          },
+          {
+            "sub": "gym",
+            "brand": "VivaGym",
+            "url": null,
+            "monthlyMin": 30.9,
+            "monthlyMax": 37.9,
+            "currency": "EUR",
+            "note": "ONE/FLEX/PRIME plans"
+          },
+          {
+            "sub": "gym",
+            "brand": "Synergym",
+            "url": null,
+            "monthlyMin": 19.99,
+            "monthlyMax": 39.99,
+            "currency": "EUR",
+            "note": "Varies by club"
+          },
+          {
+            "sub": "gym",
+            "brand": "GOfit",
+            "url": null,
+            "monthlyMin": 41,
+            "monthlyMax": 52,
+            "currency": "EUR",
+            "note": "Individual membership"
+          },
+          {
+            "sub": "gym",
+            "brand": "Anytime Fitness",
+            "url": null,
+            "monthlyMin": 34.9,
+            "monthlyMax": 54.9,
+            "currency": "EUR",
+            "note": "Varies by franchise"
+          },
+          {
+            "sub": "gym",
+            "brand": "Altafit",
+            "url": null,
+            "monthlyMin": 29,
+            "monthlyMax": 38,
+            "currency": "EUR",
+            "note": "Monthly plan range"
+          },
+          {
+            "sub": "gym",
+            "brand": "Clubs DiR",
+            "url": null,
+            "monthlyMin": 45,
+            "monthlyMax": 45,
+            "currency": "EUR",
+            "note": "Base single-club fee from"
+          }
+        ],
+        "PT": [
+          {
+            "sub": "gym",
+            "brand": "VivaGym",
+            "url": null,
+            "monthlyMin": 19.9,
+            "monthlyMax": 28.9,
+            "currency": "EUR",
+            "note": "Monthly fee from, varies by club"
+          },
+          {
+            "sub": "gym",
+            "brand": "Fitness UP",
+            "url": null,
+            "monthlyMin": 16.9,
+            "monthlyMax": 38.13,
+            "currency": "EUR",
+            "note": "Off-Peak to Total, weekly x52/12"
+          },
+          {
+            "sub": "gym",
+            "brand": "Element Gyms",
+            "url": null,
+            "monthlyMin": 12.96,
+            "monthlyMax": 25.96,
+            "currency": "EUR",
+            "note": "Basic Op to Classic, weekly x52/12"
+          },
+          {
+            "sub": "gym",
+            "brand": "Solinca",
+            "url": null,
+            "monthlyMin": 32.5,
+            "monthlyMax": 62.79,
+            "currency": "EUR",
+            "note": "Off-peak to peak, weekly x52/12"
+          },
+          {
+            "sub": "gym",
+            "brand": "Holmes Place",
+            "url": null,
+            "monthlyMin": 97,
+            "monthlyMax": 116,
+            "currency": "EUR",
+            "note": "Base club fee up to Silver add-on"
+          },
+          {
+            "sub": "gym",
+            "brand": "Lemonfit",
+            "url": null,
+            "monthlyMin": 34.9,
+            "monthlyMax": 70,
+            "currency": "EUR",
+            "note": "Standard to premium clubs"
+          }
+        ],
+        "FR": [
+          {
+            "sub": "gym",
+            "brand": "Basic-Fit",
+            "url": null,
+            "monthlyMin": 27.07,
+            "monthlyMax": 37.91,
+            "currency": "EUR",
+            "note": "Comfort 24.99 to Ultimate 34.99 per 4 weeks"
+          },
+          {
+            "sub": "gym",
+            "brand": "Fitness Park",
+            "url": null,
+            "monthlyMin": 32.5,
+            "monthlyMax": 48.75,
+            "currency": "EUR",
+            "note": "Classic 30 to Access+ 45 per 4 weeks, with commitment"
+          },
+          {
+            "sub": "gym",
+            "brand": "L'Orange bleue",
+            "url": null,
+            "monthlyMin": 29.9,
+            "monthlyMax": 39.9,
+            "currency": "EUR",
+            "note": "Enjoy 29.90 (25m); Free 34.90; Flex 39.90"
+          },
+          {
+            "sub": "gym",
+            "brand": "Keepcool",
+            "url": null,
+            "monthlyMin": 32.49,
+            "monthlyMax": 37.91,
+            "currency": "EUR",
+            "note": "Access 29.99 / Prime 34.99 per 4 weeks"
+          },
+          {
+            "sub": "gym",
+            "brand": "ON AIR Fitness",
+            "url": null,
+            "monthlyMin": 34.62,
+            "monthlyMax": 47.62,
+            "currency": "EUR",
+            "note": "Essential 31.96 to Ultra 43.96 per 4 weeks"
+          }
+        ],
+        "DE": [
+          {
+            "sub": "gym",
+            "brand": "McFIT",
+            "url": null,
+            "monthlyMin": 24.9,
+            "monthlyMax": 49.9,
+            "currency": "EUR",
+            "note": "24m Standard 24.90 to Flex 49.90"
+          },
+          {
+            "sub": "gym",
+            "brand": "clever fit",
+            "url": null,
+            "monthlyMin": 31,
+            "monthlyMax": 55,
+            "currency": "EUR",
+            "note": "Standard 31-40 to flex 49-55 (varies by studio)"
+          },
+          {
+            "sub": "gym",
+            "brand": "FitX",
+            "url": null,
+            "monthlyMin": 29,
+            "monthlyMax": 29,
+            "currency": "EUR",
+            "note": "Single plan, no minimum term; 29 joining fee"
+          },
+          {
+            "sub": "gym",
+            "brand": "Urban Sports Club",
+            "url": null,
+            "monthlyMin": 34,
+            "monthlyMax": 75,
+            "currency": "EUR",
+            "note": "Essential 34-45, Classic 59-75"
+          },
+          {
+            "sub": "gym",
+            "brand": "Fitness First",
+            "url": null,
+            "monthlyMin": 25.57,
+            "monthlyMax": 73.23,
+            "currency": "EUR",
+            "note": "RED weekly 5.90-16.90 converted"
+          },
+          {
+            "sub": "gym",
+            "brand": "John Reed",
+            "url": null,
+            "monthlyMin": 30,
+            "monthlyMax": 60,
+            "currency": "EUR",
+            "note": "Post-promo monthly fee by cluster 1-3"
+          }
+        ],
+        "IT": [
+          {
+            "sub": "gym",
+            "brand": "McFIT",
+            "url": null,
+            "monthlyMin": 34.9,
+            "monthlyMax": 49.9,
+            "currency": "EUR",
+            "note": "Standard 12m to Flex"
+          },
+          {
+            "sub": "gym",
+            "brand": "Virgin Active",
+            "url": null,
+            "monthlyMin": 80,
+            "monthlyMax": 180,
+            "currency": "EUR",
+            "note": "Life to Collection clubs, market ranges"
+          },
+          {
+            "sub": "gym",
+            "brand": "Virgin Active",
+            "url": null,
+            "monthlyMin": 12.42,
+            "monthlyMax": 14.9,
+            "currency": "EUR",
+            "note": "Revolution online, 149/yr or monthly"
+          },
+          {
+            "sub": "gym",
+            "brand": "Anytime Fitness",
+            "url": null,
+            "monthlyMin": 45,
+            "monthlyMax": 65,
+            "currency": "EUR",
+            "note": "Typical franchise monthly range"
+          }
+        ],
+        "GB": [
+          {
+            "sub": "gym",
+            "brand": "PureGym",
+            "url": null,
+            "monthlyMin": 17.99,
+            "monthlyMax": 24.99,
+            "currency": "GBP",
+            "note": "Off-Peak to Core outside London"
+          },
+          {
+            "sub": "gym",
+            "brand": "The Gym Group",
+            "url": null,
+            "monthlyMin": 15.99,
+            "monthlyMax": 24.99,
+            "currency": "GBP",
+            "note": "Off-Peak, Standard, Ultimate"
+          },
+          {
+            "sub": "gym",
+            "brand": "Nuffield Health",
+            "url": null,
+            "monthlyMin": 50,
+            "monthlyMax": 85,
+            "currency": "GBP",
+            "note": "Anytime, regional to Greater London"
+          },
+          {
+            "sub": "gym",
+            "brand": "Anytime Fitness",
+            "url": null,
+            "monthlyMin": 37,
+            "monthlyMax": 62,
+            "currency": "GBP",
+            "note": "Outside London to London, 12m DD"
+          },
+          {
+            "sub": "gym",
+            "brand": "Virgin Active",
+            "url": null,
+            "monthlyMin": 100,
+            "monthlyMax": 160,
+            "currency": "GBP",
+            "note": "12-month rate, Tier 5 to Tier 3"
+          },
+          {
+            "sub": "gym",
+            "brand": "Better",
+            "url": null,
+            "monthlyMin": 35,
+            "monthlyMax": 70,
+            "currency": "GBP",
+            "note": "Adult memberships, varies by centre"
+          },
+          {
+            "sub": "gym",
+            "brand": "Bannatyne",
+            "url": null,
+            "monthlyMin": 43,
+            "monthlyMax": 80,
+            "currency": "GBP",
+            "note": "12-month direct debit, by club tier"
+          }
+        ]
+      }
+    },
+    {
+      "id": "news",
+      "match": [
+        "news",
+        "other",
+        "diari",
+        "diario",
+        "periodico",
+        "journal",
+        "zeitung",
+        "giornale",
+        "jornal",
+        "newspaper",
+        "revista"
+      ],
+      "questions": [
+        {
+          "id": "digital",
+          "type": "choice",
+          "text": {
+            "ca": "Digital o paper+digital?",
+            "es": "¿Digital o papel+digital?",
+            "en": "Digital or print+digital?",
+            "fr": "Numérique ou papier+numérique ?",
+            "de": "Digital oder Print+Digital?",
+            "pt": "Digital ou papel+digital?",
+            "it": "Digitale o carta+digitale?"
+          },
+          "options": [
+            "digital",
+            "print+digital"
+          ]
+        },
+        {
+          "id": "sub",
+          "type": "choice",
+          "text": {
+            "ca": "Quin tipus és?",
+            "es": "¿De qué tipo es?",
+            "en": "What kind is it?",
+            "fr": "De quel type s'agit-il ?",
+            "de": "Um welche Art handelt es sich?",
+            "pt": "De que tipo é?",
+            "it": "Di che tipo è?"
+          },
+          "options": [
+            "news"
+          ],
+          "labels": {
+            "news": {
+              "ca": "Premsa",
+              "es": "Prensa",
+              "en": "News",
+              "fr": "Presse",
+              "de": "Nachrichten",
+              "pt": "Imprensa",
+              "it": "Notizie"
+            }
+          }
+        }
+      ],
+      "reference": {
+        "ES": [
+          {
+            "sub": "news",
+            "brand": "EL PAÍS",
+            "url": null,
+            "monthlyMin": 12.9,
+            "monthlyMax": 15.9,
+            "currency": "EUR",
+            "note": "Basica to Premium"
+          },
+          {
+            "sub": "news",
+            "brand": "El Mundo",
+            "url": null,
+            "monthlyMin": 7.99,
+            "monthlyMax": 8.99,
+            "currency": "EUR",
+            "note": "Premium/Orbyt monthly"
+          },
+          {
+            "sub": "news",
+            "brand": "La Vanguardia",
+            "url": null,
+            "monthlyMin": 7.99,
+            "monthlyMax": 9.9,
+            "currency": "EUR",
+            "note": "Digital standard"
+          },
+          {
+            "sub": "news",
+            "brand": "El Confidencial",
+            "url": null,
+            "monthlyMin": 7.42,
+            "monthlyMax": 11.99,
+            "currency": "EUR",
+            "note": "Annual 89 to monthly"
+          },
+          {
+            "sub": "news",
+            "brand": "elDiario.es",
+            "url": null,
+            "monthlyMin": 8.33,
+            "monthlyMax": 10,
+            "currency": "EUR",
+            "note": "Annual 100 to monthly 10"
+          },
+          {
+            "sub": "news",
+            "brand": "Expansión",
+            "url": null,
+            "monthlyMin": 10.75,
+            "monthlyMax": 14.99,
+            "currency": "EUR",
+            "note": "Annual 129 to monthly 14.99"
+          },
+          {
+            "sub": "news",
+            "brand": "ARA",
+            "url": null,
+            "monthlyMin": 5.99,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "Digital Basica to Completa"
+          }
+        ],
+        "PT": [
+          {
+            "sub": "news",
+            "brand": "Publico",
+            "url": null,
+            "monthlyMin": 6,
+            "monthlyMax": 9.16,
+            "currency": "EUR",
+            "note": "Anual Digital to Digital Plus renewal"
+          },
+          {
+            "sub": "news",
+            "brand": "Expresso",
+            "url": null,
+            "monthlyMin": 6.5,
+            "monthlyMax": 8.33,
+            "currency": "EUR",
+            "note": "Digital 1 year, 78-99.99 EUR/yr"
+          },
+          {
+            "sub": "news",
+            "brand": "Observador",
+            "url": null,
+            "monthlyMin": 2.99,
+            "monthlyMax": 7.99,
+            "currency": "EUR",
+            "note": "Low Cost promo to Standard regular"
+          },
+          {
+            "sub": "news",
+            "brand": "Correio da Manha",
+            "url": null,
+            "monthlyMin": 5.83,
+            "monthlyMax": 6.99,
+            "currency": "EUR",
+            "note": "CM+ annual regular/12 to monthly"
+          },
+          {
+            "sub": "news",
+            "brand": "Jornal de Noticias",
+            "url": null,
+            "monthlyMin": 4.16,
+            "monthlyMax": 6.9,
+            "currency": "EUR",
+            "note": "Annual/12 to monthly digital"
+          },
+          {
+            "sub": "news",
+            "brand": "Diario de Noticias",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 5.99,
+            "currency": "EUR",
+            "note": "Digital annual/12 to monthly"
+          },
+          {
+            "sub": "news",
+            "brand": "Jornal de Negocios",
+            "url": null,
+            "monthlyMin": 5.83,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "Premium annual/12 to Plus monthly"
+          }
+        ],
+        "FR": [
+          {
+            "sub": "news",
+            "brand": "Le Monde",
+            "url": null,
+            "monthlyMin": 7.99,
+            "monthlyMax": 23.99,
+            "currency": "EUR",
+            "note": "Student 7.99; Essentiel 13.99; Famille 23.99"
+          },
+          {
+            "sub": "news",
+            "brand": "Le Figaro",
+            "url": null,
+            "monthlyMin": 9.99,
+            "monthlyMax": 22.99,
+            "currency": "EUR",
+            "note": "Access 9.99 (1yr) to Premium+ 22.99"
+          },
+          {
+            "sub": "news",
+            "brand": "Le Parisien",
+            "url": null,
+            "monthlyMin": 8.99,
+            "monthlyMax": 12.99,
+            "currency": "EUR",
+            "note": "Solo 8.99; Duo 12.99 after promo"
+          },
+          {
+            "sub": "news",
+            "brand": "Libération",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 18.9,
+            "currency": "EUR",
+            "note": "Numérique Essentiel 5 to Famille 18.90"
+          },
+          {
+            "sub": "news",
+            "brand": "Les Echos",
+            "url": null,
+            "monthlyMin": 9.9,
+            "monthlyMax": 39,
+            "currency": "EUR",
+            "note": "La Sélection 9.90-14.90; Premium 39"
+          },
+          {
+            "sub": "news",
+            "brand": "Mediapart",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 12,
+            "currency": "EUR",
+            "note": "Annual 120/yr equals 10; monthly 12"
+          },
+          {
+            "sub": "news",
+            "brand": "Ouest-France",
+            "url": null,
+            "monthlyMin": 9.99,
+            "monthlyMax": 9.99,
+            "currency": "EUR",
+            "note": "Pack Numérique 9.99 after 1 EUR first month"
+          }
+        ],
+        "DE": [
+          {
+            "sub": "news",
+            "brand": "DER SPIEGEL",
+            "url": null,
+            "monthlyMin": 4.99,
+            "monthlyMax": 28.12,
+            "currency": "EUR",
+            "note": "PUR 4.99; Digitalabo 6.49/week"
+          },
+          {
+            "sub": "news",
+            "brand": "BILD",
+            "url": null,
+            "monthlyMin": 6.67,
+            "monthlyMax": 12.99,
+            "currency": "EUR",
+            "note": "BILDplus annual 79.99 to Premium 12.99"
+          },
+          {
+            "sub": "news",
+            "brand": "DIE ZEIT",
+            "url": null,
+            "monthlyMin": 16.9,
+            "monthlyMax": 27.3,
+            "currency": "EUR",
+            "note": "E-Paper 3.90 to Digital 6.30 per issue x52/12"
+          },
+          {
+            "sub": "news",
+            "brand": "FAZ",
+            "url": null,
+            "monthlyMin": 14.95,
+            "monthlyMax": 25.78,
+            "currency": "EUR",
+            "note": "FAZ+ 179.40/yr to 5.95/week"
+          },
+          {
+            "sub": "news",
+            "brand": "Suddeutsche Zeitung",
+            "url": null,
+            "monthlyMin": 11.99,
+            "monthlyMax": 34.99,
+            "currency": "EUR",
+            "note": "SZ Plus Basis to Komplett"
+          },
+          {
+            "sub": "news",
+            "brand": "WELT",
+            "url": null,
+            "monthlyMin": 10.83,
+            "monthlyMax": 12.99,
+            "currency": "EUR",
+            "note": "WELTplus annual 129.99 or 12.99/mo"
+          },
+          {
+            "sub": "news",
+            "brand": "Handelsblatt",
+            "url": null,
+            "monthlyMin": 34.99,
+            "monthlyMax": 43.99,
+            "currency": "EUR",
+            "note": "H+ Standard to Premium regular"
+          },
+          {
+            "sub": "news",
+            "brand": "taz",
+            "url": null,
+            "monthlyMin": 22.4,
+            "monthlyMax": 44.8,
+            "currency": "EUR",
+            "note": "taz digital from 22.40; digital+print 44.80"
+          }
+        ],
+        "IT": [
+          {
+            "sub": "news",
+            "brand": "Corriere della Sera",
+            "url": null,
+            "monthlyMin": 6.58,
+            "monthlyMax": 16.67,
+            "currency": "EUR",
+            "note": "Digita 79/yr to Tutto digital 199.99/yr"
+          },
+          {
+            "sub": "news",
+            "brand": "Il Sole 24 ORE",
+            "url": null,
+            "monthlyMin": 12.42,
+            "monthlyMax": 16.58,
+            "currency": "EUR",
+            "note": "Tutto il sito 149/yr to Digital Base 199/yr"
+          },
+          {
+            "sub": "news",
+            "brand": "la Repubblica",
+            "url": null,
+            "monthlyMin": 10,
+            "monthlyMax": 19.99,
+            "currency": "EUR",
+            "note": "Premium web 120/yr to Quotidiano Digitale"
+          },
+          {
+            "sub": "news",
+            "brand": "La Stampa",
+            "url": null,
+            "monthlyMin": 3,
+            "monthlyMax": 19.99,
+            "currency": "EUR",
+            "note": "Web renewal 36/yr to site+digital edition"
+          },
+          {
+            "sub": "news",
+            "brand": "Il Fatto Quotidiano",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 15.83,
+            "currency": "EUR",
+            "note": "Sostenitore 60/yr to Partner 189.99/yr"
+          },
+          {
+            "sub": "news",
+            "brand": "La Gazzetta dello Sport",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 19.99,
+            "currency": "EUR",
+            "note": "G+ 59.99/yr to Digital Edition monthly"
+          },
+          {
+            "sub": "news",
+            "brand": "Il Post",
+            "url": null,
+            "monthlyMin": 7.5,
+            "monthlyMax": 9,
+            "currency": "EUR",
+            "note": "Individual annual to monthly"
+          },
+          {
+            "sub": "news",
+            "brand": "Il Messaggero",
+            "url": null,
+            "monthlyMin": 6.67,
+            "monthlyMax": 14.17,
+            "currency": "EUR",
+            "note": "Online 79.99/yr to Digital 169.99/yr"
+          }
+        ],
+        "GB": [
+          {
+            "sub": "news",
+            "brand": "The Times",
+            "url": null,
+            "monthlyMin": 20,
+            "monthlyMax": 30,
+            "currency": "GBP",
+            "note": "Basic to Digital standard price"
+          },
+          {
+            "sub": "news",
+            "brand": "The Telegraph",
+            "url": null,
+            "monthlyMin": 8.25,
+            "monthlyMax": 29.99,
+            "currency": "GBP",
+            "note": "Digital: first-year promo to monthly"
+          },
+          {
+            "sub": "news",
+            "brand": "The Guardian",
+            "url": null,
+            "monthlyMin": 5,
+            "monthlyMax": 12,
+            "currency": "GBP",
+            "note": "Ad-Lite 5, All-access digital 12"
+          },
+          {
+            "sub": "news",
+            "brand": "Financial Times",
+            "url": null,
+            "monthlyMin": 35,
+            "monthlyMax": 35,
+            "currency": "GBP",
+            "note": "Standard Digital approx UK price"
+          },
+          {
+            "sub": "news",
+            "brand": "The Economist",
+            "url": null,
+            "monthlyMin": 23.25,
+            "monthlyMax": 32.42,
+            "currency": "GBP",
+            "note": "Premium GBP279/yr, Premium+Print GBP389/yr"
+          },
+          {
+            "sub": "news",
+            "brand": "The Spectator",
+            "url": null,
+            "monthlyMin": 10.99,
+            "monthlyMax": 12.33,
+            "currency": "GBP",
+            "note": "Digital standard GBP131.96/yr to GBP37/qtr"
+          },
+          {
+            "sub": "news",
+            "brand": "The i Paper",
+            "url": null,
+            "monthlyMin": 6.67,
+            "monthlyMax": 8.99,
+            "currency": "GBP",
+            "note": "Digital annual to monthly"
+          }
+        ]
+      }
+    }
+  ],
+  "common": [
+    {
+      "id": "billing",
+      "type": "choice",
+      "text": {
+        "ca": "Es paga mensualment o anualment?",
+        "es": "¿Se paga mensual o anualmente?",
+        "en": "Is it billed monthly or yearly?",
+        "fr": "Facturation mensuelle ou annuelle ?",
+        "de": "Monatliche oder jährliche Abrechnung?",
+        "pt": "O pagamento é mensal ou anual?",
+        "it": "Si paga mensilmente o annualmente?"
+      },
+      "options": [
+        "monthly",
+        "yearly"
+      ]
+    },
+    {
+      "id": "renewal",
+      "type": "number",
+      "text": {
+        "ca": "Quin dia es renova?",
+        "es": "¿Qué día se renueva?",
+        "en": "What day does it renew?",
+        "fr": "Quel jour se renouvelle-t-il ?",
+        "de": "An welchem Tag verlängert es sich?",
+        "pt": "Em que dia renova?",
+        "it": "Che giorno si rinnova?"
+      }
+    },
+    {
+      "id": "lockin",
+      "type": "choice",
+      "text": {
+        "ca": "Hi ha permanència?",
+        "es": "¿Hay permanencia?",
+        "en": "Is there a lock-in period?",
+        "fr": "Y a-t-il un engagement ?",
+        "de": "Gibt es eine Mindestlaufzeit?",
+        "pt": "Existe fidelização?",
+        "it": "C'è un vincolo di permanenza?"
+      },
+      "options": [
+        "none",
+        "6m",
+        "12m",
+        "24m"
+      ]
+    },
+    {
+      "id": "plan",
+      "type": "choice",
+      "text": {
+        "ca": "Pla individual o familiar?",
+        "es": "¿Plan individual o familiar?",
+        "en": "Individual or family plan?",
+        "fr": "Formule individuelle ou familiale ?",
+        "de": "Einzel- oder Familientarif?",
+        "pt": "Plano individual ou familiar?",
+        "it": "Piano individuale o familiare?"
+      },
+      "options": [
+        "individual",
+        "family"
+      ]
+    }
+  ],
+  "hint": {
+    "thresholdPct": 40,
+    "text": {
+      "ca": "Pagues força més que la referència del teu país. Pots consultar a les webs oficials de les companyies quant et costaria canviar. Preus orientatius: varien segons edat, perfil i regió (p. ex. assegurança de vida a partir dels 70 anys).",
+      "es": "Pagas bastante más que la referencia de tu país. Puedes consultar en las webs oficiales de las compañías cuánto te costaría cambiar. Precios orientativos: varían según edad, perfil y región (p. ej. seguro de vida a partir de 70 años).",
+      "en": "You pay well above the reference for your country. You can check on companies' official websites what switching could cost. Prices are indicative and vary with age, profile and region (e.g. life insurance at 70+).",
+      "fr": "Vous payez nettement plus que la référence de votre pays. Consultez les sites officiels des sociétés pour estimer le coût d'un changement. Prix indicatifs : ils varient selon l'âge, le profil et la région (ex. assurance vie après 70 ans).",
+      "de": "Sie zahlen deutlich mehr als der Richtwert Ihres Landes. Auf den offiziellen Webseiten der Anbieter können Sie prüfen, was ein Wechsel kosten würde. Richtpreise: sie variieren je nach Alter, Profil und Region (z. B. Lebensversicherung ab 70).",
+      "pt": "Paga bastante mais do que a referência do seu país. Consulte os sites oficiais das empresas para ver quanto custaria mudar. Preços indicativos: variam com a idade, o perfil e a região (ex. seguro de vida a partir dos 70 anos).",
+      "it": "Paghi molto più del riferimento del tuo paese. Puoi controllare sui siti ufficiali delle compagnie quanto costerebbe cambiare. Prezzi indicativi: variano in base a età, profilo e regione (ad es. assicurazione sulla vita dai 70 anni)."
+    }
+  }
+}
